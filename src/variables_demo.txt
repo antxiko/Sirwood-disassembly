@@ -1,0 +1,87 @@
+0119 la rutina de cada vuelta
+7d60 cuadros que se espera entre imagenes
+7d65 X de la ventana
+7d67 Y de la ventana
+7d7b los puntos del fondo
+7d7d las zonas de color
+7d85 las fichas que se ponen
+7d89 columna de la ventana en la pantalla
+7d8b linea de la ventana en la pantalla
+7d8d ancho de la ventana, en puntos
+7d8f alto de la ventana, en puntos
+833e el ancho, dentro de la instruccion
+8341 la rutina de pintar, dentro de la instruccion
+8342 la rutina de pintar, byte alto
+8552 a donde se entra en la tira de LDI
+863a el final de la tira de LDI
+8749 H.TIMI, la direccion
+90bd las teclas de ahora
+90be las teclas de antes
+90bf se deja a medias la vuelta por las fichas
+90c0 la semilla del azar
+90c2 su X, antes de moverse
+90c4 su Y, antes de moverse
+90c6 alto del que se mira
+90c7 ancho del que se mira
+90cd cuadros que han pasado
+90df X de la esquina de la ventana, en puntos
+90e1 Y de la esquina de la ventana, en puntos
+90e3 columnas que se recortan del trozo
+90e5 lineas que se recortan del trozo
+90e7 ancho del dibujo, en puntos
+90e8 ancho que falta por llenar
+90e9 alto del dibujo
+90eb columna donde se pinta
+90ed linea donde se pinta
+90ef ancho que se ve
+90f1 alto que se ve
+90f3 la X de lo que se pinta
+90f5 la Y de lo que se pinta
+90fb puntos que se quedan fuera por la izquierda
+90fd lineas que se quedan fuera por arriba
+90ff lo que se salta de los colores
+9101 el dibujo que se repite
+9103 los colores que tocan
+9105 donde van los colores en el cuadro
+9107 alto del dibujo que se repite
+9108 ancho del dibujo que se repite
+910b ancho del dibujo, en medias columnas
+910d si va sin mascara
+910e si va del reves
+910f si cae en media columna
+9110 si es un dibujo de fondo
+9111 si empieza en media columna
+9112 el color, o donde estan
+9114 si lleva sus colores
+9118 el canal A de la musica
+9119 el canal A, desde el segundo byte
+9132 el canal B de la musica
+914c el canal C de la musica
+9166 periodo del ruido, si ha cambiado
+9167 la mezcla del PSG
+9168 que canal se esta llevando
+9169 la pila del canal A
+917d la pila del canal B
+9191 la pila del canal C
+91f6 los colores del cuadro
+95de la marca de antes de las fichas
+95ed la ficha del heroe
+95f4 la Y del heroe
+95f6 la X del heroe
+95fc las fichas de los demas
+9728 la marca de despues de las fichas
+9729 cuantos hay en la lista de pintar
+972a la lista de pintar, por la Y de los pies
+9769 si nadie toca al heroe: no lo enciende ninguna rutina
+976a cuadros de este segundo
+976b segundos que faltan
+976e el arma del heroe
+976f los objetos cogidos
+9770 donde esta el que espera la paloma
+9772 el final de las variables
+a800 el cuadro donde se monta la imagen
+f3e0 RG1SAV: el registro 1 del VDP
+f3eb BDRCLR: el color del borde
+fcc0 EXPTBL: la ranura de la BIOS
+fd9f H.TIMI: el gancho de la interrupcion
+fda0 H.TIMI, la direccion

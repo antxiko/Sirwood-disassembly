@@ -1,0 +1,228 @@
+0x0103  # la entrada
+0x017A  # limpia_fichas, por la forma
+0x01BC  # mira_pausa, por la forma
+0x414C  # ventana_a_lo_alto, por la forma
+0x41F2  # pinta_las_fichas, por la forma
+0x41F5  # pinta_por_orden, por la forma
+0x4204  # pinta_uno_a_uno, por la forma
+0x4221  # ordena_por_y, por la forma
+0x4255  # mete_en_orden, por la forma
+0x42A4  # pinta_una_ficha, por la forma
+0x42CC  # busca_dibujo, por la forma
+0x42EE  # medidas_del_dibujo, por la forma
+0x4331  # color_de_la_ficha, por la forma
+0x434E  # busca_el_color, por la forma
+0x4367  # pinta_un_dibujo, por la forma
+0x439E  # recorta_el_dibujo, por la forma
+0x43B5  # donde_se_pinta, por la forma
+0x43CC  # pinta_por_piezas, por la forma
+0x44C9  # pinta_partes_1, por la forma
+0x452E  # ultima_parte, por la forma
+0x453E  # sitio_de_la_figura, por la forma
+0x4551  # recorta_a_la_ventana, por la forma
+0x45FE  # donde_mira_la_ventana, por la forma
+0x4621  # vuelca_una_fila, por la forma
+0x4683  # dir_en_la_ventana, por la forma
+0x468D  # dir_cuadro, por la forma
+0x46B8  # dir_vram, por la forma
+0x46E1  # suma_la_ventana, por la forma
+0x46F4  # dir_color, por la forma
+0x4709  # desde_donde_se_ve, por la forma
+0x4710  # salta_lo_recortado, por la forma
+0x4749  # salta_lo_recortado, por la forma
+0x478E  # desde_donde_el_color, por la forma
+0x4820  # pinta_puntos_y_colores, por la forma
+0x4844  # pinta_figura, por la forma
+0x4878  # pinta_linea, por la forma
+0x4892  # pinta_a, por la forma
+0x48A5  # pinta_a2, por la forma
+0x48AB  # pinta_c2, por la forma
+0x48B9  # pinta_b, por la forma
+0x48D7  # pinta_b2, por la forma
+0x48F6  # pinta_g, por la forma
+0x4903  # pinta_e2, por la forma
+0x4918  # pinta_f2, por la forma
+0x4922  # pinta_fondo_del_reves, por la forma
+0x4934  # pinta_fondo_del_reves_2, por la forma
+0x4948  # pinta_fondo_del_reves_3, por la forma
+0x4957  # pinta_fondo_del_reves_4, por la forma
+0x49AB  # llena_con_la_pila, por la forma
+0x4AC2  # copia_trozo, por la forma
+0x4B0E  # color_igual, por la forma
+0x4BAD  # copia_ocho, por la forma
+0x4BBE  # cuantas_filas_hay, por la forma
+0x4D28  # sale_de_la_ventana, por la forma
+0x4DA3  # datos_del_tipo, por la forma
+0x4DA6  # datos_de_tipo_l, por la forma
+0x4DB6  # mira_la_lista, por la forma
+0x501A  # elige_lado, por la forma
+0x5022  # anima_y_anda, por la forma
+0x5039  # suma_velocidad, por la forma
+0x5069  # mueve_a_todos, por la forma
+0x506D  # mueve_uno_a_uno, por la forma
+0x509C  # mueve_a_uno, por la forma
+0x50EA  # llama_a_su_rutina, por la forma
+0x6F85  # mira_losetas, por la forma
+0x6F98  # mira_sin_mover, por la forma
+0x6F9A  # mira_obstaculos, por la forma
+0x6FAD  # hay_algo, por la forma
+0x6FD6  # lista_de_la_pantalla_2, por la forma
+0x6FDC  # abre_lista, por la forma
+0x6FE8  # se_cortan, por la forma
+0x6FF6  # recorre_obstaculos, por la forma
+0x7041  # obstaculo_siguiente, por la forma
+0x7054  # topa_con_este, por la forma
+0x719B  # multiplica, por la forma
+0x71AD  # resto, por la forma
+0x71AE  # divide, por la forma
+0x71C2  # azar, por la forma
+0x71E3  # mezcla_azar, por la forma
+0x71F6  # paso_de_animacion, por la forma
+0x721C  # resta_x, por la forma
+0x728D  # medidas_de_l, por la forma
+0x729E  # tamano_a_bc, por la forma
+0x72B2  # crea_ficha, por la forma
+0x72FD  # busca_hueco_2, por la forma
+0x7303  # donde_nace, por la forma
+0x7307  # libre_mira, por la forma
+0x7312  # suelta_algo, por la forma
+0x8145  # la_interrupcion, por la forma
+0x8146  # interrupcion, por la forma
+0x8184  # lee_mando, por la forma
+0x8196  # lee_teclas, por la forma
+0x81B4  # lee_palancas, por la forma
+0x81DB  # suma_direccion, por la forma
+0x81FA  # calla_el_psg, por la forma
+0x8213  # llama_bios, por la forma
+0x8225  # a_vram, por la forma
+0x8238  # de_vram, por la forma
+0x8248  # a_la_vram, por la forma
+0x8254  # copia_vram_byte, por la forma
+0x825F  # copia_a_vram, por la forma
+0x8294  # pon_pantalla, por la forma
+0x82DB  # borra_de_a, por la forma
+0x8314  # filas_dobles, por la forma
+0x8346  # copia_salteado, por la forma
+0x8368  # ocho_colores, por la forma
+0x840F  # linea_de_abajo, por la forma
+0x841F  # dibujo_de_letra, por la forma
+0x861C  # cuenta_cuadros, por la forma
+0x8882  # pon_musica, por la forma
+0x88B7  # pon_efecto_libre, por la forma
+0x88CD  # esta_libre, por la forma
+0x88E9  # pon_canal, por la forma
+0x88EA  # prepara_canal, por la forma
+0x893F  # toca, por la forma
+0x8962  # al_psg, por la forma
+0x89E3  # lleva_canal, por la forma
+0x8A19  # mueve_volumen, por la forma
+0x8A63  # mueve_tono, por la forma
+0x8AB4  # lee_partitura, por la forma
+0x8AD0  # orden_salta, por la forma
+0x8AE0  # orden_periodo, por la forma
+0x8B37  # orden_volumen, por la forma
+0x8B4A  # orden_tono, por la forma
+0x8B5D  # orden_sigue, por la forma
+0x8B69  # orden_sale, por la forma
+0x8B7F  # orden_vuelve, por la forma
+0x8BB0  # orden_volumen, por la forma
+0x8BB9  # guarda_vuelta, por la forma
+0x8BCA  # saca_vuelta, por la forma
+0x8BE8  # orden_otra_vez, por la forma
+0x8BFD  # guarda_cuenta, por la forma
+0x8C07  # saca_cuenta, por la forma
+0x8C59  # orden_fin, por la forma
+0x012F  # el primer estado del juego
+0x73A2  # rutina del tipo 28
+0x73FC  # rutina del tipo 30
+0x7403  # rutina del tipo 29
+0x7420  # rutina del tipo 26
+0x7443  # rutina del tipo 27
+0x7455  # rutina del tipo 24
+0x745E  # estado 0 del tipo 24
+0x748C  # estado 1 del tipo 24
+0x74B9  # estado 2 del tipo 24
+0x74EC  # estado 3 del tipo 24
+0x74FE  # rutina del tipo 2
+0x7519  # estado 0 del tipo 1
+0x753A  # estado 1 del tipo 1
+0x7540  # estado 2 del tipo 1
+0x7565  # estado 0 del tipo 3
+0x7566  # rutina del tipo 20
+0x759B  # estado 0 del tipo 21
+0x75C7  # estado 0 del tipo 22
+0x75D6  # estado 1 del tipo 22
+0x761F  # estado 0 del tipo 23
+0x7631  # estado 1 del tipo 23
+0x7652  # rutina del tipo 14
+0x7679  # estado 0 del tipo 15
+0x76AD  # estado 1 del tipo 15
+0x76D8  # rutina del tipo 11
+0x772E  # estado 0 del tipo 12
+0x775F  # estado 1 del tipo 12
+0x777A  # estado 2 del tipo 12
+0x778C  # estado 3 del tipo 12
+0x77AA  # estado 4 del tipo 12
+0x7808  # estado 0 del tipo 13
+0x7815  # estado 0 del tipo 4
+0x782F  # estado 1 del tipo 4
+0x78A8  # rutina del tipo 5
+0x78CB  # estado 0 del tipo 6
+0x78DF  # estado 1 del tipo 6
+0x7901  # estado 2 del tipo 6
+0x792A  # rutina del tipo 7
+0x7940  # estado 0 del tipo 8
+0x795F  # estado 1 del tipo 8
+0x7969  # estado 2 del tipo 8
+0x797C  # rutina del tipo 9
+0x79A7  # estado 0 del tipo 10
+0x7A07  # estado 1 del tipo 10
+0x7A14  # estado 2 del tipo 10
+0x7A35  # estado 0 del tipo 25
+0x7A3D  # estado 0 del tipo 17
+0x7A5B  # estado 2 del tipo 17
+0x7A6D  # estado 0 del tipo 18
+0x7A81  # estado 1 del tipo 18
+0x7AAB  # estado 1 del tipo 17
+0x7D82  # rutina del tipo 6
+0x7D9D  # rutina del tipo 4
+0x7DA1  # rutina del tipo 8
+0x7DD4  # rutina del tipo 21
+0x7DE4  # rutina del tipo 12
+0x7DFF  # rutina del tipo 23
+0x7E03  # rutina del tipo 13
+0x7E10  # rutina del tipo 19
+0x7E2B  # rutina del tipo 25
+0x7E43  # rutina del tipo 17
+0x7E71  # rutina del tipo 18
+0x7ECA  # rutina del tipo 0
+0x7ECD  # estado 0 del tipo 0
+0x7F74  # estado 1 del tipo 0
+0x7FC7  # estado 2 del tipo 0
+0x8017  # estado 3 del tipo 0
+0x8B2C  # orden 6 de la musica
+0x8BA4  # orden 11 de la musica
+0x8BDB  # orden 12 de la musica
+0x8C16  # orden 4 de la musica
+0x8C33  # orden 3 de la musica
+0x8C3C  # orden 5 de la musica
+0x4910  # un pintor, de la tabla 0x47E0
+0x7B6F  # al topar con la loseta 0x0D
+0x7CA1  # al topar con la loseta 0x0C
+0x7CA7  # al topar con la loseta 0x06
+0x7CAE  # al topar con la loseta 0x15
+0x0256  # suelto
+0x46AE  # suelto
+0x46DC  # suelto
+0x46EE  # suelto
+0x4B76  # suelto
+0x4D72  # suelto
+0x5012  # suelto
+0x508F  # suelto
+0x7328  # suelto
+0x816A  # suelto
+0x8247  # suelto
+0x83A5  # suelto
+0x8408  # suelto
+0x8177  # el gancho de la interrupcion
+0x4D79  # suelto

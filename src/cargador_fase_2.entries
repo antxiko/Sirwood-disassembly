@@ -1,0 +1,2 @@
+0xD000  # el BIN se ejecuta aqui
+0xD05B  # la llamada entre ranuras, en 0x001C

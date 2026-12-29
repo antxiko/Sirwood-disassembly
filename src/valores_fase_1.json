@@ -1,0 +1,320 @@
+{
+ "bios": {
+  "56": "FILVRM: llena un trozo de VRAM",
+  "5c": "LDIRVM: de la memoria a la VRAM",
+  "5f": "CHGMOD: cambia de pantalla",
+  "62": "CHGCLR: cambia los colores",
+  "141": "SNSMAT: una fila del teclado",
+  "d5": "GTSTCK: la palanca",
+  "d8": "GTTRIG: el disparo",
+  "1c": "CALSLT: llama a la BIOS"
+ },
+ "clase": {
+  "8c63": "mando",
+  "8c64": "mando",
+  "9018": "estado",
+  "9016": "marcas"
+ },
+ "campo": {
+  "0": "marcas",
+  "1": "lado",
+  "5": "tipo"
+ },
+ "enum": {
+  "tipo": {
+   "0": "el heroe",
+   "1": "un arma lanzada",
+   "2": "un arma en el suelo",
+   "3": "una sin rutina",
+   "4": "el volador",
+   "5": "la rama que tira",
+   "6": "la planta",
+   "7": "el jefe dormido",
+   "8": "el jefe",
+   "9": "la bola de fuego",
+   "a": "la nube",
+   "b": "el pozo del lobo",
+   "c": "el lobo",
+   "d": "la piedra",
+   "e": "la salida del orangutan",
+   "f": "el orangutan",
+   "10": "la pesa",
+   "11": "una cosa",
+   "12": "el fuego que cae",
+   "13": "el reloj de arena",
+   "14": "la salida del tucan",
+   "15": "el tucan",
+   "16": "el huevo colgado",
+   "17": "el huevo",
+   "18": "el dragon de la portada",
+   "19": "el objeto que hay que coger",
+   "1a": "el heroe muerto",
+   "1b": "PRESS FIRE",
+   "1c": "la pocion",
+   "1d": "la gota",
+   "1e": "LEVEL OVER"
+  },
+  "estado": {
+   "0": "de pie",
+   "1": "agachado",
+   "2": "saltando",
+   "3": "cayendo"
+  }
+ },
+ "bits": {
+  "mando": {
+   "0": "arriba",
+   "1": "abajo",
+   "2": "izquierda",
+   "3": "derecha",
+   "4": "disparo",
+   "5": "nada",
+   "6": "parar",
+   "7": "abandonar"
+  },
+  "marcas": {
+   "7": "en uso",
+   "6": "no se ve en la ventana",
+   "5": "sin pintar",
+   "4": "sin mascara",
+   "3": "se queda donde estaba",
+   "2": "hay que quitarla",
+   "1": "no se guarda al salir"
+  },
+  "lado": {
+   "7": "da con la cabeza",
+   "6": "pisa suelo",
+   "5": "pared a la derecha",
+   "4": "pared a la izquierda",
+   "3": "ya ha empezado",
+   "2": "mira a la izquierda"
+  },
+  "estado": {},
+  "tipo": {}
+ },
+ "param": {
+  "719b": {
+   "A": "por cuanto",
+   "DE": "lo que se multiplica"
+  },
+  "8225": {
+   "HL": "direccion de la VRAM",
+   "A": "el byte"
+  },
+  "8238": {
+   "HL": "direccion de la VRAM"
+  },
+  "8882": {
+   "HL": "la partitura del canal A",
+   "DE": "la del canal B",
+   "BC": "la del canal C"
+  },
+  "88e9": {
+   "A": "en que canal",
+   "HL": "el sonido"
+  },
+  "8196": {
+   "HL": "que teclas se miran"
+  },
+  "46b8": {
+   "B": "linea",
+   "C": "columna"
+  },
+  "468d": {
+   "B": "linea",
+   "C": "columna"
+  },
+  "72b2": {
+   "HL": "lo que nace",
+   "IY": "la ficha"
+  },
+  "82db": {
+   "DE": "desde",
+   "HL": "hasta"
+  },
+  "4da6": {
+   "L": "tipo"
+  },
+  "42cc": {
+   "L": "tipo",
+   "C": "postura"
+  },
+  "8213": {
+   "IX": "que rutina"
+  },
+  "88b7": {
+   "HL": "el sonido"
+  },
+  "825f": {
+   "HL": "lo que se copia",
+   "DE": "a donde",
+   "BC": "cuanto"
+  },
+  "501a": {
+   "C": "desde que postura"
+  },
+  "7312": {
+   "HL": "que suelta",
+   "IY": "en que fichas",
+   "B": "cuantas fichas hay"
+  },
+  "7303": {
+   "B": "cuantas se miran"
+  },
+  "71e3": {
+   "E": "cuadros por postura",
+   "C": "primera postura",
+   "B": "ultima postura"
+  },
+  "17a": {
+   "HL": "desde que ficha"
+  },
+  "6fdc": {
+   "HL": "donde esta la lista"
+  },
+  "50f8": {
+   "HL": "la rutina"
+  },
+  "7d47": {
+   "BC": "los puntos, y a que armas no hace caso"
+  },
+  "46f4": {
+   "B": "linea",
+   "C": "columna"
+  },
+  "7adb": {
+   "HL": "que suelta"
+  },
+  "77f9": {
+   "HL": "que tira"
+  },
+  "765a": {
+   "HL": "que suelta"
+  },
+  "7afd": {
+   "HL": "la cadena",
+   "DE": "cuanto se aparta en X",
+   "BC": "cuanto se aparta en Y"
+  },
+  "7e79": {
+   "C": "cuanta"
+  },
+  "7e9e": {
+   "C": "centenas"
+  },
+  "7ae4": {
+   "E": "cada cuantas imagenes"
+  },
+  "7acc": {
+   "BC": "a cuanto"
+  },
+  "7ad4": {
+   "BC": "a cuanto"
+  },
+  "71ae": {
+   "A": "entre cuanto",
+   "DE": "lo que se divide"
+  },
+  "820b": {
+   "A": "registro del PSG",
+   "C": "valor"
+  },
+  "81ef": {
+   "A": "fila del teclado",
+   "E": "bit de la tecla"
+  },
+  "4f89": {
+   "IY": "los tramos"
+  },
+  "4f8d": {
+   "IY": "los tramos"
+  },
+  "4f84": {
+   "IY": "las posturas"
+  },
+  "4f48": {
+   "IY": "las posturas y el paso"
+  },
+  "4ed6": {
+   "IY": "la curva y las posturas",
+   "C": "lo que dura la subida"
+  },
+  "4faf": {
+   "IY": "las posturas"
+  },
+  "7f2c": {
+   "IY": "las posturas"
+  },
+  "4e32": {
+   "A": "desde que ficha"
+  },
+  "49ab": {
+   "HL": "el final del trozo",
+   "B": "cuantas veces 32 bytes",
+   "DE": "con que"
+  },
+  "85a3": {
+   "E": "que objeto",
+   "C": "0x70, si la suelta"
+  },
+  "7b2a": {
+   "BC": "cuanto"
+  },
+  "7b38": {
+   "BC": "cuanto"
+  },
+  "83c8": {
+   "HL": "donde",
+   "B": "ancho, en medias columnas",
+   "C": "alto",
+   "A": "con que"
+  }
+ },
+ "deja": {
+  "71c2": {
+   "A": "numero al azar"
+  },
+  "719b": {
+   "HL": "el producto"
+  },
+  "46b8": {
+   "DE": "direccion de la VRAM"
+  },
+  "468d": {
+   "DE": "direccion en el cuadro"
+  },
+  "8238": {
+   "A": "lo que hay en la VRAM"
+  },
+  "42cc": {
+   "HL": "el dibujo"
+  },
+  "8196": {
+   "A": "las teclas"
+  },
+  "81b4": {
+   "A": "la palanca"
+  },
+  "6f85": {
+   "A": "con que ha topado"
+  },
+  "8184": {
+   "A": "las teclas"
+  },
+  "46f4": {
+   "DE": "direccion de los colores"
+  },
+  "721f": {
+   "HL": "lo lejos que esta el heroe"
+  },
+  "721c": {
+   "HL": "lo lejos que esta el heroe"
+  },
+  "7231": {
+   "HL": "lo lejos que esta a lo alto"
+  },
+  "7fb3": {
+   "A": "las teclas"
+  }
+ }
+}

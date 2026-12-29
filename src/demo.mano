@@ -1,0 +1,596 @@
+# Sirwood, demo: lo escrito a mano
+L 0x8445 suelto_repite_el_dibujo Hasta llenar un rectangulo; aqui no lo llama nadie
+L 0x89B6 suelto_media_celda_2 Y la otra mitad; nadie la llama
+L 0x89A5 suelto_media_celda_1 Del dibujo a la pantalla; nadie la llama
+L 0x893B suelto_media_columna_derecha La mitad derecha; nadie la llama
+L 0x892B suelto_media_columna_izquierda La mitad izquierda; nadie la llama
+L 0x84F2 pinta_lo_recortado Puntos y colores, de frente o encima
+L 0x0103 entrada La pantalla, y a empezar
+L 0x010A otra_vez Desde el principio
+L 0x0110 vuelta Llama una y otra vez a la rutina de cada imagen
+L 0x0115 salta_al_estado Salta a la rutina que diga 0x0119
+L 0x151B empieza Los personajes del poblado y la musica
+L 0x1534 una_imagen El mando, la pausa y todo lo que se mueve
+L 0x1547 al_mismo_ritmo Diez interrupciones por imagen
+L 0x1552 el_cuento_al_principio En su primera escena
+L 0x1570 limpia_fichas Las fichas desde HL, a cero
+L 0x158C mira_pausa Abandonar y parar
+L 0x159C espera_soltar Hasta que se suelte
+L 0x15A4 espera_pausa Hasta que se vuelva a pulsar
+L 0x15AC abandona Vuelve al principio
+L 0x15B3 calla_la_musica Las tres voces, a nada
+L 0x15BF musica_en_marcha Las tres partituras
+L 0x72C1 anima_sin_mover Solo la postura
+L 0x72C6 mueve_por_tramos Una lista de tramos: cuanto dura y hacia donde
+L 0x72E6 suelto_avanza_mirando Nadie la llama
+L 0x72F4 tramo_siguiente De la lista IY; acarreo si se ha acabado
+L 0x732D suelto_segun_velocidad Elegiria lado por el signo de la velocidad; nadie la llama
+L 0x7335 elige_lado Dos posturas mas alla si mira a la izquierda
+L 0x733D anima_y_anda La postura siguiente, con lo que dura cada una
+L 0x7354 suma_velocidad La velocidad, a la posicion
+L 0x7384 no_mira_nada Aqui no hay con que topar
+L 0x7385 mueve_a_todos Recorre las fichas y llama a la rutina de cada una
+L 0x7389 mueve_uno_a_uno Hasta el 0xFF del final
+L 0x73AB suelto_solo_el_estado Llamaria solo a la rutina del estado; nadie la llama
+L 0x73B7 mueve_a_uno Su rutina, y despues la de su estado
+L 0x7405 llama_a_su_rutina Salta a la de IY
+L 0x7413 salta_a_hl Si no es cero
+L 0x7417 datos_del_tipo IY, los ocho bytes de su tipo
+L 0x741A datos_de_tipo_l Lo mismo, del tipo L
+L 0x742A siempre_a_la_vista Nunca acarreo
+L 0x742C pon_la_lista A cada uno en su sitio
+L 0x77F9 rayo_espera Hasta que toca
+L 0x7813 rayo_cae Con su ruido
+L 0x7838 rayo_parpadea Unas cuantas veces
+L 0x7860 rayo_ya_no Se queda en los pajaros
+L 0x786F paloma_va Trae el mensaje
+L 0x7884 paloma_se_va Y vuelve la musica
+L 0x7898 paloma_vuela Por la lista que toque
+L 0x78BB pez_espera Bajo el puente
+L 0x78D8 pez_salta A un lado o a otro
+L 0x78E9 montana_mira Tranquila o enfadada
+L 0x7905 montana_grita Unas cuantas veces
+L 0x7914 dos_posturas Una y otra
+L 0x791B se_mueve_a_ratos Al azar
+L 0x792D cuanto_espera_ahora Al azar
+L 0x7938 hoguera El fuego
+L 0x793F el_que_toca Suelta notas, si no hay peligro
+L 0x794C se_asusta Cuando cae el rayo
+L 0x7955 el_del_cuerno Suelta notas al reves
+L 0x7961 suelta_una_nota A veces, una de cuatro
+L 0x7977 nota_sube Balanceandose
+L 0x79A2 chimenea Suelta humo
+L 0x79BC humo_se_deshace Y se quita
+L 0x79CB nube_y_aparece Lo que venga despues
+L 0x79EE nube_se_quita Sin nada detras
+L 0x79F3 pajaro Picotea, o se asusta
+L 0x79FB picotea Y descansa
+L 0x7A28 pajaro_se_asusta Echa a volar
+L 0x7A3F pajaro_vuela Hacia un lado
+L 0x7A50 mago_seniala A cada enano, y lo convierte
+L 0x7A7E mago_se_va En su nube
+L 0x7A8D cerdo_1 Se va
+L 0x7A98 cerdo_2 Se va
+L 0x7AA3 cerdo_3 Se va
+L 0x7AAE cerdo_4 Se va hacia el otro lado
+L 0x7AB9 cerdo_corre Hasta salir de la pantalla
+L 0x7AC6 heroe_sale De la choza, cuando todo ha pasado
+L 0x7AD7 heroe_mira Lo que queda
+L 0x7AE2 heroe_piensa En lo que le espera
+L 0x7B02 heroe_lejos Aparece mas alla
+L 0x7B0D heroe_anda Hacia el castillo
+L 0x7B2A heroe_llega Ya pequenio
+L 0x7B39 fin_del_cuento Ya no hace nada
+L 0x7B3E erizo Cruza cuando ya no hay nadie
+L 0x7B50 suelta_esto Tira lo que diga HL
+L 0x7B59 cambia_976F La otra de las dos; nadie la llama
+L 0x7B62 en_una_nube Se convierte en otra cosa
+L 0x7B71 convierte_al_que_toca Segun la lista
+L 0x7B77 busca_ese_tipo Entre todos
+L 0x7B92 mira_si_es_ese Y le pone la nube
+L 0x7BB8 multiplica HL = A x DE
+L 0x7BCA resto C, el resto de dividir DE entre A
+L 0x7BCB divide DE entre A; el resto, en C
+L 0x7BDF azar Un numero al azar en A
+L 0x7C00 mezcla_azar La postura siguiente
+L 0x7C13 paso_de_animacion Cuando toca
+L 0x7C39 resta_x Lo que falta en X hasta el borde
+L 0x7C3C cuanto_falta_en_x HL, sin signo; acarreo si esta a la izquierda
+L 0x7C4E suelto_cuanto_falta_en_y Hasta la primera ficha; nadie la llama
+L 0x7C63 suelto_se_tocan_en_x Acarreo si los dos anchos se cortan; nadie la llama
+L 0x7C85 suelto_se_tocan_en_y Acarreo si los dos altos se cortan; nadie la llama
+L 0x7CA7 medidas_de_la_ficha Alto y ancho para chocar
+L 0x7CAA medidas_de_l Lo mismo, del tipo L
+L 0x7CBB tamano_a_bc Lo mismo, en BC
+L 0x7CCF crea_ficha De los bytes de HL, al lado de IX
+L 0x7D1A busca_hueco_2 Un hueco entre las ultimas fichas
+L 0x7D20 donde_nace El sitio donde sale, segun quien lo suelta
+L 0x7D24 libre_mira Mira si la ficha esta en uso
+L 0x7D2F suelta_algo Crea una ficha en un hueco de los que hay desde IY
+L 0x7D45 suelto_busca_tipo Buscaria una ficha del tipo A; nadie la llama
+L 0x7D58 extiende_c B, el signo de C
+L 0x7D91 mueve_y_pinta Todo
+L 0x7D9D pinta_las_fichas De atras adelante
+L 0x7DA0 pinta_por_orden De los de mas atras a los de mas adelante
+L 0x7DAF pinta_uno_a_uno Los de la lista
+L 0x7DCC ordena_por_y Hace la lista de los que hay, por la Y de los pies
+L 0x7DF9 mete_en_orden Mete uno en su sitio de la lista
+L 0x7E48 pinta_una_ficha La de IX
+L 0x7E70 busca_dibujo HL, el dibujo del tipo L y la postura C
+L 0x7E92 medidas_del_dibujo Ancho, alto y si lleva colores
+L 0x7ED5 color_de_la_ficha El de su tipo, o segun donde este
+L 0x7EF2 busca_el_color Segun la X
+L 0x7F0B pinta_un_dibujo Si cae dentro de la ventana
+L 0x7F42 recorta_el_dibujo Lo que cae dentro
+L 0x7F59 donde_se_pinta DE, su sitio en el cuadro; acarreo si no se ve
+L 0x7F70 pinta_por_piezas Una figura hecha de varias
+L 0x7F88 pinta_partes_1 Una a una
+L 0x7FED pinta_la_unica La figura es de un dibujo solo
+L 0x7FF0 ultima_parte Si va del reves, empieza por la ultima
+L 0x8000 sitio_de_la_figura Su X y su Y
+L 0x8009 solo_la_x Solo su X
+L 0x8013 recorta_a_la_ventana Por los cuatro lados
+L 0x802A recorta_a_lo_ancho Acarreo si no se ve nada
+L 0x80C0 donde_mira_la_ventana La X y la Y de su esquina
+L 0x80E3 vuelca_una_fila Ocho lineas y sus colores
+L 0x8145 dir_en_la_ventana DE, la direccion en el cuadro
+L 0x814F dir_cuadro DE, la direccion en el cuadro de B y C
+L 0x8170 suelto_suma_sin_cuadrar B y C con el sitio de la ventana; nadie la llama
+L 0x817A dir_vram DE, la direccion de B y C en la pantalla
+L 0x8199 color_en_la_ventana DE, la direccion de los colores
+L 0x819E suelto_color_en_vram Nadie la llama
+L 0x81A3 suma_la_ventana B y C, con su sitio
+L 0x81B0 color_en_vram Lo mismo, 0x2000 mas alla
+L 0x81B6 dir_color DE, la direccion de los colores de B y C
+L 0x81CB desde_donde_se_ve HL, lo que se salta del dibujo por estar fuera
+L 0x81D2 salta_lo_recortado HL, lo que hay que saltarse del dibujo
+L 0x820B salta_lo_recortado_2 HL, lo que hay que saltarse del dibujo
+L 0x8250 desde_donde_el_color Lo mismo, para los colores
+L 0x82E2 pinta_puntos_y_colores Los dos
+L 0x8306 pinta_figura Elige una de las rutinas de pintar
+L 0x833A pinta_linea Una linea de la figura
+L 0x8354 pinta_a Media celda con mascara, del derecho
+L 0x8367 pinta_a2 La otra media
+L 0x836D pinta_c2 La otra media
+L 0x837B pinta_b Media celda con mascara, del reves
+L 0x8399 pinta_b2 La otra media
+L 0x83B8 pinta_g Encima, corrida y del reves
+L 0x83C5 pinta_e2 La otra media
+L 0x83DA pinta_f2 La otra media
+L 0x83E4 pinta_fondo_del_reves Media columna, dada la vuelta
+L 0x83F6 pinta_fondo_del_reves_2 La otra media
+L 0x840A pinta_fondo_del_reves_3 Lo mismo, cuadrado con la columna
+L 0x8419 pinta_fondo_del_reves_4 La otra media
+L 0x8428 repinta_el_fondo De la copia, al cuadro
+L 0x843D copia_lineas B veces
+L 0x853F copia_trozo Linea a linea, saltando dentro de una tira de LDI
+L 0x854E copia_con_ldi Linea a linea
+L 0x8565 copia_colores_con_huecos Los que valen 1, no
+L 0x858B color_igual Todo de un color
+L 0x85A1 colorea_por_donde_pasa El papel de cada caracter
+L 0x85F3 suelto_copia_y_baja Copia ocho bytes y pasa a la fila siguiente; nadie la llama
+L 0x85FA copia_ocho Ocho bytes
+L 0x862A copia_ocho_2 Ocho bytes
+L 0x863B cuantas_filas_hay El alto, entre ocho
+L 0x874B la_interrupcion Guarda todo y llama a la rutina 0x0038 de la BIOS
+L 0x874C interrupcion Guarda todo y llama a la rutina 0x0038 de la BIOS
+L 0x8770 suelto_quita_gancho Devolveria el gancho a la BIOS; nadie la llama
+L 0x877D cada_cuadro Cuenta el cuadro y lleva la musica
+L 0x878A lee_mando Teclas y palancas, a la vez
+L 0x879C lee_teclas C, las teclas de la lista HL
+L 0x87BA lee_palancas Las dos palancas y el cursor
+L 0x87E1 suma_direccion Los bits de una direccion de la palanca
+L 0x87F5 fila_del_teclado A, las teclas de esa fila que se miran
+L 0x8800 calla_el_psg Los catorce registros, a cero
+L 0x8811 al_chip El registro A del PSG, con C
+L 0x8819 llama_bios La rutina IX de la BIOS
+L 0x882B a_vram A en la direccion HL de la VRAM
+L 0x883E de_vram A, lo que hay en la direccion HL
+L 0x884D suelto_sin_interrupciones Un DI antes de la copia; nadie entra por aqui
+L 0x884E a_la_vram BC bytes de HL a la direccion DE
+L 0x885A copia_vram_byte Copia un byte
+L 0x8865 copia_a_vram BC bytes de HL a la VRAM
+L 0x888D bordes_negros El color del borde
+L 0x889A pon_pantalla SCREEN 2, sprites de 16 y la VRAM a cero
+L 0x88C9 prepara_todo Variables, pantalla y gancho
+L 0x88D5 pantalla_y_gancho SCREEN 2 y la interrupcion
+L 0x88DE borra_de_a De DE a HL, a cero
+L 0x88EC suelto_letra_a_vram Ocho lineas de una letra a la VRAM; nadie la llama
+L 0x8903 suelto_letra_en_el_cuadro Ocho lineas; nadie la llama
+L 0x890F suelto_llena_rectangulo De medias columnas; nadie la llama
+L 0x894F suelto_fila_siguiente 32 mas; nadie la llama
+L 0x8956 linea_de_abajo HL, la linea siguiente de la pantalla
+L 0x8962 suelto_letra_o_espacio Acarreo si es un espacio; nadie la llama
+L 0x8966 dibujo_de_letra HL, el dibujo de la letra A
+L 0x897E suelto_pinta_en_pantalla Un dibujo de medias columnas; nadie la llama
+L 0x89CF color_del_rayo En el borde
+L 0x89E3 cuenta_cuadros En cada interrupcion
+L 0x8CCC pon_musica HL, DE y BC, las tres partituras
+L 0x8D01 pon_efecto_libre En el primer canal callado
+L 0x8D14 pon_canal La partitura HL en el canal A
+L 0x8D15 prepara_canal Pone el guion HL en el canal A: envolventes vacias, pila, en marcha
+L 0x8D6A esta_libre Z si el canal A calla
+L 0x8D86 toca Un cuadro de musica: los tres canales, y al PSG
+L 0x8DA9 al_psg Tono, volumen y ruido, a los registros
+L 0x8E2A lleva_canal Un canal: la nota que suena, o la orden siguiente
+L 0x8E60 mueve_volumen Un paso de la envolvente de volumen
+L 0x8EAA mueve_tono Un paso de la envolvente de tono
+L 0x8EFB lee_partitura La orden o la nota siguiente
+L 0x8F17 orden_salta La partitura sigue en otro sitio
+L 0x8F27 orden_periodo Una nota con su periodo y su duracion
+L 0x8F7E orden_volumen La envolvente de volumen, y su paso
+L 0x8F91 orden_tono La envolvente de tono, y su paso
+L 0x8FA4 orden_sigue La partitura sigue en la direccion que viene
+L 0x8FB0 orden_sale Sale de la repeticion en la ultima vuelta
+L 0x8FC6 orden_vuelve Vuelve de un trozo; sin trozo, se acaba
+L 0x8FF7 orden_volumen_2 La envolvente de volumen, y su paso
+L 0x9000 guarda_vuelta Guarda DE en la pila del canal
+L 0x9011 saca_vuelta Saca DE de la pila del canal
+L 0x902F orden_otra_vez Otra vuelta de la repeticion
+L 0x9044 guarda_cuenta Guarda B en la pila del canal
+L 0x904E saca_cuenta Saca B de la pila del canal
+L 0x90A0 orden_fin Se acaba la partitura
+L 0x90AA orden_llama_a Una rutina, desde la partitura
+L 0x90BC salta_a_la_orden A la rutina
+D 0x0100 0x0103 jp_viejo Un salto a 0xC000 que no se usa
+D 0x0119 0x011B rutina_de_cada_imagen La rutina de cada imagen
+D 0x011B 0x0121 vacio_011B Sin usar: 0xFF
+D 0x0121 0x151B vacio_del_principio Sin usar: 0xFF
+D 0x15CB 0x2DCB fondo_puntos El poblado, el rio y la montana: 256 por 192
+D 0x2DCB 0x30CB fondo_colores Sus colores, uno por caracter
+D 0x30CB 0x30CE figura_30CB el tipo 1: 3 piezas
+D 0x30CE 0x30DD piezas_30CE Las de el tipo 1: Y, X, X del reves y dibujo
+D 0x30DD 0x30E0 figura_30DD el tipo 1: 3 piezas
+D 0x30E0 0x30EF piezas_30E0 Las de el tipo 1: Y, X, X del reves y dibujo
+D 0x30EF 0x30F2 figura_30EF el tipo 4: 3 piezas
+D 0x30F2 0x3101 piezas_30F2 Las de el tipo 4: Y, X, X del reves y dibujo
+D 0x3101 0x3104 figura_3101 el tipo 4: 3 piezas
+D 0x3104 0x3113 piezas_3104 Las de el tipo 4: Y, X, X del reves y dibujo
+D 0x3113 0x3116 figura_3113 el tipo 4: 3 piezas
+D 0x3116 0x3125 piezas_3116 Las de el tipo 4: Y, X, X del reves y dibujo
+D 0x3125 0x3128 figura_3125 el tipo 4: 3 piezas
+D 0x3128 0x3137 piezas_3128 Las de el tipo 4: Y, X, X del reves y dibujo
+D 0x3137 0x313A figura_3137 el tipo 5: 5 piezas
+D 0x313A 0x3153 piezas_313A Las de el tipo 5: Y, X, X del reves y dibujo
+D 0x3153 0x3156 figura_3153 el tipo 5: 5 piezas
+D 0x3156 0x316F piezas_3156 Las de el tipo 5: Y, X, X del reves y dibujo
+D 0x316F 0x3172 figura_316F el tipo 0: 1 piezas
+D 0x3172 0x3175 figura_3172 el tipo 0: 2 piezas
+D 0x3175 0x3178 figura_3175 el tipo 0: 3 piezas
+D 0x3178 0x3187 piezas_3178 Las de el tipo 0: Y, X, X del reves y dibujo
+D 0x3187 0x318A figura_3187 el tipo 16: 2 piezas
+D 0x318A 0x3194 piezas_318A Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x3194 0x3197 figura_3194 el tipo 16: 2 piezas
+D 0x3197 0x31A1 piezas_3197 Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x31A1 0x31A4 figura_31A1 el tipo 17: 1 piezas
+D 0x31A4 0x31A9 piezas_31A4 Las de el tipo 17: Y, X, X del reves y dibujo
+D 0x31A9 0x31AC figura_31A9 el tipo 17: 1 piezas
+D 0x31AC 0x31B1 piezas_31AC Las de el tipo 17: Y, X, X del reves y dibujo
+D 0x31B1 0x31B4 figura_31B1 el tipo 17: 1 piezas
+D 0x31B4 0x31B9 piezas_31B4 Las de el tipo 17: Y, X, X del reves y dibujo
+D 0x31B9 0x31BC figura_31B9 el tipo 17: 1 piezas
+D 0x31BC 0x31C1 piezas_31BC Las de el tipo 17: Y, X, X del reves y dibujo
+D 0x31C1 0x31C4 figura_31C1 el tipo 15: 2 piezas
+D 0x31C4 0x31CE piezas_31C4 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x31CE 0x31D1 figura_31CE el tipo 15: 2 piezas
+D 0x31D1 0x31DB piezas_31D1 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x31DB 0x31DE figura_31DB el tipo 15: 2 piezas
+D 0x31DE 0x31E8 piezas_31DE Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x31E8 0x31EB figura_31E8 el tipo 15: 2 piezas
+D 0x31EB 0x31F5 piezas_31EB Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x31F5 0x31F8 figura_31F5 el tipo 15: 2 piezas
+D 0x31F8 0x3202 piezas_31F8 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3202 0x3205 figura_3202 el tipo 15: 2 piezas
+D 0x3205 0x320F piezas_3205 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x320F 0x3212 figura_320F el tipo 15: 2 piezas
+D 0x3212 0x321C piezas_3212 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x321C 0x321F figura_321C el tipo 15: 2 piezas
+D 0x321F 0x3229 piezas_321F Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3229 0x322C figura_3229 el tipo 15: 2 piezas
+D 0x322C 0x3236 piezas_322C Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3236 0x3239 figura_3236 el tipo 15: 2 piezas
+D 0x3239 0x3243 piezas_3239 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3243 0x3246 figura_3243 el tipo 15: 2 piezas
+D 0x3246 0x3250 piezas_3246 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3250 0x3253 figura_3250 el tipo 15: 2 piezas
+D 0x3253 0x325D piezas_3253 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x325D 0x3260 figura_325D el tipo 15: 2 piezas
+D 0x3260 0x326A piezas_3260 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x326A 0x326D figura_326A el tipo 15: 2 piezas
+D 0x326D 0x3277 piezas_326D Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3277 0x327A figura_3277 el tipo 15: 2 piezas
+D 0x327A 0x3284 piezas_327A Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3284 0x3287 figura_3284 el tipo 15: 2 piezas
+D 0x3287 0x3291 piezas_3287 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x3291 0x3294 figura_3291 el tipo 15: 2 piezas
+D 0x3294 0x329E piezas_3294 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x329E 0x32A1 figura_329E el tipo 15: 2 piezas
+D 0x32A1 0x32AB piezas_32A1 Las de el tipo 15: Y, X, X del reves y dibujo
+D 0x32AB 0x32AE figura_32AB el tipo 18: 2 piezas
+D 0x32AE 0x32B8 piezas_32AE Las de el tipo 18: Y, X, X del reves y dibujo
+D 0x32B8 0x32BB figura_32B8 el tipo 18: 2 piezas
+D 0x32BB 0x32C5 piezas_32BB Las de el tipo 18: Y, X, X del reves y dibujo
+D 0x32C5 0x32C8 figura_32C5 el tipo 18: 2 piezas
+D 0x32C8 0x32D2 piezas_32C8 Las de el tipo 18: Y, X, X del reves y dibujo
+D 0x32D2 0x32D5 figura_32D2 el tipo 18: 2 piezas
+D 0x32D5 0x32DF piezas_32D5 Las de el tipo 18: Y, X, X del reves y dibujo
+D 0x32DF 0x32E2 figura_32DF el tipo 18: 2 piezas
+D 0x32E2 0x32EC piezas_32E2 Las de el tipo 18: Y, X, X del reves y dibujo
+D 0x32EC 0x32EF figura_32EC el tipo 18: 2 piezas
+D 0x32EF 0x32F9 piezas_32EF Las de el tipo 18: Y, X, X del reves y dibujo
+D 0x32F9 0x32FC figura_32F9 el tipo 19: 3 piezas
+D 0x32FC 0x330B piezas_32FC Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x330B 0x330E figura_330B el tipo 19: 3 piezas
+D 0x330E 0x331D piezas_330E Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x331D 0x3320 figura_331D el tipo 19: 3 piezas
+D 0x3320 0x332F piezas_3320 Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x332F 0x3332 figura_332F el tipo 19: 3 piezas
+D 0x3332 0x3341 piezas_3332 Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x3341 0x3344 figura_3341 el tipo 19: 3 piezas
+D 0x3344 0x3353 piezas_3344 Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x3353 0x3356 figura_3353 el tipo 19: 1 piezas
+D 0x3356 0x335B piezas_3356 Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x335B 0x3CBF dibujo_335B el tipo 19: 200 por 48 puntos, con su mascara
+D 0x3CBF 0x3D55 colores_3CBF Los colores de el tipo 19, uno por caracter
+D 0x3D55 0x3DE7 dibujo_3D55 el tipo 3: 24 por 24 puntos, con su mascara
+D 0x3DE7 0x3E79 dibujo_3DE7 el tipo 3: 24 por 24 puntos, con su mascara
+D 0x3E79 0x3E7F restos_3E79 Nadie lo lee
+D 0x3E7F 0x3F01 dibujo_3E7F el tipo 0: 32 por 16 puntos, con su mascara
+D 0x3F01 0x3F43 dibujo_3F01 el tipo 0: 32 por 8 puntos, con su mascara
+D 0x3F43 0x4045 dibujo_3F43 el tipo 11: 32 por 32 puntos, con su mascara
+D 0x4045 0x4077 dibujo_4045 el tipo 12: 24 por 8 puntos, con su mascara
+D 0x4077 0x40A9 dibujo_4077 el tipo 12: 24 por 8 puntos, con su mascara
+D 0x40A9 0x40DB dibujo_40A9 el tipo 12: 24 por 8 puntos, con su mascara
+D 0x40DB 0x40F5 dibujo_40DB el tipo 15: 12 por 8 puntos, con su mascara
+D 0x40F5 0x410F dibujo_40F5 el tipo 15: 12 por 8 puntos, con su mascara
+D 0x410F 0x4129 dibujo_410F el tipo 15: 12 por 8 puntos, con su mascara
+D 0x4129 0x416B dibujo_4129 el tipo 15: 16 por 16 puntos, con su mascara
+D 0x416B 0x41AD dibujo_416B el tipo 15: 16 por 16 puntos, con su mascara
+D 0x41AD 0x41EF dibujo_41AD el tipo 15: 16 por 16 puntos, con su mascara
+D 0x41EF 0x4241 dibujo_41EF el tipo 15: 20 por 16 puntos, con su mascara
+D 0x4241 0x4293 dibujo_4241 el tipo 15: 20 por 16 puntos, con su mascara
+D 0x4293 0x42E5 dibujo_4293 el tipo 15: 20 por 16 puntos, con su mascara
+D 0x42E5 0x42FF dibujo_42E5 el tipo 15: 12 por 8 puntos, con su mascara
+D 0x42FF 0x4319 dibujo_42FF el tipo 15: 12 por 8 puntos, con su mascara
+D 0x4319 0x4333 dibujo_4319 el tipo 15: 12 por 8 puntos, con su mascara
+D 0x4333 0x4375 dibujo_4333 el tipo 15: 16 por 16 puntos, con su mascara
+D 0x4375 0x43B7 dibujo_4375 el tipo 15: 16 por 16 puntos, con su mascara
+D 0x43B7 0x43F9 dibujo_43B7 el tipo 15: 16 por 16 puntos, con su mascara
+D 0x43F9 0x444B dibujo_43F9 el tipo 15: 20 por 16 puntos, con su mascara
+D 0x444B 0x449D dibujo_444B el tipo 15: 20 por 16 puntos, con su mascara
+D 0x449D 0x44EF dibujo_449D el tipo 15: 20 por 16 puntos, con su mascara
+D 0x44EF 0x4631 dibujo_44EF el tipo 19: 32 por 40 puntos, con su mascara
+D 0x4631 0x4773 dibujo_4631 el tipo 19: 32 por 40 puntos, con su mascara
+D 0x4773 0x48B5 dibujo_4773 el tipo 19: 32 por 40 puntos, con su mascara
+D 0x48B5 0x49F7 dibujo_48B5 el tipo 19: 32 por 40 puntos, con su mascara
+D 0x49F7 0x4A3D dibujo_49F7 el tipo 19: 16 por 17 puntos, con su mascara
+D 0x4A3D 0x4A83 dibujo_4A3D el tipo 19: 16 por 17 puntos, con su mascara
+D 0x4A83 0x4AC9 dibujo_4A83 el tipo 19: 16 por 17 puntos, con su mascara
+D 0x4AC9 0x4B0F dibujo_4AC9 el tipo 19: 16 por 17 puntos, con su mascara
+D 0x4B0F 0x4B55 dibujo_4B0F el tipo 19: 16 por 17 puntos, con su mascara
+D 0x4B55 0x4C17 dibujo_4B55 el tipo 19: 32 por 24 puntos, con su mascara
+D 0x4C17 0x4C29 dibujo_4C17 el tipo 19: 8 por 8 puntos, con su mascara
+D 0x4C29 0x4C3B dibujo_4C29 el tipo 19: 8 por 8 puntos, con su mascara
+D 0x4C3B 0x4C4D dibujo_4C3B el tipo 19: 8 por 8 puntos, con su mascara
+D 0x4C4D 0x4D3F suelto_dibujo_4C4D 40 por 24 puntos: no lo usa nadie
+D 0x4D3F 0x4E31 dibujo_4D3F el tipo 20: 40 por 24 puntos, con su mascara
+D 0x4E31 0x4F23 suelto_dibujo_4E31 40 por 24 puntos: no lo usa nadie
+D 0x4F23 0x5015 dibujo_4F23 el tipo 1: 40 por 24 puntos, con su mascara
+D 0x5015 0x5107 dibujo_5015 el tipo 1: 40 por 24 puntos, con su mascara
+D 0x5107 0x5249 dibujo_5107 el tipo 1: 32 por 40 puntos, con su mascara
+D 0x5249 0x538B dibujo_5249 el tipo 1: 32 por 40 puntos, con su mascara
+D 0x538B 0x53CD dibujo_538B el tipo 8: 16 por 16 puntos, con su mascara
+D 0x53CD 0x540F dibujo_53CD el tipo 8: 16 por 16 puntos, con su mascara
+D 0x540F 0x5451 dibujo_540F el tipo 8: 16 por 16 puntos, con su mascara
+D 0x5451 0x5493 dibujo_5451 el tipo 8: 16 por 16 puntos, con su mascara
+D 0x5493 0x5595 dibujo_5493 el tipo 7: 32 por 32 puntos, con su mascara
+D 0x5595 0x5697 dibujo_5595 el tipo 7: 32 por 32 puntos, con su mascara
+D 0x5697 0x5799 dibujo_5697 el tipo 10: 32 por 32 puntos, con su mascara
+D 0x5799 0x589B dibujo_5799 el tipo 10: 32 por 32 puntos, con su mascara
+D 0x589B 0x591D dibujo_589B el tipo 16: 32 por 16 puntos, con su mascara
+D 0x591D 0x59AF dibujo_591D el tipo 16: 24 por 24 puntos, con su mascara
+D 0x59AF 0x5B71 dibujo_59AF el tipo 16: 32 por 56 puntos, con su mascara
+D 0x5B71 0x5C73 dibujo_5B71 el tipo 9: 32 por 32 puntos, con su mascara
+D 0x5C73 0x5D75 dibujo_5C73 el tipo 9: 32 por 32 puntos, con su mascara
+D 0x5D75 0x5DD7 dibujo_5D75 el tipo 2: 24 por 16 puntos, con su mascara
+D 0x5DD7 0x5E39 dibujo_5DD7 el tipo 2: 24 por 16 puntos, con su mascara
+D 0x5E39 0x5E9B dibujo_5E39 el tipo 2: 24 por 16 puntos, con su mascara
+D 0x5E9B 0x5EFD dibujo_5E9B el tipo 2: 24 por 16 puntos, con su mascara
+D 0x5EFD 0x5F5F dibujo_5EFD el tipo 2: 24 por 16 puntos, con su mascara
+D 0x5F5F 0x5FC1 dibujo_5F5F el tipo 2: 24 por 16 puntos, con su mascara
+D 0x5FC1 0x60B3 dibujo_5FC1 el tipo 5: 24 por 40 puntos, con su mascara
+D 0x60B3 0x60D5 dibujo_60B3 el tipo 5: 8 por 16 puntos, con su mascara
+D 0x60D5 0x6107 dibujo_60D5 el tipo 5: 24 por 8 puntos, con su mascara
+D 0x6107 0x6139 dibujo_6107 el tipo 5: 24 por 8 puntos, con su mascara
+D 0x6139 0x619B dibujo_6139 el tipo 18: 16 por 24 puntos, con su mascara
+D 0x619B 0x61FD dibujo_619B el tipo 18: 16 por 24 puntos, con su mascara
+D 0x61FD 0x628F dibujo_61FD el tipo 18: 24 por 24 puntos, con su mascara
+D 0x628F 0x6321 dibujo_628F el tipo 18: 24 por 24 puntos, con su mascara
+D 0x6321 0x63B3 dibujo_6321 el tipo 18: 24 por 24 puntos, con su mascara
+D 0x63B3 0x6445 dibujo_63B3 el tipo 18: 24 por 24 puntos, con su mascara
+D 0x6445 0x64D7 dibujo_6445 el tipo 18: 24 por 24 puntos, con su mascara
+D 0x64D7 0x6569 dibujo_64D7 el tipo 18: 24 por 24 puntos, con su mascara
+D 0x6569 0x65EB dibujo_6569 el tipo 4: 16 por 32 puntos, con su mascara
+D 0x65EB 0x664D dibujo_65EB el tipo 4: 24 por 16 puntos, con su mascara
+D 0x664D 0x66AF dibujo_664D el tipo 4: 24 por 16 puntos, con su mascara
+D 0x66AF 0x6711 dibujo_66AF el tipo 4: 24 por 16 puntos, con su mascara
+D 0x6711 0x6773 dibujo_6711 el tipo 4: 24 por 16 puntos, con su mascara
+D 0x6773 0x6875 dibujo_6773 el tipo 6: 32 por 32 puntos, con su mascara
+D 0x6875 0x6977 dibujo_6875 el tipo 6: 32 por 32 puntos, con su mascara
+D 0x6977 0x69B9 dibujo_6977 el tipo 13: 16 por 16 puntos, con su mascara
+D 0x69B9 0x69FB dibujo_69B9 el tipo 13: 16 por 16 puntos, con su mascara
+D 0x69FB 0x6A3D dibujo_69FB el tipo 13: 16 por 16 puntos, con su mascara
+D 0x6A3D 0x6A7F dibujo_6A3D el tipo 13: 16 por 16 puntos, con su mascara
+D 0x6A7F 0x6AC1 dibujo_6A7F el tipo 13: 16 por 16 puntos, con su mascara
+D 0x6AC1 0x6BC3 dibujo_6AC1 el tipo 14: 32 por 32 puntos, con su mascara
+D 0x6BC3 0x6CC5 dibujo_6BC3 el tipo 14: 32 por 32 puntos, con su mascara
+D 0x6CC5 0x6D07 dibujo_6CC5 el tipo 17: 16 por 16 puntos, con su mascara
+D 0x6D07 0x6D99 dibujo_6D07 el tipo 17: 24 por 24 puntos, con su mascara
+D 0x6D99 0x6E9B dibujo_6D99 el tipo 17: 32 por 32 puntos, con su mascara
+D 0x6E9B 0x702D dibujo_6E9B el tipo 17: 40 por 40 puntos, con su mascara
+D 0x702D 0x712F dibujo_702D el tipo 17: 32 por 32 puntos, con su mascara
+D 0x712F 0x72C1 dibujo_712F el tipo 17: 40 por 40 puntos, con su mascara
+D 0x7471 0x7519 tipos Ocho bytes por tipo: margenes, rutina, estados y posturas
+D 0x7519 0x751F estados_0 Las rutinas de los estados del tipo 0
+D 0x751F 0x7523 estados_1 Las rutinas de los estados del tipo 1
+D 0x7523 0x7527 estados_2 Las rutinas de los estados del tipo 2
+D 0x7527 0x7529 estados_7 Las rutinas de los estados del tipo 7
+D 0x7529 0x752B estados_9 Las rutinas de los estados del tipo 9
+D 0x752B 0x752D estados_5 Las rutinas de los estados del tipo 5
+D 0x752D 0x7531 estados_13 Las rutinas de los estados del tipo 13
+D 0x7531 0x7533 estados_14 Las rutinas de los estados del tipo 14
+D 0x7533 0x7535 estados_10 Las rutinas de los estados del tipo 10
+D 0x7535 0x7539 estados_15 Las rutinas de los estados del tipo 15
+D 0x7539 0x753D estados_16 Las rutinas de los estados del tipo 16
+D 0x753D 0x7545 estados_18 Las rutinas de los estados del tipo 18
+D 0x7545 0x7553 estados_19 Las rutinas de los estados del tipo 19
+D 0x7553 0x7557 estados_20 Las rutinas de los estados del tipo 20
+D 0x7557 0x755B posturas_1 Los dibujos del tipo 1
+D 0x755B 0x7573 posturas_2 Los dibujos del tipo 2
+D 0x7573 0x7577 posturas_3 Los dibujos del tipo 3
+D 0x7577 0x757F posturas_4 Los dibujos del tipo 4
+D 0x757F 0x7583 posturas_5 Los dibujos del tipo 5
+D 0x7583 0x7587 posturas_6 Los dibujos del tipo 6
+D 0x7587 0x758B posturas_7 Los dibujos del tipo 7
+D 0x758B 0x7593 posturas_8 Los dibujos del tipo 8
+D 0x7593 0x7597 posturas_9 Los dibujos del tipo 9
+D 0x7597 0x759B posturas_10 Los dibujos del tipo 10
+D 0x759B 0x759D posturas_11 Los dibujos del tipo 11
+D 0x759D 0x75A5 posturas_12 Los dibujos del tipo 12
+D 0x75A5 0x75B9 posturas_13 Los dibujos del tipo 13
+D 0x75B9 0x75BD posturas_14 Los dibujos del tipo 14
+D 0x75BD 0x75C3 posturas_0 Los dibujos del tipo 0
+D 0x75C3 0x75F3 posturas_15 Los dibujos del tipo 15
+D 0x75F3 0x75F7 posturas_16 Los dibujos del tipo 16
+D 0x75F7 0x7617 posturas_17 Los dibujos del tipo 17
+D 0x7617 0x762F posturas_18 Los dibujos del tipo 18
+D 0x762F 0x7653 posturas_19 Los dibujos del tipo 19
+D 0x7653 0x7655 posturas_20 Los dibujos del tipo 20
+D 0x7655 0x765B restos_7655 Direcciones de otro montaje
+D 0x765B 0x7670 colores_de_cada_tipo El color de cada tipo de ficha; 0, el de la zona
+D 0x7670 0x7698 teclas Fila, tecla y mando, de tres en tres: parar, abandonar, direcciones y disparo
+D 0x7698 0x7699 medidas Alto de cada tipo; aqui no choca nadie
+D 0x7699 0x76F9 fichas_del_poblado Los que salen al empezar: tipo, dato, Y y X
+D 0x76F9 0x76FE pasos_rayo_cae Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x76FE 0x7703 pasos_pez_salta Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x7703 0x7708 pasos_dos_posturas Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x7708 0x770D pasos_hoguera Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x770D 0x7713 suelta_el_del_cuerno Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x7713 0x7719 suelta_el_que_toca Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x7719 0x771F suelta_chimenea Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x771F 0x7724 pasos_humo_se_deshace Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x7724 0x7732 tramos_pajaro_vuela Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x7732 0x773A recorridos_de_la_paloma Las tres listas de tramos al llegar
+D 0x773A 0x7742 recorridos_de_la_paloma_al_irse Las dos listas
+D 0x7742 0x7784 tramos_de_la_paloma Cuanto dura cada tramo y hacia donde
+D 0x7784 0x7789 pasos_nube_y_aparece Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x7789 0x778E pasos_mago_seniala Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x778E 0x7799 pasos_cerdo_1 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x7799 0x77A9 pasos_cerdo_2 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x77A9 0x77B4 pasos_cerdo_3 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x77B4 0x77BF tramos_heroe_sale Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x77BF 0x77CA tramos_heroe_mira Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x77CA 0x77D5 tramos_heroe_piensa Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x77D5 0x77E3 tramos_heroe_anda Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x77E3 0x77EE tramos_heroe_llega Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x77EE 0x77F9 tramos_erizo Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x7BA3 0x7BB8 a_quien_senala Tipo, estado y ficha de cada enano que pasa a cerdo
+D 0x7D5F 0x7D60 restos_7D5F Un byte: de aqui cuentan las cifras
+D 0x7D60 0x7D65 cuadros_que_se_espera_entre_imagenes Cuadros que se espera entre imagenes
+D 0x7D65 0x7D67 x_de_la_ventana X de la ventana
+D 0x7D67 0x7D7B y_de_la_ventana Y de la ventana
+D 0x7D7B 0x7D7D los_puntos_del_fondo Los puntos del fondo
+D 0x7D7D 0x7D85 las_zonas_de_color Las zonas de color
+D 0x7D85 0x7D89 las_fichas_que_se_ponen Las fichas que se ponen
+D 0x7D89 0x7D8B columna_de_la_ventana_en_la_pantalla Columna de la ventana en la pantalla
+D 0x7D8B 0x7D8D linea_de_la_ventana_en_la_pantalla Linea de la ventana en la pantalla
+D 0x7D8D 0x7D8F ancho_de_la_ventana_en_puntos Ancho de la ventana, en puntos
+D 0x7D8F 0x7D91 alto_de_la_ventana_en_puntos Alto de la ventana, en puntos
+D 0x82A2 0x82E2 pintores Las 32 rutinas de pintar: con mascara o sin ella, del reves, y en media columna
+D 0x8648 0x86C9 bits_del_reves Cada numero, con sus bits al reves; los dos nibbles por separado
+D 0x86C9 0x8749 nibble_a_puntos Cada byte de mascara y tinta, pasado a lo que se pinta
+D 0x8749 0x874B h_timi_la_direccion H.TIMI, la direccion
+D 0x87ED 0x87F5 direcciones Los bits de cada direccion de la palanca
+D 0x89DD 0x89E3 colores_del_rayo Los seis que van pasando
+D 0x8A00 0x8A01 silencio Fin de partitura
+D 0x8A01 0x8A2A sonido_rayo El rayo y el mago
+D 0x8A2A 0x8B89 musica_voz_1 La musica, canal A
+D 0x8B89 0x8C47 musica_voz_2 La musica, canal C
+D 0x8C47 0x8CAB musica_voz_3 La musica, canal B
+D 0x8CAB 0x8CCB ordenes_de_musica Las quince rutinas
+D 0x8CCB 0x8CCC envolvente_vacia 0x80: no hace nada
+D 0x90BD 0x90BE las_teclas_de_ahora Las teclas de ahora
+D 0x90BE 0x90BF las_teclas_de_antes Las teclas de antes
+D 0x90BF 0x90C0 se_deja_a_medias_la_vuelta_por_las_fic Se deja a medias la vuelta por las fichas
+D 0x90C0 0x90C2 la_semilla_del_azar La semilla del azar
+D 0x90C2 0x90C4 su_x_antes_de_moverse Su X, antes de moverse
+D 0x90C4 0x90C6 su_y_antes_de_moverse Su Y, antes de moverse
+D 0x90C6 0x90C7 alto_del_que_se_mira Alto del que se mira
+D 0x90C7 0x90CD ancho_del_que_se_mira Ancho del que se mira
+D 0x90CD 0x90DF cuadros_que_han_pasado Cuadros que han pasado
+D 0x90DF 0x90E1 x_de_la_esquina_de_la_ventana_en_punto X de la esquina de la ventana, en puntos
+D 0x90E1 0x90E3 y_de_la_esquina_de_la_ventana_en_punto Y de la esquina de la ventana, en puntos
+D 0x90E3 0x90E5 columnas_que_se_recortan_del_trozo Columnas que se recortan del trozo
+D 0x90E5 0x90E7 lineas_que_se_recortan_del_trozo Lineas que se recortan del trozo
+D 0x90E7 0x90E8 ancho_del_dibujo_en_puntos Ancho del dibujo, en puntos
+D 0x90E8 0x90E9 ancho_que_falta_por_llenar Ancho que falta por llenar
+D 0x90E9 0x90EB alto_del_dibujo Alto del dibujo
+D 0x90EB 0x90ED columna_donde_se_pinta Columna donde se pinta
+D 0x90ED 0x90EF linea_donde_se_pinta Linea donde se pinta
+D 0x90EF 0x90F1 ancho_que_se_ve Ancho que se ve
+D 0x90F1 0x90F3 alto_que_se_ve Alto que se ve
+D 0x90F3 0x90F5 la_x_de_lo_que_se_pinta La X de lo que se pinta
+D 0x90F5 0x90FB la_y_de_lo_que_se_pinta La Y de lo que se pinta
+D 0x90FB 0x90FD puntos_que_se_quedan_fuera_por_la_izqu Puntos que se quedan fuera por la izquierda
+D 0x90FD 0x90FF lineas_que_se_quedan_fuera_por_arriba Lineas que se quedan fuera por arriba
+D 0x90FF 0x9101 lo_que_se_salta_de_los_colores Lo que se salta de los colores
+D 0x9101 0x9103 el_dibujo_que_se_repite El dibujo que se repite
+D 0x9103 0x9105 los_colores_que_tocan Los colores que tocan
+D 0x9105 0x9107 donde_van_los_colores_en_el_cuadro Donde van los colores en el cuadro
+D 0x9107 0x9108 alto_del_dibujo_que_se_repite Alto del dibujo que se repite
+D 0x9108 0x910B ancho_del_dibujo_que_se_repite Ancho del dibujo que se repite
+D 0x910B 0x910D ancho_del_dibujo_en_medias_columnas Ancho del dibujo, en medias columnas
+D 0x910D 0x910E si_va_sin_mascara Si va sin mascara
+D 0x910E 0x910F si_va_del_reves Si va del reves
+D 0x910F 0x9110 si_cae_en_media_columna Si cae en media columna
+D 0x9110 0x9111 si_es_un_dibujo_de_fondo Si es un dibujo de fondo
+D 0x9111 0x9112 si_empieza_en_media_columna Si empieza en media columna
+D 0x9112 0x9114 el_color_o_donde_estan El color, o donde estan
+D 0x9114 0x9118 si_lleva_sus_colores Si lleva sus colores
+D 0x9118 0x9119 el_canal_a_de_la_musica El canal A de la musica
+D 0x9119 0x9132 el_canal_a_desde_el_segundo_byte El canal A, desde el segundo byte
+D 0x9132 0x914C el_canal_b_de_la_musica El canal B de la musica
+D 0x914C 0x9166 el_canal_c_de_la_musica El canal C de la musica
+D 0x9166 0x9167 periodo_del_ruido_si_ha_cambiado Periodo del ruido, si ha cambiado
+D 0x9167 0x9168 la_mezcla_del_psg La mezcla del PSG
+D 0x9168 0x9169 que_canal_se_esta_llevando Que canal se esta llevando
+D 0x9169 0x917D la_pila_del_canal_a La pila del canal A
+D 0x917D 0x9191 la_pila_del_canal_b La pila del canal B
+D 0x9191 0x91F6 la_pila_del_canal_c La pila del canal C
+D 0x91F6 0x95DE los_colores_del_cuadro Los colores del cuadro
+D 0x95DE 0x95ED la_marca_de_antes_de_las_fichas La marca de antes de las fichas
+D 0x95ED 0x95F4 la_ficha_del_heroe La ficha del heroe
+D 0x95F4 0x95F6 la_y_del_heroe La Y del heroe
+D 0x95F6 0x95FC la_x_del_heroe La X del heroe
+D 0x95FC 0x9728 las_fichas_de_los_demas Las fichas de los demas
+D 0x9728 0x9729 la_marca_de_despues_de_las_fichas La marca de despues de las fichas
+D 0x9729 0x972A cuantos_hay_en_la_lista_de_pintar Cuantos hay en la lista de pintar
+D 0x972A 0x9769 la_lista_de_pintar_por_la_y_de_los_pie La lista de pintar, por la Y de los pies
+D 0x9769 0x976A si_nadie_toca_al_heroe_no_lo_enciende Si nadie toca al heroe: no lo enciende ninguna rutina
+D 0x976A 0x976B cuadros_de_este_segundo Cuadros de este segundo
+D 0x976B 0x976E segundos_que_faltan Segundos que faltan
+D 0x976E 0x976F el_arma_del_heroe El arma del heroe
+D 0x976F 0x9770 las_letras_cogidas Las letras cogidas
+D 0x9770 0x9772 donde_esta_el_que_espera_la_paloma Donde esta el que espera la paloma
+D 0x9772 0xA800 el_final_de_las_variables El final de las variables
+C 0x72F7 cada tramo son tres bytes
+C 0x7384 nada que hacer
+C 0x7FF8 cada pieza son cinco bytes
+C 0x7FF9 cada pieza son cinco bytes
+C 0x8034 la diferencia es positiva: empieza dentro de la ventana
+C 0x807F la diferencia es positiva: empieza dentro de la ventana
+C 0x8396 la otra media celda
+C 0x83C2 la otra media celda
+C 0x83D7 la otra media celda
+C 0x8938 la otra media celda
+C 0x89B3 la otra media celda

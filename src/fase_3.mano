@@ -1,0 +1,1736 @@
+# Sirwood, fase_3: lo escrito a mano
+L 0x7175 trampilla Se cae por ella al nivel que diga
+L 0x8810 da_la_vuelta_a_dibujos Los que diga la lista
+L 0x8176 repite_el_dibujo Hasta llenar su rectangulo
+L 0x7DCC vuelca_en_la_vram El cuadro a la pantalla, fila a fila
+L 0x87EA suelto_rueda_hacia_abajo Las cuatro ultimas lineas, arriba; nadie la llama
+L 0x87C8 suelto_rueda_un_dibujo Cada linea, un byte a un lado; nadie la llama
+L 0x873F suelto_fila_siguiente 32 mas; nadie la llama
+L 0x86DC suelto_letra_a_vram Ocho lineas de una letra a la VRAM; nadie la llama
+L 0x857E suelto_sin_interrupciones Un DI antes de la copia; nadie entra por aqui
+L 0x8324 suelto_copia_y_baja Copia una fila y pasa a la siguiente; nadie la llama
+L 0x7E6B suelto_suma_sin_cuadrar B y C con el sitio de la ventana; nadie la llama
+L 0x6FF9 suelto_a_menos_de Acarreo si el heroe esta a menos de BC por la derecha; nadie la llama
+L 0x6FEB suelto_se_quita_por_detras Si el heroe ya ha pasado y no se ve; nadie la llama
+L 0x6893 suelto_suma_de Restos de otra rutina; nadie la llama
+L 0x679C suelto_cuanto_falta_en_y HL, hasta el heroe; nadie la llama
+L 0x46F9 suelto_solo_el_estado Llamaria solo a la rutina del estado; nadie la llama
+L 0x43E3 suelto_marca_5 Le pone el bit 5 en la lista; nadie la llama
+L 0x43DC suelto_marca_6 Le pone el bit 6 en la lista; nadie la llama
+L 0x467C suelto_segun_velocidad Elegiria lado por el signo de la velocidad; nadie la llama
+L 0x45F7 mueve_por_tramos_animado Una lista de tramos, cambiando de postura
+L 0x8992 pon_nueve_colores Los de la lista
+L 0x8979 escribe_en_el_cuadro Una cadena acabada en cero
+L 0x895E pinta_el_letrero Puntos y record, arriba
+L 0x894F borra_un_punto Del cuadro, con esa mascara
+L 0x87C2 suelto_da_la_vuelta Le daria la vuelta al dibujo que diga la lista; nadie la llama
+L 0x87C1 mueve_el_agua Aqui no se mueve nada
+L 0x8752 letra_o_nada Acarreo si es un espacio
+L 0x86F3 letra_en_el_cuadro Ocho lineas de una letra
+L 0x832B copia_una_fila Treinta y dos bytes
+L 0x8223 pinta_lo_recortado Puntos y colores, de frente o encima
+L 0x8123 borra_el_cuadro De negro
+L 0x793D pinta_la_escena Las tres capas, y las fichas entre la primera y la segunda
+L 0x7870 ventana_a_lo_ancho Con sus dos topes
+L 0x785C no_vuelve_atras Tope del jefe: el heroe no puede retroceder
+L 0x7840 mueve_la_ventana Detras del heroe
+L 0x755C suma_a_la_x A, con su signo
+L 0x715E ha_cambiado_de_zona Acarreo si el obstaculo que pisa lleva a otra zona
+L 0x6A03 empieza_el_nivel Quita a todos y saca el letrero de LEVEL con su numero
+L 0x649C lista_de_la_capa IX, lo que hay en esta pantalla; Z si nada
+L 0x6354 pinta_trozo Un dibujo del decorado, solo o repetido
+L 0x6334 pinta_capa La A del decorado, de la pantalla en que esta
+L 0x782B una_imagen Mueve a todos, el decorado, y a la pantalla
+L 0x0103 entrada La pantalla, el record, y a la portada
+L 0x010D otra_vez Una partida mas, o la portada
+L 0x0113 vuelta Llama una y otra vez a la rutina de cada imagen
+L 0x0118 salta_al_estado Salta a la rutina que diga 0x011C
+L 0x011E empieza La portada o el juego
+L 0x0132 suelto_pausa Miraria la pausa; nadie lo llama
+L 0x0150 partida_nueva Puntos, energia y zona, al principio
+L 0x0179 ventana_al_principio Sin tope
+L 0x0191 puntos_de_la_otra_fase Los que hubiera en 0x0080, detras de AIGOR
+L 0x01CA limpia_fichas Las fichas desde HL, a cero
+L 0x01E6 mira_pausa Abandonar y parar
+L 0x01F6 espera_soltar Hasta que se suelte
+L 0x01FE espera_pausa Hasta que se vuelva a pulsar
+L 0x0206 acaba_el_programa Pasa a la portada, o al reves
+L 0x020E cambia_de_modo De la portada al juego, y al reves
+L 0x0219 entra_en_la_zona Pone sus capas, sus topes y los que tocan
+L 0x0265 zona_siguiente LEVEL 1, 2...
+L 0x026E pon_a_los_primeros El heroe, o los letreros de la portada
+L 0x029C silencio Las tres voces, a nada
+L 0x02A8 musica_en_marcha Las tres partituras
+L 0x4336 apunta_su_sitio Recuerda de que lista ha salido
+L 0x4340 deja_en_la_lista Para cuando entre en la ventana
+L 0x4357 esta_a_la_vista Acarreo si cae cerca de la ventana
+L 0x436B cae_cerca Lo mismo, con esos margenes
+L 0x4392 sale_de_la_ventana Quita la ficha y guarda donde se ha quedado
+L 0x43EA su_sitio_en_la_lista HL; Z si no tiene
+L 0x43F5 entre_dos_topes Acarreo si cae dentro, con su margen
+L 0x440D datos_del_tipo IY, los ocho bytes de su tipo
+L 0x4410 datos_de_tipo_l Lo mismo, del tipo L
+L 0x4420 mira_la_lista Saca a los del nivel que entran en la ventana
+L 0x447C a_la_vista_en_la_lista Acarreo si el de la lista cae cerca
+L 0x4493 hueco_y_a_cero Una ficha libre, limpia
+L 0x449C pon_la_lista Los de la lista IX, en las fichas o en la reserva
+L 0x44B0 pon_uno_de_la_lista Hasta el 0xFF
+L 0x44DE donde_ira A la ficha ya, o a esperar en la lista
+L 0x4500 rellena_la_ficha Tipo, vida y sitio
+L 0x451F pon_sus_datos Tipo, lo que suelta, Y y X
+L 0x4536 anima_marcha_atras A, la postura siguiente, negada
+L 0x4540 salta_con_curva Sube por su curva y cae al suelo
+L 0x45B2 anda_hasta_el_borde Y cae si se acaba el suelo
+L 0x45EE anima_quieto Solo la postura
+L 0x45F3 mueve_por_tramos Una lista de tramos: cuanto dura y hacia donde
+L 0x4619 vuela_recto Hasta que topa con algo
+L 0x4636 avanza_mirando Hacia el lado al que mira
+L 0x4644 tramo_siguiente De la lista IY; acarreo si se ha acabado
+L 0x4684 elige_lado Dos posturas mas alla si mira a la izquierda
+L 0x468C anima_y_anda La postura siguiente, con lo que dura cada una
+L 0x46A3 suma_velocidad La velocidad, a la posicion
+L 0x46D3 mueve_a_todos Recorre las fichas y llama a la rutina de cada una
+L 0x46D7 mueve_uno_a_uno Hasta el 0xFF del final
+L 0x4706 mueve_a_uno Su rutina, y despues la de su estado
+L 0x4754 llama_a_su_rutina Salta a la de IY
+L 0x4762 salta_a_hl Si no es cero
+L 0x64CB mira_losetas Con que ha topado, en los bits altos de +1
+L 0x64DE mira_sin_mover Mira sin corregir la posicion
+L 0x64E0 mira_obstaculos Los obstaculos de esta pantalla
+L 0x64F0 mira_los_obstaculos Uno a uno
+L 0x64F3 mira_las_puertas Si topa con una, hace lo suyo
+L 0x6506 puerta_del_lado La de los lados
+L 0x650E rutina_de_la_puerta La que lleva apuntada, con su dato
+L 0x6518 hay_algo Que hay donde esta
+L 0x6525 que_hay_aqui En la otra lista de rectangulos
+L 0x6537 lista_de_la_pantalla La de la pantalla donde esta la ficha
+L 0x6541 lista_de_la_pantalla_2 Lo mismo, de la pantalla que diga L
+L 0x6547 abre_lista IY, la lista; B, cuantos lleva
+L 0x6553 se_cortan Acarreo si no se cortan dos tramos
+L 0x6561 recorre_obstaculos Uno a uno: acarreo si lo corta en X y en Y
+L 0x65AC obstaculo_siguiente Pasa al siguiente, o acaba si ya ha topado por los dos lados
+L 0x65BF topa_con_este Lo corta: por que lado ha entrado
+L 0x65D1 topa_arriba_o_abajo Segun hacia donde va
+L 0x6606 topa_a_los_lados Segun hacia donde va
+L 0x6632 pisa_el_suelo Se queda encima
+L 0x666F da_con_el_techo Se queda debajo
+L 0x669C pared_a_la_izquierda Se queda al lado
+L 0x66C9 pared_a_la_derecha Se queda al lado
+L 0x6706 multiplica HL = A x DE
+L 0x6718 resto C, el resto de dividir DE entre A
+L 0x6719 divide DE entre A; el resto, en C
+L 0x672D azar Un numero al azar en A
+L 0x674E mezcla_azar La postura siguiente
+L 0x6761 paso_de_animacion Cuando toca
+L 0x6787 resta_x Lo que falta en X hasta el borde
+L 0x678A cuanto_falta_en_x HL, sin signo; acarreo si esta a la izquierda
+L 0x67B1 se_tocan_en_x Acarreo si los dos anchos se cortan
+L 0x67D3 se_tocan_en_y Acarreo si los dos altos se cortan
+L 0x67F5 medidas_de_la_ficha Ancho y alto para chocar
+L 0x67F8 medidas_de_l Lo mismo, del tipo L
+L 0x6809 tamano_a_bc Lo mismo, en BC
+L 0x681D crea_ficha De los bytes de HL, al lado de IX
+L 0x6868 busca_hueco_2 Un hueco entre las ultimas fichas
+L 0x686E donde_nace El sitio donde sale, segun quien lo suelta
+L 0x6872 libre_mira Mira si la ficha esta en uso
+L 0x687D suelta_algo Crea una ficha en un hueco de los que hay desde IY
+L 0x6895 extiende_c B, el signo de C
+L 0x689C pinta_los_puntos Los puntos y el record
+L 0x689D pinta_los_puntos_2 Los puntos y el record
+L 0x68B7 a_cinco_cifras En la cadena IY
+L 0x68FE letrero_press_fire Baja hasta su sitio
+L 0x6910 dragon_de_la_portada El que se mueve solo; con el disparo, a jugar
+L 0x6919 dragon_entra Primer recorrido
+L 0x693E dragon_su_curva Los tramos que siguen
+L 0x6947 dragon_baila Segundo recorrido
+L 0x6962 dragon_arrastra Mueve tambien de donde cuelga
+L 0x6974 dragon_espera Unas cuantas veces
+L 0x69B9 el_final_del_heroe Se tumba, y a la portada
+L 0x69DC pon_el_letrero_de_nivel El dibujo de LEVEL, en medio
+L 0x69EA pon_en_la_ventana DE y BC desde la esquina de la ventana
+L 0x6A1C letrero_de_nivel Unas imagenes, y a la zona siguiente
+L 0x6A29 todo_parado Los demas, quietos
+L 0x6A2F arma_en_el_suelo Al cogerla, cambia la del heroe
+L 0x6A33 arma_en_el_suelo_2 Al cogerla, cambia la del heroe
+L 0x6A50 arma_recta Sale a media altura
+L 0x6A91 nube_de_humo Al acabar, deja o no una cosa
+L 0x6AAE deja_una_cosa Escudo, frasco o reloj
+L 0x6ADF que_cosa_deja Al azar
+L 0x6AF3 nube_sin_nada Solo el humo
+L 0x6B00 nube_que_sube Se va para arriba
+L 0x6B14 objeto_quieto Cae y se queda quieto
+L 0x6B20 cosa_cae Y espera un poco
+L 0x6B42 cosa_parpadea Ya es un frasco malo, y se va a ir
+L 0x6B54 suelta_un_perro Una tanda de tres
+L 0x6B6F suelta_si_toca HL, a quien; D, cuanto aguanta
+L 0x6B8C le_toca_salir_a_uno Suelta uno y pone musica; acarreo si no toca
+L 0x6BB8 perro_corre Hacia el heroe
+L 0x6BCD perro_salta Al tenerlo cerca
+L 0x6BDC perro_se_va Si queda muy abajo
+L 0x6BED brazo_quieto El de la armadura, esperando
+L 0x6C01 brazo_se_mueve El de la armadura, hacia fuera
+L 0x6C1F cuanto_espera Al azar
+L 0x6C29 suelta_tres_duendes Uno detras de otro
+L 0x6C76 duende Anda, con su escudo o su baston
+L 0x6C94 duende_que_sigue Al de delante
+L 0x6CA3 duende_tira Su baston
+L 0x6CCD postura_del_duende Segun cual de los tres
+L 0x6CDB baston_vuela Con su curva
+L 0x6CE9 ogro_aparece Y ya no se vuelve atras
+L 0x6CFF ogro_avanza Hasta que lanza
+L 0x6D17 ogro_recula Hasta que lanza
+L 0x6D2B ogro_sin_bola Espera a que vuelva
+L 0x6D30 ogro_lanza_la_bola Con su cadena
+L 0x6D4B bola_sale De la mano
+L 0x6D5E bola_va Por sus tramos
+L 0x6D6D bola_vuelve A la mano
+L 0x6D89 suelta_un_arquero Una tanda de cuatro
+L 0x6D99 uno_menos_del_grupo Descuenta en quien lo solto
+L 0x6DA5 quien_lo_solto IY
+L 0x6DAF arquero Anda y dispara
+L 0x6DDB flecha Recta
+L 0x6DE2 suelta_un_caballero Una tanda de tres
+L 0x6DFC caballero_vuela Subiendo y bajando
+L 0x6E3B encapuchado Vuela rebotando, y tira anillos
+L 0x6E60 rebota Hacia el otro lado
+L 0x6E68 encapuchado_tira Hacia el heroe
+L 0x6E87 anillo Recto
+L 0x6E8E la_salida Con las seis cosas, se abre la zona siguiente
+L 0x6EAB pon_la_salida El letrero
+L 0x6ED4 ventana_a_la_salida Se mueve sola hasta alli
+L 0x6EF3 mago_vencido Cae, espera, y el final
+L 0x6F20 anda_y_se_vuelve En los bordes
+L 0x6F2E anda_hasta_el_borde_y_vuelve Acarreo si ha girado
+L 0x6F44 le_da_la_espalda Z si no mira al heroe
+L 0x6F52 da_la_vuelta Mira hacia el otro lado
+L 0x6F5C mira_al_heroe Hacia donde este
+L 0x6F75 cerca_del_borde Acarreo si se le acaba el suelo
+L 0x6F9A uno_menos_de_la_tanda Descuenta uno de los que salen seguidos
+L 0x6FB1 alto_de_la_tanda Los cuatro bits de arriba
+L 0x6FBF tope_del_jefe Ya no se puede volver atras
+L 0x6FC9 cae_al_suelo Z si no ha llegado
+L 0x6FD8 parpadea Se ve y no se ve
+L 0x7001 heroe_mas_alla_de Acarreo si el heroe esta a menos de BC, a cualquier lado
+L 0x7008 suelta_esto Suelta lo que diga HL, en un hueco de los normales
+L 0x7011 cada_tantas Cada E imagenes; Z cuando toca
+L 0x702A cuelga_de Guarda de donde cuelga, y se aparta DE y BC
+L 0x7057 mueve_el_ancla_en_x BC mas
+L 0x7065 mueve_el_ancla_en_y BC mas
+L 0x7073 el_arma_ha_dado Se deshace, con su ruido
+L 0x7084 se_hace_humo Con el ruido de la explosion
+L 0x70A3 chispa Deja de ser lo que era
+L 0x70B0 humo_que_sube Con dos trozos
+L 0x70B3 humo_colgado De HL
+L 0x70BF muere_el_heroe Todo se para
+L 0x70C3 muere_esta_ficha Todo se para
+L 0x70DE revienta_todo El reloj de arena: limpia la pantalla
+L 0x70FF mira_uno_a_uno Los doce
+L 0x7126 rutina_al_reventar Segun el tipo
+L 0x7140 revienta_al_de_la_tanda Humo, y uno menos
+L 0x7146 musica_de_peligro Suenan las tres voces
+L 0x7152 entra_en_otro_nivel Si la zona ha cambiado, el letrero de nivel
+L 0x7189 toca_al_heroe Acarreo si la ficha IX lo toca
+L 0x71A8 toca_con_el_cuerpo Sin agacharse
+L 0x71B2 le_da_un_arma Acarreo si una de las cuatro toca a IX
+L 0x71D8 se_tocan Acarreo si las dos fichas se cortan
+L 0x71ED golpe_del_brazo Hiere si esta fuera
+L 0x7206 vida_del_encapuchado El jefe del final
+L 0x7210 vida_del_jefe_final Hace falta el arma 3
+L 0x7235 vida_del_ogro Hace falta el arma 2
+L 0x724F vida_de_la_bola Hiere, y no muere
+L 0x7258 hace_falta_el_arma B, la clase; si no, nada
+L 0x727B vida_del_duende De frente, su escudo lo para
+L 0x72A4 vida_del_arquero Muere con unas cuantas
+L 0x72AB vida_del_caballero Empuja al heroe
+L 0x72CD vida_del_perro Hiere poco
+L 0x72D5 muere_a_golpes Acarreo si se acaba
+L 0x72D9 uno_de_vida_menos Acarreo si se acaba
+L 0x72EB cosa_mala_o_explosion El reloj de arena revienta a todos; si ya se ha vuelto frasco, hiere
+L 0x7306 coge_el_objeto Uno mas de los seis
+L 0x731E coge_la_cosa Energia y puntos; si ya se ha vuelto frasco, los quita
+L 0x7340 sonido_de_coger Suena en dos voces
+L 0x734C hiere_y_se_deshace Flechas y bastones
+L 0x7359 quita_energia C; si se acaba, muere
+L 0x737E suma_puntos C centenas; con el bit 7, las resta
+L 0x73AA el_heroe Mira en que puerta esta; si se cae, muere
+L 0x73BE heroe_en_pie Disparo, salto, agacharse, andar
+L 0x73C2 heroe_en_pie_2 Disparo, salto, agacharse, andar
+L 0x73E1 heroe_quieto Se queda quieto, y cae si no hay suelo
+L 0x73FC anda_a_la_derecha Mira hacia alli
+L 0x7402 anda_a_la_izquierda Mira hacia alli
+L 0x7408 anda Hasta el borde; sube las escaleras
+L 0x7422 dispara_de_pie Tira el arma
+L 0x7426 tira_el_arma Si queda hueco para otra
+L 0x7433 pon_el_arma De la clase que tenga
+L 0x746E heroe_agachado Agachado, y puede disparar
+L 0x74AD gira Segun el mando
+L 0x74C1 heroe_salta Coge impulso y sube
+L 0x7508 dispara_en_el_aire Lo mismo que de pie
+L 0x7523 heroe_golpeado Sale despedido
+L 0x7537 lo_empuja Hacia el lado contrario
+L 0x7546 sube_el_escalon Si es bajo
+L 0x7554 avanza_ocho Hacia donde mira
+L 0x756E sube_bc Puntos hacia arriba
+L 0x757D alto_del_escalon Acarreo si es demasiado
+L 0x78D6 ventana_a_lo_alto Con sus dos topes
+L 0x7983 pinta_las_fichas De atras adelante
+L 0x7986 pinta_por_orden De los de mas atras a los de mas adelante
+L 0x7995 pinta_uno_a_uno Los de la lista
+L 0x79B2 ordena_por_y Hace la lista de los que hay, por la Y de los pies
+L 0x79E6 mete_en_orden Mete uno en su sitio de la lista
+L 0x7A35 pinta_una_ficha La de IX
+L 0x7A5D busca_dibujo HL, el dibujo del tipo L y la postura C
+L 0x7A7F medidas_del_dibujo Ancho, alto y si lleva colores
+L 0x7AC2 color_de_la_ficha El de su tipo, o segun donde este
+L 0x7ADF busca_el_color Segun la X
+L 0x7AF8 pinta_un_dibujo Si cae dentro de la ventana
+L 0x7B2F recorta_el_dibujo Lo que cae dentro
+L 0x7B46 donde_se_pinta DE, su sitio en el cuadro; acarreo si no se ve
+L 0x7B5D pinta_por_piezas Una figura hecha de varias
+L 0x7BC5 pieza_de_la_cadena Cada pieza, en su parte del camino del ancla a la punta
+L 0x7C1D parte_del_camino DE, A 64avos de DE
+L 0x7C58 pinta_partes_1 Una a una
+L 0x7CBD pinta_la_del_reves Con su sitio propio
+L 0x7CEB ultima_parte Si va del reves, empieza por la ultima
+L 0x7CFB sitio_de_la_figura Su X y su Y
+L 0x7D04 solo_la_x Solo su X
+L 0x7D0E recorta_a_la_ventana Por los cuatro lados
+L 0x7D25 recorta_a_lo_ancho Acarreo si no se ve nada
+L 0x7DBB donde_mira_la_ventana La X y la Y de su esquina
+L 0x7DDE vuelca_una_fila Ocho lineas y sus colores
+L 0x7E40 dir_en_la_ventana DE, la direccion en el cuadro
+L 0x7E4A dir_cuadro DE, la direccion en el cuadro de B y C
+L 0x7E75 dir_vram DE, la direccion de B y C en la pantalla
+L 0x7E94 color_en_la_ventana DE, la direccion de los colores
+L 0x7E99 suelto_color_en_vram Nadie la llama
+L 0x7E9E suma_la_ventana B y C, con su sitio
+L 0x7EAB color_en_vram Lo mismo, 0x2000 mas alla
+L 0x7EB1 dir_color DE, la direccion de los colores de B y C
+L 0x7EC6 desde_donde_se_ve HL, lo que se salta del dibujo por estar fuera
+L 0x7ECD salta_lo_recortado HL, lo que hay que saltarse del dibujo
+L 0x7F06 salta_lo_recortado_2 HL, lo que hay que saltarse del dibujo
+L 0x7F4B desde_donde_el_color Lo mismo, para los colores
+L 0x7FDD pinta_puntos_y_colores Los dos
+L 0x8001 pinta_figura Elige una de las rutinas de pintar
+L 0x8035 pinta_linea Una linea de la figura
+L 0x804F pinta_a Media celda con mascara, del derecho
+L 0x8062 pinta_a2 La otra media
+L 0x8068 pinta_c2 La otra media
+L 0x8076 pinta_b Media celda con mascara, del reves
+L 0x8094 pinta_b2 La otra media
+L 0x80B3 pinta_g Encima, corrida y del reves
+L 0x80C0 pinta_e2 La otra media
+L 0x80D5 pinta_f2 La otra media
+L 0x80DF pinta_fondo_del_reves Media columna, dada la vuelta
+L 0x80F1 pinta_fondo_del_reves_2 La otra media
+L 0x8105 pinta_fondo_del_reves_3 Lo mismo, cuadrado con la columna
+L 0x8114 pinta_fondo_del_reves_4 La otra media
+L 0x8152 llena_con_la_pila B veces 32 bytes, a golpe de push
+L 0x8270 copia_trozo Linea a linea, saltando dentro de una tira de LDI
+L 0x82BC color_igual Todo de un color
+L 0x835B copia_ocho Ocho bytes
+L 0x836C cuantas_filas_hay El alto, entre ocho
+L 0x847C la_interrupcion Guarda todo y llama a la rutina 0x0038 de la BIOS
+L 0x847D interrupcion Guarda todo y llama a la rutina 0x0038 de la BIOS
+L 0x84A1 suelto_quita_gancho Devolveria el gancho a la BIOS; nadie la llama
+L 0x84AE cada_cuadro Cuenta el cuadro y lleva la musica
+L 0x84BB lee_mando Teclas y palancas, a la vez
+L 0x84CD lee_teclas C, las teclas de la lista HL
+L 0x84EB lee_palancas Las dos palancas y el cursor
+L 0x8512 suma_direccion Los bits de una direccion de la palanca
+L 0x8526 fila_del_teclado A, las teclas de esa fila que se miran
+L 0x8531 calla_el_psg Los catorce registros, a cero
+L 0x8542 al_chip El registro A del PSG, con C
+L 0x854A llama_bios La rutina IX de la BIOS
+L 0x855C a_vram A en la direccion HL de la VRAM
+L 0x856F de_vram A, lo que hay en la direccion HL
+L 0x857F a_la_vram BC bytes de HL a la direccion DE
+L 0x858B copia_vram_byte Copia un byte
+L 0x8596 copia_a_vram BC bytes de HL a la VRAM
+L 0x85BE bordes_negros El color del borde
+L 0x85CB pon_pantalla SCREEN 2, sprites de 16 y la VRAM a cero
+L 0x85FA prepara_todo Variables, pantalla y marcador
+L 0x8609 pantalla_y_gancho SCREEN 2 y la interrupcion
+L 0x8612 borra_de_a De DE a HL, a cero
+L 0x8620 pinta_el_marcador El dibujo de abajo
+L 0x864B filas_dobles Cada fila, dos veces
+L 0x867D copia_salteado A bytes a la VRAM, uno cada ocho
+L 0x869F ocho_colores Ocho lineas del mismo color
+L 0x86CE sitio_del_marcador En la VRAM, puntos y colores
+L 0x86FF llena_rectangulo De medias columnas
+L 0x871B media_columna_izquierda Pinta la izquierda
+L 0x872B media_columna_derecha La otra
+L 0x8746 linea_de_abajo HL, la linea siguiente de la pantalla
+L 0x8756 dibujo_de_letra HL, el dibujo de la letra A
+L 0x876E pinta_en_la_pantalla Un dibujo de medias columnas
+L 0x8795 media_celda_1 Del dibujo a la pantalla
+L 0x87A6 media_celda_2 Y la otra
+L 0x8827 pinta_la_energia La raya, de derecha a izquierda
+L 0x8871 pinta_el_objeto Uno mas de los seis
+L 0x888C borra_los_objetos Los seis huecos
+L 0x88A7 sitio_del_objeto En el marcador
+L 0x88B3 marca_quien_lo_lleva Apunta que la ficha que llevaba ese objeto lo suelte (0x70) o ya no (0)
+L 0x88D2 numero_del_nivel El dibujo del 1, el 2 o el 3, en el letrero
+L 0x88FA rayos_del_mago Siete, con puntos borrados al azar
+L 0x89BE cuenta_cuadros En cada interrupcion
+L 0x8B48 pon_musica HL, DE y BC, las tres partituras
+L 0x8B7D pon_efecto_libre En el primer canal callado
+L 0x8B93 esta_libre Z si el canal A calla
+L 0x8BAF pon_canal La partitura HL en el canal A
+L 0x8BB0 prepara_canal Pone el guion HL en el canal A: envolventes vacias, pila, en marcha
+L 0x8C05 toca Un cuadro de musica: los tres canales, y al PSG
+L 0x8C28 al_psg Tono, volumen y ruido, a los registros
+L 0x8CA9 lleva_canal Un canal: la nota que suena, o la orden siguiente
+L 0x8CDF mueve_volumen Un paso de la envolvente de volumen
+L 0x8D29 mueve_tono Un paso de la envolvente de tono
+L 0x8D7A lee_partitura La orden o la nota siguiente
+L 0x8D96 orden_salta La partitura sigue en otro sitio
+L 0x8DA6 orden_periodo Una nota con su periodo y su duracion
+L 0x8DFD orden_volumen La envolvente de volumen, y su paso
+L 0x8E10 orden_tono La envolvente de tono, y su paso
+L 0x8E23 orden_sigue La partitura sigue en la direccion que viene
+L 0x8E2F orden_sale Sale de la repeticion en la ultima vuelta
+L 0x8E45 orden_vuelve Vuelve de un trozo; sin trozo, se acaba
+L 0x8E76 orden_volumen_2 La envolvente de volumen, y su paso
+L 0x8E7F guarda_vuelta Guarda DE en la pila del canal
+L 0x8E90 saca_vuelta Saca DE de la pila del canal
+L 0x8EAE orden_otra_vez Otra vuelta de la repeticion
+L 0x8EC3 guarda_cuenta Guarda B en la pila del canal
+L 0x8ECD saca_cuenta Saca B de la pila del canal
+L 0x8F1F orden_fin Se acaba la partitura
+D 0x0100 0x0103 jp_viejo Un salto a 0xC000 que no se usa
+D 0x011C 0x011E la_rutina_de_cada_vuelta La rutina de cada vuelta
+D 0x01C8 0x01CA donde_se_dejan_los_puntos_de_la_fase_a Donde se dejan los puntos de la fase anterior
+D 0x02B4 0x02B7 figura_02B4 el tipo 0: 1 piezas
+D 0x02B7 0x02BC piezas_02B7 Las de el tipo 0: Y, X, X del reves y dibujo
+D 0x02BC 0x02BF figura_02BC el tipo 0: 1 piezas
+D 0x02BF 0x02C4 piezas_02BF Las de el tipo 0: Y, X, X del reves y dibujo
+D 0x02C4 0x02C7 figura_02C4 el tipo 0: 1 piezas
+D 0x02C7 0x02CC piezas_02C7 Las de el tipo 0: Y, X, X del reves y dibujo
+D 0x02CC 0x02CF figura_02CC el tipo 2: 2 piezas
+D 0x02CF 0x02D9 piezas_02CF Las de el tipo 2: Y, X, X del reves y dibujo
+D 0x02D9 0x02DC figura_02D9 el tipo 2: 2 piezas
+D 0x02DC 0x02E6 piezas_02DC Las de el tipo 2: Y, X, X del reves y dibujo
+D 0x02E6 0x02E9 figura_02E6 el tipo 2: 2 piezas
+D 0x02E9 0x02F3 piezas_02E9 Las de el tipo 2: Y, X, X del reves y dibujo
+D 0x02F3 0x02F4 cadena_02F3 el tipo 3: las piezas las lleva la ficha
+D 0x02F4 0x0302 colgantes_02F4 Los dibujos de lo que cuelga: el eslabon y la punta
+D 0x0302 0x0305 figura_0302 el tipo 4: 9 piezas
+D 0x0305 0x0332 piezas_0305 Las de el tipo 4: Y, X, X del reves y dibujo
+D 0x0332 0x0333 cadena_0332 el tipo 5: las piezas las lleva la ficha
+D 0x0333 0x0343 colgantes_0333 Los dibujos de lo que cuelga: el eslabon y la punta
+D 0x0343 0x0346 figura_0343 el tipo 23: 6 piezas
+D 0x0346 0x0364 piezas_0346 Las de el tipo 23: Y, X, X del reves y dibujo
+D 0x0364 0x0365 cadena_0364 el tipo 5: las piezas las lleva la ficha
+D 0x0365 0x0369 colgantes_0365 Los dibujos de lo que cuelga: el eslabon y la punta
+D 0x0369 0x036A cadena_0369 el tipo 5: las piezas las lleva la ficha
+D 0x036A 0x036E colgantes_036A Los dibujos de lo que cuelga: el eslabon y la punta
+D 0x036E 0x036F cadena_036E el tipo 5: las piezas las lleva la ficha
+D 0x036F 0x0373 colgantes_036F Los dibujos de lo que cuelga: el eslabon y la punta
+D 0x0373 0x0376 figura_0373 el tipo 14: 1 piezas
+D 0x0376 0x037B piezas_0376 Las de el tipo 14: Y, X, X del reves y dibujo
+D 0x037B 0x037E figura_037B el tipo 14: 1 piezas
+D 0x037E 0x0383 piezas_037E Las de el tipo 14: Y, X, X del reves y dibujo
+D 0x0383 0x0386 figura_0383 el tipo 16: 3 piezas
+D 0x0386 0x0395 piezas_0386 Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x0395 0x0398 figura_0395 el tipo 16: 3 piezas
+D 0x0398 0x03A7 piezas_0398 Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x03A7 0x03AA figura_03A7 el tipo 16: 3 piezas
+D 0x03AA 0x03B9 piezas_03AA Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x03B9 0x03BC figura_03B9 el tipo 16: 2 piezas
+D 0x03BC 0x03C6 piezas_03BC Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x03C6 0x03C9 figura_03C6 el tipo 16: 2 piezas
+D 0x03C9 0x03D3 piezas_03C9 Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x03D3 0x03D6 figura_03D3 el tipo 16: 2 piezas
+D 0x03D6 0x03E0 piezas_03D6 Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x03E0 0x03E3 figura_03E0 el tipo 16: 2 piezas
+D 0x03E3 0x03ED piezas_03E3 Las de el tipo 16: Y, X, X del reves y dibujo
+D 0x03ED 0x03F0 figura_03ED el tipo 13: 4 piezas
+D 0x03F0 0x0404 piezas_03F0 Las de el tipo 13: Y, X, X del reves y dibujo
+D 0x0404 0x0407 figura_0404 el tipo 13: 4 piezas
+D 0x0407 0x041B piezas_0407 Las de el tipo 13: Y, X, X del reves y dibujo
+D 0x041B 0x041E figura_041B el tipo 13: 4 piezas
+D 0x041E 0x0432 piezas_041E Las de el tipo 13: Y, X, X del reves y dibujo
+D 0x0432 0x0435 figura_0432 el tipo 13: 3 piezas
+D 0x0435 0x0444 piezas_0435 Las de el tipo 13: Y, X, X del reves y dibujo
+D 0x0444 0x0445 cadena_0444 el tipo 18: las piezas las lleva la ficha
+D 0x0445 0x0449 colgantes_0445 Los dibujos de lo que cuelga: el eslabon y la punta
+D 0x0449 0x044C figura_0449 el tipo 20: 2 piezas
+D 0x044C 0x0456 piezas_044C Las de el tipo 20: Y, X, X del reves y dibujo
+D 0x0456 0x0459 figura_0456 el tipo 20: 2 piezas
+D 0x0459 0x0463 piezas_0459 Las de el tipo 20: Y, X, X del reves y dibujo
+D 0x0463 0x0466 figura_0463 el tipo 20: 2 piezas
+D 0x0466 0x0470 piezas_0466 Las de el tipo 20: Y, X, X del reves y dibujo
+D 0x0470 0x0473 figura_0470 el tipo 20: 2 piezas
+D 0x0473 0x047D piezas_0473 Las de el tipo 20: Y, X, X del reves y dibujo
+D 0x047D 0x0480 figura_047D el tipo 19: 2 piezas
+D 0x0480 0x048A piezas_0480 Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x048A 0x048D figura_048A el tipo 19: 2 piezas
+D 0x048D 0x0497 piezas_048D Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x0497 0x049A figura_0497 el tipo 19: 2 piezas
+D 0x049A 0x04A4 piezas_049A Las de el tipo 19: Y, X, X del reves y dibujo
+D 0x04A4 0x04A7 figura_04A4 el tipo 24: 4 piezas
+D 0x04A7 0x04BB piezas_04A7 Las de el tipo 24: Y, X, X del reves y dibujo
+D 0x04BB 0x04BE figura_04BB el tipo 27: 2 piezas
+D 0x04BE 0x04C8 piezas_04BE Las de el tipo 27: Y, X, X del reves y dibujo
+D 0x04C8 0x050A dibujo_04C8 el tipo 7: 16 por 16 puntos, con su mascara
+D 0x050A 0x054C dibujo_050A el tipo 8: 16 por 16 puntos, con su mascara
+D 0x054C 0x058E dibujo_054C el tipo 7: 16 por 16 puntos, con su mascara
+D 0x058E 0x05D0 dibujo_058E el tipo 9: 16 por 16 puntos, con su mascara
+D 0x05D0 0x0632 dibujo_05D0 el tipo 16: 24 por 16 puntos, con su mascara
+D 0x0632 0x0694 dibujo_0632 el tipo 16: 24 por 16 puntos, con su mascara
+D 0x0694 0x06F6 dibujo_0694 el tipo 16: 24 por 16 puntos, con su mascara
+D 0x06F6 0x0778 dibujo_06F6 el tipo 16: 32 por 16 puntos, con su mascara
+D 0x0778 0x07BA dibujo_0778 el tipo 16: 8 por 32 puntos, con su mascara
+D 0x07BA 0x083C dibujo_07BA el tipo 16: 32 por 16 puntos, con su mascara
+D 0x083C 0x08BE dibujo_083C el tipo 16: 32 por 16 puntos, con su mascara
+D 0x08BE 0x0900 dibujo_08BE el tipo 12: 32 por 8 puntos, con su mascara
+D 0x0900 0x0982 dibujo_0900 el tipo 20: 32 por 16 puntos, con su mascara
+D 0x0982 0x0A04 dibujo_0982 el tipo 20: 32 por 16 puntos, con su mascara
+D 0x0A04 0x0A86 dibujo_0A04 el tipo 20: 32 por 16 puntos, con su mascara
+D 0x0A86 0x0B78 dibujo_0A86 el tipo 20: 40 por 24 puntos, con su mascara
+D 0x0B78 0x0C6A dibujo_0B78 el tipo 20: 40 por 24 puntos, con su mascara
+D 0x0C6A 0x0CBC dibujo_0C6A el tipo 22: 40 por 8 puntos, con su mascara
+D 0x0CBC 0x0E7E dibujo_0CBC el tipo 10: 56 por 32 puntos, con su mascara
+D 0x0E7E 0x1000 dibujo_0E7E el tipo 10: 48 por 32 puntos, con su mascara
+D 0x1000 0x11C2 dibujo_1000 el tipo 10: 56 por 32 puntos, con su mascara
+D 0x11C2 0x1204 dibujo_11C2 el tipo 1: 32 por 8 puntos, con su mascara
+D 0x1204 0x1266 dibujo_1204 el tipo 2: 24 por 16 puntos, con su mascara
+D 0x1266 0x12C8 dibujo_1266 el tipo 1: 24 por 16 puntos, con su mascara
+D 0x12C8 0x12DA dibujo_12C8 el tipo 26: 8 por 8 puntos, con su mascara
+D 0x12DA 0x12FC dibujo_12DA el tipo 2: 16 por 8 puntos, con su mascara
+D 0x12FC 0x133E dibujo_12FC el tipo 26: 16 por 16 puntos, con su mascara
+D 0x133E 0x13A0 dibujo_133E el tipo 24: 24 por 16 puntos, con su mascara
+D 0x13A0 0x1432 dibujo_13A0 el tipo 24: 24 por 24 puntos, con su mascara
+D 0x1432 0x14F4 dibujo_1432 el tipo 24: 24 por 32 puntos, con su mascara
+D 0x14F4 0x15F6 dibujo_14F4 el tipo 13: 32 por 32 puntos, con su mascara
+D 0x15F6 0x16F8 dibujo_15F6 el tipo 13: 32 por 32 puntos, con su mascara
+D 0x16F8 0x17FA dibujo_16F8 el tipo 13: 32 por 32 puntos, con su mascara
+D 0x17FA 0x189C dibujo_17FA el tipo 13: 40 por 16 puntos, con su mascara
+D 0x189C 0x193E dibujo_189C el tipo 13: 40 por 16 puntos, con su mascara
+D 0x193E 0x1A80 dibujo_193E el tipo 13: 32 por 40 puntos, con su mascara
+D 0x1A80 0x1AE2 dibujo_1A80 el tipo 13: 24 por 16 puntos, con su mascara
+D 0x1AE2 0x1B04 suelto_dibujo_1AE2 16 por 8 puntos: no lo usa nadie
+D 0x1B04 0x1C06 dibujo_1B04 el tipo 19: 32 por 32 puntos, con su mascara
+D 0x1C06 0x1D08 dibujo_1C06 el tipo 19: 32 por 32 puntos, con su mascara
+D 0x1D08 0x1D4A dibujo_1D08 el tipo 19: 32 por 8 puntos, con su mascara
+D 0x1D4A 0x1D8C dibujo_1D4A el tipo 19: 32 por 8 puntos, con su mascara
+D 0x1D8C 0x1DEE dibujo_1D8C el tipo 27: 24 por 16 puntos, con su mascara
+D 0x1DEE 0x1E30 suelto_dibujo_1DEE 16 por 16 puntos: no lo usa nadie
+D 0x1E30 0x1E72 dibujo_1E30 el tipo 4: 16 por 16 puntos, con su mascara
+D 0x1E72 0x1EB4 suelto_dibujo_1E72 16 por 16 puntos: no lo usa nadie
+D 0x1EB4 0x1EF6 dibujo_1EB4 el tipo 4: 16 por 16 puntos, con su mascara
+D 0x1EF6 0x1F38 suelto_dibujo_1EF6 16 por 16 puntos: no lo usa nadie
+D 0x1F38 0x1F7A dibujo_1F38 el tipo 23: 16 por 16 puntos, con su mascara
+D 0x1F7A 0x1FBC dibujo_1F7A el tipo 4: 16 por 16 puntos, con su mascara
+D 0x1FBC 0x1FFE dibujo_1FBC el tipo 4: 16 por 16 puntos, con su mascara
+D 0x1FFE 0x2040 dibujo_1FFE el tipo 4: 16 por 16 puntos, con su mascara
+D 0x2040 0x2082 dibujo_2040 el tipo 4: 16 por 16 puntos, con su mascara
+D 0x2082 0x20C4 suelto_dibujo_2082 16 por 16 puntos: no lo usa nadie
+D 0x20C4 0x2106 dibujo_20C4 el tipo 23: 16 por 16 puntos, con su mascara
+D 0x2106 0x2148 suelto_dibujo_2106 16 por 16 puntos: no lo usa nadie
+D 0x2148 0x218A suelto_dibujo_2148 16 por 16 puntos: no lo usa nadie
+D 0x218A 0x21CC dibujo_218A el tipo 23: 16 por 16 puntos, con su mascara
+D 0x21CC 0x226E dibujo_21CC el tipo 14: 16 por 40 puntos, con su mascara
+D 0x226E 0x22F0 dibujo_226E el tipo 14: 16 por 32 puntos, con su mascara
+D 0x22F0 0x2392 dibujo_22F0 el tipo 14: 16 por 40 puntos, con su mascara
+D 0x2392 0x2424 suelto_dibujo_2392 24 por 24 puntos: no lo usa nadie
+D 0x2424 0x24B6 suelto_dibujo_2424 24 por 24 puntos: no lo usa nadie
+D 0x24B6 0x2548 suelto_dibujo_24B6 24 por 24 puntos: no lo usa nadie
+D 0x2548 0x25DA suelto_dibujo_2548 24 por 24 puntos: no lo usa nadie
+D 0x25DA 0x266C suelto_dibujo_25DA 24 por 24 puntos: no lo usa nadie
+D 0x266C 0x26FE suelto_dibujo_266C 24 por 24 puntos: no lo usa nadie
+D 0x26FE 0x276E dibujo_26FE el tipo 6: 20 por 22 puntos, con su mascara
+D 0x276E 0x27DE dibujo_276E el tipo 6: 20 por 22 puntos, con su mascara
+D 0x27DE 0x284E dibujo_27DE el tipo 6: 20 por 22 puntos, con su mascara
+D 0x284E 0x2990 dibujo_284E el tipo 0: 32 por 40 puntos, con su mascara
+D 0x2990 0x2AD2 dibujo_2990 el tipo 0: 32 por 40 puntos, con su mascara
+D 0x2AD2 0x2C14 dibujo_2AD2 el tipo 0: 32 por 40 puntos, con su mascara
+D 0x2C14 0x2D56 dibujo_2C14 el tipo 0: 32 por 40 puntos, con su mascara
+D 0x2D56 0x2E58 dibujo_2D56 el tipo 0: 32 por 32 puntos, con su mascara
+D 0x2E58 0x2F5A dibujo_2E58 el tipo 0: 32 por 32 puntos, con su mascara
+D 0x2F5A 0x309C dibujo_2F5A el tipo 0: 32 por 40 puntos, con su mascara
+D 0x309C 0x30FE suelto_dibujo_309C 48 por 8 puntos: no lo usa nadie
+D 0x30FE 0x3162 dibujo_30FE el decorado, 0: 48 por 16 puntos
+D 0x3162 0x3163 color_3162 Un solo color para todo el dibujo
+D 0x3163 0x31C7 dibujo_3163 el decorado, 1: 48 por 16 puntos
+D 0x31C7 0x31C8 color_31C7 Un solo color para todo el dibujo
+D 0x31C8 0x31EC dibujo_31C8 el decorado, 2: 8 por 32 puntos
+D 0x31EC 0x31ED color_31EC Un solo color para todo el dibujo
+D 0x31ED 0x3211 dibujo_31ED el decorado, 3: 16 por 16 puntos
+D 0x3211 0x3215 colores_3211 Los colores de el decorado, 3, uno por caracter
+D 0x3215 0x3229 dibujo_3215 el decorado, 4: 8 por 16 puntos
+D 0x3229 0x322A color_3229 Un solo color para todo el dibujo
+D 0x322A 0x32CE dibujo_322A el decorado, 5: 80 por 16 puntos
+D 0x32CE 0x32E2 colores_32CE Los colores de el decorado, 5, uno por caracter
+D 0x32E2 0x3306 dibujo_32E2 el decorado, 6: 8 por 32 puntos
+D 0x3306 0x3307 color_3306 Un solo color para todo el dibujo
+D 0x3307 0x331B dibujo_3307 el decorado, 7: 8 por 16 puntos
+D 0x331B 0x331C color_331B Un solo color para todo el dibujo
+D 0x331C 0x3460 dibujo_331C el decorado, 8: 80 por 32 puntos
+D 0x3460 0x3488 colores_3460 Los colores de el decorado, 8, uno por caracter
+D 0x3488 0x34AC dibujo_3488 el decorado, 9: 8 por 32 puntos
+D 0x34AC 0x34AD color_34AC Un solo color para todo el dibujo
+D 0x34AD 0x3529 dibujo_34AD el decorado, 10: 24 por 40 puntos
+D 0x3529 0x352A color_3529 Un solo color para todo el dibujo
+D 0x352A 0x354E dibujo_352A el decorado, 11: 16 por 16 puntos
+D 0x354E 0x3552 colores_354E Los colores de el decorado, 11, uno por caracter
+D 0x3552 0x3586 dibujo_3552 el decorado, 12: 24 por 16 puntos
+D 0x3586 0x3587 color_3586 Un solo color para todo el dibujo
+D 0x3587 0x359B dibujo_3587 el decorado, 13: 16 por 8 puntos
+D 0x359B 0x359C color_359B Un solo color para todo el dibujo
+D 0x359C 0x35D0 dibujo_359C el decorado, 14: 24 por 16 puntos
+D 0x35D0 0x35D1 color_35D0 Un solo color para todo el dibujo
+D 0x35D1 0x364D dibujo_35D1 el decorado, 15: 24 por 40 puntos
+D 0x364D 0x364E color_364D Un solo color para todo el dibujo
+D 0x364E 0x3682 dibujo_364E el decorado, 16: 24 por 16 puntos
+D 0x3682 0x3683 color_3682 Un solo color para todo el dibujo
+D 0x3683 0x36F7 dibujo_3683 el decorado, 17: 56 por 16 puntos
+D 0x36F7 0x3705 colores_36F7 Los colores de el decorado, 17, uno por caracter
+D 0x3705 0x3739 dibujo_3705 el decorado, 18: 24 por 16 puntos
+D 0x3739 0x373F colores_3739 Los colores de el decorado, 18, uno por caracter
+D 0x373F 0x3783 dibujo_373F el decorado, 19: 32 por 8 puntos, con su mascara
+D 0x3783 0x3787 colores_3783 Los colores de el decorado, 19, uno por caracter
+D 0x3787 0x37AB dibujo_3787 el decorado, 20: 16 por 16 puntos
+D 0x37AB 0x37AC color_37AB Un solo color para todo el dibujo
+D 0x37AC 0x37D0 dibujo_37AC el decorado, 21: 16 por 16 puntos
+D 0x37D0 0x37D1 color_37D0 Un solo color para todo el dibujo
+D 0x37D1 0x3805 dibujo_37D1 el decorado, 22: 24 por 16 puntos
+D 0x3805 0x3806 color_3805 Un solo color para todo el dibujo
+D 0x3806 0x38AA dibujo_3806 el decorado, 23: 32 por 40 puntos
+D 0x38AA 0x38BE colores_38AA Los colores de el decorado, 23, uno por caracter
+D 0x38BE 0x38E2 dibujo_38BE el decorado, 24: 16 por 16 puntos
+D 0x38E2 0x38E6 colores_38E2 Los colores de el decorado, 24, uno por caracter
+D 0x38E6 0x392A dibujo_38E6 el decorado, 25: 32 por 16 puntos
+D 0x392A 0x3932 colores_392A Los colores de el decorado, 25, uno por caracter
+D 0x3932 0x39B6 dibujo_3932 el decorado, 26: 32 por 32 puntos
+D 0x39B6 0x39B7 color_39B6 Un solo color para todo el dibujo
+D 0x39B7 0x3A3B dibujo_39B7 el decorado, 27: 32 por 32 puntos
+D 0x3A3B 0x3A3C color_3A3B Un solo color para todo el dibujo
+D 0x3A3C 0x3AC0 dibujo_3A3C el decorado, 28: 32 por 32 puntos
+D 0x3AC0 0x3AC1 color_3AC0 Un solo color para todo el dibujo
+D 0x3AC1 0x3AE5 dibujo_3AC1 el decorado, 29: 8 por 32 puntos
+D 0x3AE5 0x3AE6 color_3AE5 Un solo color para todo el dibujo
+D 0x3AE6 0x3AFA dibujo_3AE6 el decorado, 30: 8 por 16 puntos
+D 0x3AFA 0x3AFB color_3AFA Un solo color para todo el dibujo
+D 0x3AFB 0x3B5F dibujo_3AFB el decorado, 31: 24 por 32 puntos
+D 0x3B5F 0x3B60 color_3B5F Un solo color para todo el dibujo
+D 0x3B60 0x3BA4 dibujo_3B60 el decorado, 32: 16 por 32 puntos
+D 0x3BA4 0x3BA5 color_3BA4 Un solo color para todo el dibujo
+D 0x3BA5 0x3C29 dibujo_3BA5 el decorado, 33: 32 por 32 puntos
+D 0x3C29 0x3C39 colores_3C29 Los colores de el decorado, 33, uno por caracter
+D 0x3C39 0x3CBD dibujo_3C39 el decorado, 34: 32 por 32 puntos
+D 0x3CBD 0x3CBE color_3CBD Un solo color para todo el dibujo
+D 0x3CBE 0x3D02 dibujo_3CBE el decorado, 35: 32 por 8 puntos, con su mascara
+D 0x3D02 0x3D03 color_3D02 Un solo color para todo el dibujo
+D 0x3D03 0x3D87 dibujo_3D03 el decorado, 36: 32 por 32 puntos
+D 0x3D87 0x3D88 color_3D87 Un solo color para todo el dibujo
+D 0x3D88 0x3E0C dibujo_3D88 el decorado, 37: 32 por 32 puntos
+D 0x3E0C 0x3E0D color_3E0C Un solo color para todo el dibujo
+D 0x3E0D 0x3E21 dibujo_3E0D el decorado, 38: 8 por 16 puntos
+D 0x3E21 0x3E22 color_3E21 Un solo color para todo el dibujo
+D 0x3E22 0x3E46 dibujo_3E22 el decorado, 39: 16 por 16 puntos
+D 0x3E46 0x3E47 color_3E46 Un solo color para todo el dibujo
+D 0x3E47 0x3E6B dibujo_3E47 el decorado, 40: 16 por 16 puntos
+D 0x3E6B 0x3E6C color_3E6B Un solo color para todo el dibujo
+D 0x3E6C 0x3ED0 dibujo_3E6C el decorado, 41: 48 por 16 puntos
+D 0x3ED0 0x3EDC colores_3ED0 Los colores de el decorado, 41, uno por caracter
+D 0x3EDC 0x3F20 dibujo_3EDC el decorado, 42: 32 por 16 puntos
+D 0x3F20 0x3F28 colores_3F20 Los colores de el decorado, 42, uno por caracter
+D 0x3F28 0x3F3C dibujo_3F28 el decorado, 43: 8 por 8 puntos, con su mascara
+D 0x3F3C 0x3F3D color_3F3C Un solo color para todo el dibujo
+D 0x3F3D 0x3F51 dibujo_3F3D el decorado, 44: 8 por 8 puntos, con su mascara
+D 0x3F51 0x3F52 color_3F51 Un solo color para todo el dibujo
+D 0x3F52 0x3FB6 dibujo_3F52 el decorado, 45: 32 por 24 puntos
+D 0x3FB6 0x3FC2 colores_3FB6 Los colores de el decorado, 45, uno por caracter
+D 0x3FC2 0x3FF6 dibujo_3FC2 el decorado, 46: 24 por 8 puntos, con su mascara
+D 0x3FF6 0x3FF7 color_3FF6 Un solo color para todo el dibujo
+D 0x3FF7 0x403B dibujo_3FF7 el decorado, 47: 16 por 16 puntos, con su mascara
+D 0x403B 0x403F colores_403B Los colores de el decorado, 47, uno por caracter
+D 0x403F 0x4063 dibujo_403F el decorado, 48: 32 por 8 puntos
+D 0x4063 0x4067 colores_4063 Los colores de el decorado, 48, uno por caracter
+D 0x4067 0x40AB dibujo_4067 el decorado, 49: 64 por 8 puntos
+D 0x40AB 0x40B3 colores_40AB Los colores de el decorado, 49, uno por caracter
+D 0x40B3 0x40F7 dibujo_40B3 el decorado, 50: 32 por 16 puntos
+D 0x40F7 0x40FF colores_40F7 Los colores de el decorado, 50, uno por caracter
+D 0x40FF 0x4143 dibujo_40FF el decorado, 51: 16 por 16 puntos, con su mascara
+D 0x4143 0x4147 colores_4143 Los colores de el decorado, 51, uno por caracter
+D 0x4147 0x417B dibujo_4147 el decorado, 52: 24 por 8 puntos, con su mascara
+D 0x417B 0x417C color_417B Un solo color para todo el dibujo
+D 0x417C 0x41C0 dibujo_417C el decorado, 53: 64 por 8 puntos
+D 0x41C0 0x41C1 color_41C0 Un solo color para todo el dibujo
+D 0x41C1 0x41D5 dibujo_41C1 el decorado, 54: 16 por 8 puntos
+D 0x41D5 0x41D6 color_41D5 Un solo color para todo el dibujo
+D 0x41D6 0x421A dibujo_41D6 el decorado, 55: 64 por 8 puntos
+D 0x421A 0x421B color_421A Un solo color para todo el dibujo
+D 0x421B 0x422F dibujo_421B el decorado, 56: 16 por 8 puntos
+D 0x422F 0x4230 color_422F Un solo color para todo el dibujo
+D 0x4230 0x4264 dibujo_4230 el decorado, 57: 48 por 8 puntos
+D 0x4264 0x4265 color_4264 Un solo color para todo el dibujo
+D 0x4265 0x42C9 dibujo_4265 el decorado, 58: 32 por 24 puntos
+D 0x42C9 0x42D5 colores_42C9 Los colores de el decorado, 58, uno por caracter
+D 0x42D5 0x4309 dibujo_42D5 el decorado, 59: 8 por 24 puntos, con su mascara
+D 0x4309 0x430C colores_4309 Los colores de el decorado, 59, uno por caracter
+D 0x430C 0x4320 dibujo_430C el decorado, 60: 8 por 8 puntos, con su mascara
+D 0x4320 0x4321 color_4320 Un solo color para todo el dibujo
+D 0x4321 0x4335 dibujo_4321 el decorado, 61: 16 por 8 puntos
+D 0x4335 0x4336 color_4335 Un solo color para todo el dibujo
+D 0x4766 0x484E tipos Ocho bytes por tipo: margenes, rutina, estados y posturas
+D 0x484E 0x4858 estados_0 Las rutinas de los estados del tipo 0
+D 0x4858 0x485E estados_1 Las rutinas de los estados del tipo 1
+D 0x485E 0x4866 estados_3 Las rutinas de los estados del tipo 3
+D 0x4866 0x486C estados_6 Las rutinas de los estados del tipo 6
+D 0x486C 0x4872 estados_7 Las rutinas de los estados del tipo 7
+D 0x4872 0x4874 estados_9 Las rutinas de los estados del tipo 9
+D 0x4874 0x4878 estados_11 Las rutinas de los estados del tipo 11
+D 0x4878 0x487C estados_14 Las rutinas de los estados del tipo 14
+D 0x487C 0x487E estados_17 Las rutinas de los estados del tipo 17
+D 0x487E 0x4880 estados_12 Las rutinas de los estados del tipo 12
+D 0x4880 0x4888 estados_13 Las rutinas de los estados del tipo 13
+D 0x4888 0x488E estados_18 Las rutinas de los estados del tipo 18
+D 0x488E 0x4890 estados_21 Las rutinas de los estados del tipo 21
+D 0x4890 0x4892 estados_22 Las rutinas de los estados del tipo 22
+D 0x4892 0x4894 estados_25 Las rutinas de los estados del tipo 25
+D 0x4894 0x4896 estados_19 Las rutinas de los estados del tipo 19
+D 0x4896 0x4898 estados_26 Las rutinas de los estados del tipo 26
+D 0x4898 0x48B8 posturas_0 Los dibujos del tipo 0
+D 0x48B8 0x48BA posturas_3 Los dibujos del tipo 3
+D 0x48BA 0x48BC posturas_4 Los dibujos del tipo 4
+D 0x48BC 0x48C4 posturas_1 Los dibujos del tipo 1
+D 0x48C4 0x48D4 posturas_26 Los dibujos del tipo 26
+D 0x48D4 0x48DA posturas_2 Los dibujos del tipo 2
+D 0x48DA 0x48E6 posturas_5 Los dibujos del tipo 5
+D 0x48E6 0x48F6 posturas_6 Los dibujos del tipo 6
+D 0x48F6 0x4902 posturas_10 Los dibujos del tipo 10
+D 0x4902 0x490C posturas_15 Los dibujos del tipo 15
+D 0x490C 0x4916 posturas_14 Los dibujos del tipo 14
+D 0x4916 0x491A posturas_7 Los dibujos del tipo 7
+D 0x491A 0x491E posturas_8 Los dibujos del tipo 8
+D 0x491E 0x4920 posturas_9 Los dibujos del tipo 9
+D 0x4920 0x4944 posturas_16 Los dibujos del tipo 16
+D 0x4944 0x4948 posturas_12 Los dibujos del tipo 12
+D 0x4948 0x495C posturas_20 Los dibujos del tipo 20
+D 0x495C 0x495E posturas_23 Los dibujos del tipo 23
+D 0x495E 0x4968 posturas_13 Los dibujos del tipo 13
+D 0x4968 0x496A posturas_18 Los dibujos del tipo 18
+D 0x496A 0x4976 posturas_19 Los dibujos del tipo 19
+D 0x4976 0x497A posturas_24 Los dibujos del tipo 24
+D 0x497A 0x497E posturas_22 Los dibujos del tipo 22
+D 0x497E 0x4980 posturas_27 Los dibujos del tipo 27
+D 0x4980 0x4982 posturas_28 Los dibujos del tipo 28
+D 0x4982 0x4984 restos_4982 Nadie lo lee
+D 0x4984 0x49A1 colores_de_cada_tipo El color de cada tipo de ficha; 0, el de la zona
+D 0x49A1 0x49C9 teclas Fila, tecla y mando, de tres en tres: parar, abandonar, direcciones y disparo
+D 0x49C9 0x4A03 medidas Alto y ancho de cada tipo, para los choques; el ogro cambia el suyo
+D 0x4A03 0x4A20 orden_de_cada_tipo Lo que se suma a la Y de los pies de cada tipo: quien tapa a quien
+D 0x4A20 0x4A3E niveles Diez bytes por nivel: fichas, capas, tope por la derecha, obstaculos y salidas
+D 0x4A3E 0x4A4A quien_lleva_los_objetos Las seis fichas que sueltan un objeto de los seis
+D 0x4A4A 0x4A51 fichas_4A4A 1 fichas: tipo, lo que suelta y cuantos salen, Y y X
+D 0x4A51 0x4A5E fichas_4A51 2 fichas: tipo, lo que suelta y cuantos salen, Y y X
+D 0x4A5E 0x4A95 fichas_4A5E 9 fichas: tipo, lo que suelta y cuantos salen, Y y X
+D 0x4A95 0x4AF0 fichas_4A95 15 fichas: tipo, lo que suelta y cuantos salen, Y y X
+D 0x4AF0 0x4B3F fichas_4AF0 13 fichas: tipo, lo que suelta y cuantos salen, Y y X
+D 0x4B3F 0x4B4A pasos_anda Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B4A 0x4B4B pasos_heroe_agachado Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B4B 0x4B4D curva_de_salto Lo que sube el heroe
+D 0x4B4D 0x4B4F curva_de_salto_2 Lo que sube el heroe corriendo
+D 0x4B4F 0x4B59 curva_de_salto_3 Las posturas del salto y lo que avanza
+D 0x4B59 0x4B5A empujon Lo que dura el empujon de un golpe
+D 0x4B5A 0x4B5F pasos_dispara_de_pie Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B5F 0x4B64 pasos_heroe_agachado_2 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B64 0x4B6A suelta_pon_el_arma Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4B6A 0x4B70 suelta_pon_el_arma_2 Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4B70 0x4B75 pasos_arma_recta Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B75 0x4B7A pasos_arma_recta_2 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B7A 0x4B7F pasos_arma_recta_3 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B7F 0x4B83 tramos_letrero_press_fire Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4B83 0x4B88 pasos_el_final_del_heroe Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B88 0x4B8B pasos_nube_sin_nada Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B8B 0x4B8F tramos_nube_que_sube Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4B8F 0x4B9A pasos_ogro_avanza Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4B9A 0x4BA5 cadena_bola_sale De que cuelga: cuantas piezas, y a que parte del camino va cada una
+D 0x4BA5 0x4BAB suelta_ogro_lanza_la_bola Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4BAB 0x4BAF tramos_bola_va Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4BAF 0x4BB5 suelta_un_perro Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4BB5 0x4BC0 pasos_perro_corre Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4BC0 0x4BCB pasos_perro_salta Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4BCB 0x4BCE pasos_brazo_se_mueve Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4BCE 0x4BD4 suelta_golpe_del_brazo Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4BD4 0x4BDE tramos_dragon_entra Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4BDE 0x4BF7 tramos_dragon_baila Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4BF7 0x4C28 tramos_dragon_espera Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4C28 0x4C2F tramos_dragon_espera_2 Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4C2F 0x4C3E cadena_dragon_entra De que cuelga: cuantas piezas, y a que parte del camino va cada una
+D 0x4C3E 0x4C4D tramos_dragon_su_curva Tramos: cuantas imagenes, velocidad en Y y en X
+D 0x4C4D 0x4C60 cadena_muere_esta_ficha De que cuelga: cuantas piezas, y a que parte del camino va cada una
+D 0x4C60 0x4C6B cadena_revienta_todo De que cuelga: cuantas piezas, y a que parte del camino va cada una
+D 0x4C6B 0x4C78 cadena_humo_que_sube De que cuelga: cuantas piezas, y a que parte del camino va cada una
+D 0x4C78 0x4C7E suelta_tres_duendes Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4C7E 0x4C89 pasos_postura_del_duende Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4C89 0x4C94 pasos_postura_del_duende_2 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4C94 0x4C99 pasos_duende_tira Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4C99 0x4C9F suelta_duende_tira Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4C9F 0x4CAA pasos_baston_vuela Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CAA 0x4CB0 suelta_un_arquero Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4CB0 0x4CBB pasos_arquero Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CBB 0x4CC0 pasos_arquero_2 Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CC0 0x4CC6 suelta_arquero Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4CC6 0x4CCC suelta_arquero_2 Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4CCC 0x4CD1 pasos_flecha Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CD1 0x4CD7 suelta_un_caballero Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4CD7 0x4CDC pasos_caballero_vuela Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CDC 0x4CE1 pasos_encapuchado Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CE1 0x4CE6 pasos_encapuchado_tira Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CE6 0x4CEC suelta_encapuchado_tira Lo que suelta: Y, X, velocidad en Y y en X, tipo y postura
+D 0x4CEC 0x4CF1 pasos_anillo Cuanto dura cada postura, y de cual a cual, mirando a cada lado
+D 0x4CF1 0x4CF6 marca_aigor AIGOR: la marca que se busca en 0x0080
+D 0x4CF6 0x4D08 capas Las tres del decorado, en cada uno de los tres niveles
+D 0x4D08 0x4D84 dibujos Los del decorado
+D 0x4D84 0x4D88 trozo_4D84 El dibujo 0, en X 1392 y linea 96
+D 0x4D88 0x4D8C trozo_4D88 El dibujo 0, en X 872 y linea 96
+D 0x4D8C 0x4D92 trozo_4D8C El dibujo 0, en X 152 y linea 112, repetido
+D 0x4D92 0x4D98 trozo_4D92 El dibujo 0, en X 1472 y linea 112, repetido
+D 0x4D98 0x4D9E trozo_4D98 El dibujo 0, en X 824 y linea 112, repetido
+D 0x4D9E 0x4DA4 trozo_4D9E El dibujo 0, en X 248 y linea 112, repetido
+D 0x4DA4 0x4DAA trozo_4DA4 El dibujo 0, en X 48 y linea 112, repetido
+D 0x4DAA 0x4DAE trozo_4DAA El dibujo 0, en X 80 y linea 128
+D 0x4DAE 0x4DB4 trozo_4DAE El dibujo 27, en X 224 y linea 80, repetido
+D 0x4DB4 0x4DB8 trozo_4DB4 El dibujo 34, en X 640 y linea 80
+D 0x4DB8 0x4DBC trozo_4DB8 El dibujo 27, en X 480 y linea 80
+D 0x4DBC 0x4DC2 trozo_4DBC El dibujo 27, en X 448 y linea 48, repetido
+D 0x4DC2 0x4DC8 trozo_4DC2 El dibujo 27, en X 1056 y linea 16, repetido
+D 0x4DC8 0x4DCE trozo_4DC8 El dibujo 26, en X 1656 y linea 48, repetido
+D 0x4DCE 0x4DD2 trozo_4DCE El dibujo 27, en X 1624 y linea 80
+D 0x4DD2 0x4DD8 trozo_4DD2 El dibujo 27, en X 1688 y linea 16, repetido
+D 0x4DD8 0x4DDE trozo_4DD8 El dibujo 27, en X 1736 y linea 48, repetido
+D 0x4DDE 0x4DE4 trozo_4DDE El dibujo 27, en X 1688 y linea 80, repetido
+D 0x4DE4 0x4DEA trozo_4DE4 El dibujo 26, en X 416 y linea 16, repetido
+D 0x4DEA 0x4DEE trozo_4DEA El dibujo 26, en X 320 y linea 80
+D 0x4DEE 0x4DF2 trozo_4DEE El dibujo 27, en X 288 y linea 80
+D 0x4DF2 0x4DF6 trozo_4DF2 El dibujo 27, en X 1640 y linea 112
+D 0x4DF6 0x4DFC trozo_4DF6 El dibujo 27, en X 1672 y linea 112, repetido
+D 0x4DFC 0x4E02 trozo_4DFC El dibujo 27, en X 576 y linea 16, repetido
+D 0x4E02 0x4E06 trozo_4E02 El dibujo 26, en X 320 y linea 16
+D 0x4E06 0x4E0A trozo_4E06 El dibujo 27, en X 160 y linea 16
+D 0x4E0A 0x4E0E trozo_4E0A El dibujo 27, en X 352 y linea 16
+D 0x4E0E 0x4E14 trozo_4E0E El dibujo 27, en X 224 y linea 48, repetido
+D 0x4E14 0x4E1A trozo_4E14 El dibujo 26, en X 224 y linea 16, repetido
+D 0x4E1A 0x4E1E trozo_4E1A El dibujo 24, en X 240 y linea 48
+D 0x4E1E 0x4E22 trozo_4E1E El dibujo 25, en X 232 y linea 32
+D 0x4E22 0x4E26 trozo_4E22 El dibujo 26, en X 704 y linea 16
+D 0x4E26 0x4E2A trozo_4E26 El dibujo 27, en X 416 y linea 48
+D 0x4E2A 0x4E2E trozo_4E2A El dibujo 24, en X 432 y linea 48
+D 0x4E2E 0x4E32 trozo_4E2E El dibujo 25, en X 424 y linea 32
+D 0x4E32 0x4E36 trozo_4E32 El dibujo 27, en X 384 y linea 80
+D 0x4E36 0x4E3A trozo_4E36 El dibujo 26, en X 416 y linea 80
+D 0x4E3A 0x4E40 trozo_4E3A El dibujo 27, en X 736 y linea 16, repetido
+D 0x4E40 0x4E44 trozo_4E40 El dibujo 27, en X 608 y linea 48
+D 0x4E44 0x4E48 trozo_4E44 El dibujo 26, en X 608 y linea 16
+D 0x4E48 0x4E4C trozo_4E48 El dibujo 24, en X 624 y linea 48
+D 0x4E4C 0x4E50 trozo_4E4C El dibujo 27, en X 576 y linea 80
+D 0x4E50 0x4E54 trozo_4E50 El dibujo 26, en X 576 y linea 48
+D 0x4E54 0x4E58 trozo_4E54 El dibujo 26, en X 608 y linea 80
+D 0x4E58 0x4E5C trozo_4E58 El dibujo 27, en X 672 y linea 16
+D 0x4E5C 0x4E62 trozo_4E5C El dibujo 27, en X 672 y linea 80, repetido
+D 0x4E62 0x4E68 trozo_4E62 El dibujo 26, en X 640 y linea 16, repetido
+D 0x4E68 0x4E6C trozo_4E68 El dibujo 27, en X 928 y linea 16
+D 0x4E6C 0x4E72 trozo_4E6C El dibujo 29, en X 920 y linea 16, repetido
+D 0x4E72 0x4E76 trozo_4E72 El dibujo 26, en X 960 y linea 16
+D 0x4E76 0x4E7A trozo_4E76 El dibujo 26, en X 960 y linea 80
+D 0x4E7A 0x4E7E trozo_4E7A El dibujo 30, en X 912 y linea 96
+D 0x4E7E 0x4E84 trozo_4E7E El dibujo 28, en X 824 y linea 32, repetido
+D 0x4E84 0x4E88 trozo_4E84 El dibujo 31, en X 880 y linea 32
+D 0x4E88 0x4E8E trozo_4E88 El dibujo 32, en X 1104 y linea 56, repetido
+D 0x4E8E 0x4E92 trozo_4E8E El dibujo 0, en X 1152 y linea 96
+D 0x4E92 0x4E98 trozo_4E92 El dibujo 29, en X 1440 y linea 16, repetido
+D 0x4E98 0x4E9C trozo_4E98 El dibujo 30, en X 1432 y linea 96
+D 0x4E9C 0x4EA2 trozo_4E9C El dibujo 28, en X 1152 y linea 32, repetido
+D 0x4EA2 0x4EA6 trozo_4EA2 El dibujo 31, en X 1200 y linea 32
+D 0x4EA6 0x4EAA trozo_4EA6 El dibujo 31, en X 1328 y linea 32
+D 0x4EAA 0x4EB0 trozo_4EAA El dibujo 32, en X 1472 y linea 56, repetido
+D 0x4EB0 0x4EB4 trozo_4EB0 El dibujo 27, en X 1496 y linea 80
+D 0x4EB4 0x4EB8 trozo_4EB4 El dibujo 27, en X 1528 y linea 48
+D 0x4EB8 0x4EBC trozo_4EB8 El dibujo 27, en X 1560 y linea 80
+D 0x4EBC 0x4EC0 trozo_4EBC El dibujo 27, en X 1592 y linea 48
+D 0x4EC0 0x4EC4 trozo_4EC0 El dibujo 27, en X 1496 y linea 16
+D 0x4EC4 0x4EC8 trozo_4EC4 El dibujo 26, en X 1528 y linea 16
+D 0x4EC8 0x4ECE trozo_4EC8 El dibujo 26, en X 1592 y linea 16, repetido
+D 0x4ECE 0x4ED2 trozo_4ECE El dibujo 26, en X 352 y linea 80
+D 0x4ED2 0x4ED6 trozo_4ED2 El dibujo 26, en X 392 y linea 48
+D 0x4ED6 0x4EDA trozo_4ED6 El dibujo 33, en X 192 y linea 48
+D 0x4EDA 0x4EE0 trozo_4EDA El dibujo 32, en X 0 y linea 16, repetido
+D 0x4EE0 0x4EE6 trozo_4EE0 El dibujo 28, en X 64 y linea 32, repetido
+D 0x4EE6 0x4EEA trozo_4EE6 El dibujo 0, en X 32 y linea 128
+D 0x4EEA 0x4EF0 trozo_4EEA El dibujo 29, en X 120 y linea 16, repetido
+D 0x4EF0 0x4EF4 trozo_4EF0 El dibujo 31, en X 80 y linea 32
+D 0x4EF4 0x4EF8 trozo_4EF4 El dibujo 30, en X 112 y linea 96
+D 0x4EF8 0x4EFC trozo_4EF8 El dibujo 36, en X 992 y linea 48
+D 0x4EFC 0x4F00 trozo_4EFC El dibujo 37, en X 992 y linea 80
+D 0x4F00 0x4F04 trozo_4F00 El dibujo 34, en X 344 y linea 48
+D 0x4F04 0x4F08 trozo_4F04 El dibujo 34, en X 384 y linea 16
+D 0x4F08 0x4F0C trozo_4F08 El dibujo 34, en X 192 y linea 80
+D 0x4F0C 0x4F10 trozo_4F0C El dibujo 34, en X 288 y linea 16
+D 0x4F10 0x4F14 trozo_4F10 El dibujo 34, en X 192 y linea 16
+D 0x4F14 0x4F18 trozo_4F14 El dibujo 34, en X 160 y linea 48
+D 0x4F18 0x4F1C trozo_4F18 El dibujo 27, en X 160 y linea 80
+D 0x4F1C 0x4F20 trozo_4F1C El dibujo 34, en X 1592 y linea 80
+D 0x4F20 0x4F24 trozo_4F20 El dibujo 34, en X 1624 y linea 48
+D 0x4F24 0x4F28 trozo_4F24 El dibujo 34, en X 1656 y linea 16
+D 0x4F28 0x4F2C trozo_4F28 El dibujo 34, en X 1560 y linea 16
+D 0x4F2C 0x4F30 trozo_4F2C El dibujo 34, en X 1496 y linea 48
+D 0x4F30 0x4F34 trozo_4F30 El dibujo 34, en X 1528 y linea 80
+D 0x4F34 0x4F38 trozo_4F34 El dibujo 38, en X 1632 y linea 96
+D 0x4F38 0x4F3C trozo_4F38 El dibujo 38, en X 1656 y linea 80
+D 0x4F3C 0x4F40 trozo_4F3C El dibujo 38, en X 1680 y linea 64
+D 0x4F40 0x4F44 trozo_4F40 El dibujo 38, en X 1704 y linea 48
+D 0x4F44 0x4F48 trozo_4F44 El dibujo 38, en X 1728 y linea 32
+D 0x4F48 0x4F4C trozo_4F48 El dibujo 23, en X 1560 y linea 48
+D 0x4F4C 0x4F50 trozo_4F4C El dibujo 26, en X 1024 y linea 16
+D 0x4F50 0x4F54 trozo_4F50 El dibujo 26, en X 1024 y linea 80
+D 0x4F54 0x4F58 trozo_4F54 El dibujo 34, en X 1024 y linea 48
+D 0x4F58 0x4F5C trozo_4F58 El dibujo 34, en X 992 y linea 16
+D 0x4F5C 0x4F60 trozo_4F5C El dibujo 34, en X 960 y linea 48
+D 0x4F60 0x4F64 trozo_4F60 El dibujo 34, en X 928 y linea 80
+D 0x4F64 0x4F68 trozo_4F64 El dibujo 33, en X 928 y linea 48
+D 0x4F68 0x4F6C trozo_4F68 El dibujo 34, en X 480 y linea 16
+D 0x4F6C 0x4F70 trozo_4F6C El dibujo 34, en X 448 y linea 80
+D 0x4F70 0x4F74 trozo_4F70 El dibujo 34, en X 736 y linea 80
+D 0x4F74 0x4F78 trozo_4F74 El dibujo 34, en X 768 y linea 48
+D 0x4F78 0x4F7C trozo_4F78 El dibujo 27, en X 736 y linea 48
+D 0x4F7C 0x4F80 trozo_4F7C El dibujo 26, en X 768 y linea 80
+D 0x4F80 0x4F84 trozo_4F80 El dibujo 0, en X 200 y linea 128
+D 0x4F84 0x4F8A trozo_4F84 El dibujo 32, en X 152 y linea 56, repetido
+D 0x4F8A 0x4F90 trozo_4F8A El dibujo 0, en X 632 y linea 112, repetido
+D 0x4F90 0x4F94 trozo_4F90 El dibujo 0, en X 1160 y linea 112
+D 0x4F94 0x4F9A trozo_4F94 El dibujo 0, en X 1248 y linea 96, repetido
+D 0x4F9A 0x4F9E trozo_4F9A El dibujo 23, en X 376 y linea 48
+D 0x4F9E 0x4FA2 trozo_4F9E El dibujo 3, en X 16 y linea 128
+D 0x4FA2 0x4FA6 trozo_4FA2 El dibujo 3, en X 32 y linea 112
+D 0x4FA6 0x4FAA trozo_4FA6 El dibujo 1, en X 64 y linea 96
+D 0x4FAA 0x4FAE trozo_4FAA El dibujo 3, en X 48 y linea 96
+D 0x4FAE 0x4FB2 trozo_4FAE El dibujo 7, en X 168 y linea 104
+D 0x4FB2 0x4FB6 trozo_4FB2 El dibujo 1, en X 200 y linea 112
+D 0x4FB6 0x4FBC trozo_4FB6 El dibujo 6, en X 168 y linea 8, repetido
+D 0x4FBC 0x4FC0 trozo_4FBC El dibujo 8, en X 264 y linea 48
+D 0x4FC0 0x4FC4 trozo_4FC0 El dibujo 5, en X 264 y linea 80
+D 0x4FC4 0x4FC8 trozo_4FC4 El dibujo 11, en X 152 y linea 40
+D 0x4FC8 0x4FCC trozo_4FC8 El dibujo 1, en X 392 y linea 128
+D 0x4FCC 0x4FD0 trozo_4FCC El dibujo 0, en X 392 y linea 112
+D 0x4FD0 0x4FD6 trozo_4FD0 El dibujo 0, en X 440 y linea 112, repetido
+D 0x4FD6 0x4FDA trozo_4FD6 El dibujo 8, en X 504 y linea 32
+D 0x4FDA 0x4FDE trozo_4FDA El dibujo 12, en X 560 y linea 64
+D 0x4FDE 0x4FE2 trozo_4FDE El dibujo 10, en X 560 y linea 80
+D 0x4FE2 0x4FE6 trozo_4FE2 El dibujo 15, en X 504 y linea 80
+D 0x4FE6 0x4FEA trozo_4FE6 El dibujo 1, en X 584 y linea 112
+D 0x4FEA 0x4FEE trozo_4FEA El dibujo 0, en X 584 y linea 128
+D 0x4FEE 0x4FF2 trozo_4FEE El dibujo 1, en X 776 y linea 128
+D 0x4FF2 0x4FF6 trozo_4FF2 El dibujo 0, en X 776 y linea 112
+D 0x4FF6 0x4FFA trozo_4FF6 El dibujo 8, en X 656 y linea 48
+D 0x4FFA 0x4FFE trozo_4FFA El dibujo 5, en X 656 y linea 80
+D 0x4FFE 0x5002 trozo_4FFE El dibujo 1, en X 824 y linea 96
+D 0x5002 0x5006 trozo_5002 El dibujo 3, en X 808 y linea 96
+D 0x5006 0x500C trozo_5006 El dibujo 2, en X 800 y linea 16, repetido
+D 0x500C 0x5010 trozo_500C El dibujo 1, en X 1200 y linea 96
+D 0x5010 0x5016 trozo_5010 El dibujo 6, en X 1120 y linea 8, repetido
+D 0x5016 0x501A trozo_5016 El dibujo 7, en X 1120 y linea 104
+D 0x501A 0x5020 trozo_501A El dibujo 2, en X 1128 y linea 16, repetido
+D 0x5020 0x5024 trozo_5020 El dibujo 3, en X 1136 y linea 96
+D 0x5024 0x5028 trozo_5024 El dibujo 1, en X 1344 y linea 96
+D 0x5028 0x502C trozo_5028 El dibujo 1, en X 1160 y linea 128
+D 0x502C 0x5032 trozo_502C El dibujo 0, en X 1208 y linea 112, repetido
+D 0x5032 0x5036 trozo_5032 El dibujo 7, en X 1488 y linea 104
+D 0x5036 0x503C trozo_5036 El dibujo 6, en X 1488 y linea 8, repetido
+D 0x503C 0x5040 trozo_503C El dibujo 11, en X 1104 y linea 40
+D 0x5040 0x5044 trozo_5040 El dibujo 11, en X 1472 y linea 40
+D 0x5044 0x5048 trozo_5044 El dibujo 16, en X 1664 y linea 80
+D 0x5048 0x504C trozo_5048 El dibujo 16, en X 1640 y linea 96
+D 0x504C 0x5050 trozo_504C El dibujo 16, en X 1688 y linea 64
+D 0x5050 0x5054 trozo_5050 El dibujo 16, en X 1712 y linea 48
+D 0x5054 0x5058 trozo_5054 El dibujo 16, en X 1736 y linea 32
+D 0x5058 0x505C trozo_5058 El dibujo 18, en X 1616 y linea 112
+D 0x505C 0x5060 trozo_505C El dibujo 1, en X 1568 y linea 128
+D 0x5060 0x5064 trozo_5060 El dibujo 0, en X 1568 y linea 112
+D 0x5064 0x5068 trozo_5064 El dibujo 14, en X 1616 y linea 128
+D 0x5068 0x506C trozo_5068 El dibujo 14, en X 1640 y linea 112
+D 0x506C 0x5070 trozo_506C El dibujo 14, en X 1664 y linea 96
+D 0x5070 0x5074 trozo_5070 El dibujo 14, en X 1688 y linea 80
+D 0x5074 0x5078 trozo_5074 El dibujo 14, en X 1712 y linea 64
+D 0x5078 0x507C trozo_5078 El dibujo 14, en X 1736 y linea 48
+D 0x507C 0x5080 trozo_507C El dibujo 14, en X 1760 y linea 32
+D 0x5080 0x5084 trozo_5080 El dibujo 17, en X 1272 y linea 112
+D 0x5084 0x5088 trozo_5084 El dibujo 17, en X 840 y linea 112
+D 0x5088 0x508C trozo_5088 El dibujo 35, en X 992 y linea 112
+D 0x508C 0x5090 trozo_508C El dibujo 22, en X 504 y linea 64
+D 0x5090 0x5096 trozo_5090 El dibujo 19, en X 528 y linea 64, repetido
+D 0x5096 0x509A trozo_5096 El dibujo 25, en X 616 y linea 32
+D 0x509A 0x50A0 trozo_509A El dibujo 32, en X 128 y linea 16, repetido
+D 0x50A0 0x50A4 trozo_50A0 El dibujo 9, en X 144 y linea 32
+D 0x50A4 0x50AA trozo_50A4 El dibujo 6, en X 144 y linea 64, repetido
+D 0x50AA 0x50AE trozo_50AA El dibujo 4, en X 144 y linea 128
+D 0x50AE 0x50B2 trozo_50AE El dibujo 13, en X 152 y linea 32
+D 0x50B2 0x50B8 trozo_50B2 El dibujo 32, en X 1080 y linea 16, repetido
+D 0x50B8 0x50BC trozo_50B8 El dibujo 9, en X 1096 y linea 32
+D 0x50BC 0x50C2 trozo_50BC El dibujo 6, en X 1096 y linea 64, repetido
+D 0x50C2 0x50C6 trozo_50C2 El dibujo 4, en X 1096 y linea 128
+D 0x50C6 0x50CA trozo_50C6 El dibujo 13, en X 1104 y linea 32
+D 0x50CA 0x50D0 trozo_50CA El dibujo 32, en X 1448 y linea 16, repetido
+D 0x50D0 0x50D4 trozo_50D0 El dibujo 9, en X 1464 y linea 32
+D 0x50D4 0x50DA trozo_50D4 El dibujo 6, en X 1464 y linea 64, repetido
+D 0x50DA 0x50DE trozo_50DA El dibujo 4, en X 1464 y linea 128
+D 0x50DE 0x50E2 trozo_50DE El dibujo 13, en X 1472 y linea 32
+D 0x50E2 0x50E8 trozo_50E2 El dibujo 27, en X 1248 y linea 0, repetido
+D 0x50E8 0x50EC trozo_50E8 El dibujo 37, en X 1192 y linea 80
+D 0x50EC 0x50F2 trozo_50EC El dibujo 26, en X 1224 y linea 16, repetido
+D 0x50F2 0x50F8 trozo_50F2 El dibujo 39, en X 856 y linea 96, repetido
+D 0x50F8 0x50FE trozo_50F8 El dibujo 0, en X 920 y linea 112, repetido
+D 0x50FE 0x5104 trozo_50FE El dibujo 0, en X 200 y linea 112, repetido
+D 0x5104 0x5108 trozo_5104 El dibujo 0, en X 32 y linea 112
+D 0x5108 0x510E trozo_5108 El dibujo 26, en X 1304 y linea 16, repetido
+D 0x510E 0x5114 trozo_510E El dibujo 28, en X 792 y linea 32, repetido
+D 0x5114 0x5118 trozo_5114 El dibujo 27, en X 160 y linea 80
+D 0x5118 0x511E trozo_5118 El dibujo 0, en X 0 y linea 112, repetido
+D 0x511E 0x5122 trozo_511E El dibujo 0, en X 952 y linea 96
+D 0x5122 0x5128 trozo_5122 El dibujo 0, en X 104 y linea 112, repetido
+D 0x5128 0x512E trozo_5128 El dibujo 0, en X 1424 y linea 112, repetido
+D 0x512E 0x5134 trozo_512E El dibujo 0, en X 776 y linea 112, repetido
+D 0x5134 0x513A trozo_5134 El dibujo 27, en X 192 y linea 80, repetido
+D 0x513A 0x513E trozo_513A El dibujo 34, en X 608 y linea 80
+D 0x513E 0x5142 trozo_513E El dibujo 27, en X 480 y linea 80
+D 0x5142 0x5146 trozo_5142 El dibujo 27, en X 416 y linea 48
+D 0x5146 0x514C trozo_5146 El dibujo 26, en X 1608 y linea 48, repetido
+D 0x514C 0x5150 trozo_514C El dibujo 27, en X 1576 y linea 80
+D 0x5150 0x5156 trozo_5150 El dibujo 27, en X 1640 y linea 16, repetido
+D 0x5156 0x515C trozo_5156 El dibujo 27, en X 1688 y linea 48, repetido
+D 0x515C 0x5162 trozo_515C El dibujo 27, en X 1640 y linea 80, repetido
+D 0x5162 0x5168 trozo_5162 El dibujo 26, en X 384 y linea 16, repetido
+D 0x5168 0x516C trozo_5168 El dibujo 26, en X 288 y linea 80
+D 0x516C 0x5170 trozo_516C El dibujo 27, en X 256 y linea 80
+D 0x5170 0x5174 trozo_5170 El dibujo 27, en X 1592 y linea 112
+D 0x5174 0x517A trozo_5174 El dibujo 27, en X 1624 y linea 112, repetido
+D 0x517A 0x5180 trozo_517A El dibujo 27, en X 544 y linea 16, repetido
+D 0x5180 0x5184 trozo_5180 El dibujo 26, en X 288 y linea 16
+D 0x5184 0x5188 trozo_5184 El dibujo 27, en X 128 y linea 16
+D 0x5188 0x518C trozo_5188 El dibujo 27, en X 320 y linea 16
+D 0x518C 0x5192 trozo_518C El dibujo 27, en X 192 y linea 48, repetido
+D 0x5192 0x5198 trozo_5192 El dibujo 26, en X 192 y linea 16, repetido
+D 0x5198 0x519C trozo_5198 El dibujo 24, en X 208 y linea 48
+D 0x519C 0x51A0 trozo_519C El dibujo 25, en X 200 y linea 32
+D 0x51A0 0x51A4 trozo_51A0 El dibujo 26, en X 672 y linea 16
+D 0x51A4 0x51A8 trozo_51A4 El dibujo 27, en X 384 y linea 48
+D 0x51A8 0x51AC trozo_51A8 El dibujo 24, en X 400 y linea 48
+D 0x51AC 0x51B0 trozo_51AC El dibujo 25, en X 392 y linea 32
+D 0x51B0 0x51B4 trozo_51B0 El dibujo 27, en X 352 y linea 80
+D 0x51B4 0x51B8 trozo_51B4 El dibujo 26, en X 384 y linea 80
+D 0x51B8 0x51BE trozo_51B8 El dibujo 27, en X 704 y linea 16, repetido
+D 0x51BE 0x51C2 trozo_51BE El dibujo 27, en X 576 y linea 48
+D 0x51C2 0x51C6 trozo_51C2 El dibujo 26, en X 576 y linea 16
+D 0x51C6 0x51CA trozo_51C6 El dibujo 24, en X 592 y linea 48
+D 0x51CA 0x51CE trozo_51CA El dibujo 25, en X 584 y linea 32
+D 0x51CE 0x51D2 trozo_51CE El dibujo 27, en X 544 y linea 80
+D 0x51D2 0x51D6 trozo_51D2 El dibujo 26, en X 544 y linea 48
+D 0x51D6 0x51DA trozo_51D6 El dibujo 26, en X 576 y linea 80
+D 0x51DA 0x51DE trozo_51DA El dibujo 27, en X 640 y linea 16
+D 0x51DE 0x51E4 trozo_51DE El dibujo 27, en X 640 y linea 80, repetido
+D 0x51E4 0x51EA trozo_51E4 El dibujo 26, en X 608 y linea 16, repetido
+D 0x51EA 0x51F0 trozo_51EA El dibujo 29, en X 1008 y linea 16, repetido
+D 0x51F0 0x51F4 trozo_51F0 El dibujo 30, en X 1000 y linea 96
+D 0x51F4 0x51F8 trozo_51F4 El dibujo 31, en X 848 y linea 32
+D 0x51F8 0x51FE trozo_51F8 El dibujo 32, en X 1072 y linea 56, repetido
+D 0x51FE 0x5204 trozo_51FE El dibujo 32, en X 1424 y linea 56, repetido
+D 0x5204 0x5208 trozo_5204 El dibujo 27, en X 1448 y linea 80
+D 0x5208 0x520C trozo_5208 El dibujo 27, en X 1512 y linea 48
+D 0x520C 0x5210 trozo_520C El dibujo 27, en X 1512 y linea 80
+D 0x5210 0x5214 trozo_5210 El dibujo 27, en X 1448 y linea 16
+D 0x5214 0x5218 trozo_5214 El dibujo 26, en X 1480 y linea 16
+D 0x5218 0x521E trozo_5218 El dibujo 26, en X 1544 y linea 16, repetido
+D 0x521E 0x5222 trozo_521E El dibujo 26, en X 320 y linea 80
+D 0x5222 0x5226 trozo_5222 El dibujo 26, en X 360 y linea 48
+D 0x5226 0x522A trozo_5226 El dibujo 34, en X 312 y linea 48
+D 0x522A 0x522E trozo_522A El dibujo 34, en X 352 y linea 16
+D 0x522E 0x5232 trozo_522E El dibujo 34, en X 256 y linea 16
+D 0x5232 0x5236 trozo_5232 El dibujo 34, en X 160 y linea 16
+D 0x5236 0x523A trozo_5236 El dibujo 34, en X 128 y linea 48
+D 0x523A 0x523E trozo_523A El dibujo 27, en X 128 y linea 80
+D 0x523E 0x5242 trozo_523E El dibujo 34, en X 1544 y linea 80
+D 0x5242 0x5246 trozo_5242 El dibujo 34, en X 1576 y linea 48
+D 0x5246 0x524A trozo_5246 El dibujo 34, en X 1608 y linea 16
+D 0x524A 0x524E trozo_524A El dibujo 34, en X 1512 y linea 16
+D 0x524E 0x5252 trozo_524E El dibujo 34, en X 1448 y linea 48
+D 0x5252 0x5256 trozo_5252 El dibujo 34, en X 1480 y linea 80
+D 0x5256 0x525A trozo_5256 El dibujo 38, en X 1584 y linea 96
+D 0x525A 0x525E trozo_525A El dibujo 38, en X 1608 y linea 80
+D 0x525E 0x5262 trozo_525E El dibujo 38, en X 1632 y linea 64
+D 0x5262 0x5266 trozo_5262 El dibujo 38, en X 1656 y linea 48
+D 0x5266 0x526A trozo_5266 El dibujo 38, en X 1680 y linea 32
+D 0x526A 0x526E trozo_526A El dibujo 34, en X 448 y linea 16
+D 0x526E 0x5272 trozo_526E El dibujo 34, en X 416 y linea 80
+D 0x5272 0x5276 trozo_5272 El dibujo 34, en X 704 y linea 80
+D 0x5276 0x527A trozo_5276 El dibujo 34, en X 736 y linea 48
+D 0x527A 0x527E trozo_527A El dibujo 27, en X 704 y linea 48
+D 0x527E 0x5282 trozo_527E El dibujo 26, en X 736 y linea 80
+D 0x5282 0x5288 trozo_5282 El dibujo 32, en X 104 y linea 56, repetido
+D 0x5288 0x528C trozo_5288 El dibujo 0, en X 152 y linea 128
+D 0x528C 0x5292 trozo_528C El dibujo 0, en X 584 y linea 112, repetido
+D 0x5292 0x5296 trozo_5292 El dibujo 0, en X 1112 y linea 112
+D 0x5296 0x529A trozo_5296 El dibujo 23, en X 344 y linea 48
+D 0x529A 0x529E trozo_529A El dibujo 1, en X 32 y linea 128
+D 0x529E 0x52A2 trozo_529E El dibujo 7, en X 120 y linea 104
+D 0x52A2 0x52A6 trozo_52A2 El dibujo 1, en X 152 y linea 112
+D 0x52A6 0x52AC trozo_52A6 El dibujo 6, en X 120 y linea 8, repetido
+D 0x52AC 0x52B0 trozo_52AC El dibujo 8, en X 232 y linea 48
+D 0x52B0 0x52B4 trozo_52B0 El dibujo 5, en X 232 y linea 80
+D 0x52B4 0x52B8 trozo_52B4 El dibujo 11, en X 104 y linea 40
+D 0x52B8 0x52BC trozo_52B8 El dibujo 1, en X 344 y linea 128
+D 0x52BC 0x52C0 trozo_52BC El dibujo 0, en X 344 y linea 112
+D 0x52C0 0x52C6 trozo_52C0 El dibujo 0, en X 392 y linea 112, repetido
+D 0x52C6 0x52CA trozo_52C6 El dibujo 1, en X 536 y linea 112
+D 0x52CA 0x52CE trozo_52CA El dibujo 0, en X 536 y linea 128
+D 0x52CE 0x52D2 trozo_52CE El dibujo 1, en X 728 y linea 128
+D 0x52D2 0x52D6 trozo_52D2 El dibujo 0, en X 728 y linea 112
+D 0x52D6 0x52DA trozo_52D6 El dibujo 8, en X 624 y linea 48
+D 0x52DA 0x52DE trozo_52DA El dibujo 5, en X 624 y linea 80
+D 0x52DE 0x52E2 trozo_52DE El dibujo 1, en X 792 y linea 96
+D 0x52E2 0x52E6 trozo_52E2 El dibujo 3, en X 776 y linea 96
+D 0x52E6 0x52EC trozo_52E6 El dibujo 2, en X 768 y linea 16, repetido
+D 0x52EC 0x52F2 trozo_52EC El dibujo 6, en X 1088 y linea 8, repetido
+D 0x52F2 0x52F6 trozo_52F2 El dibujo 7, en X 1088 y linea 104
+D 0x52F6 0x52FA trozo_52F6 El dibujo 1, en X 1112 y linea 128
+D 0x52FA 0x5300 trozo_52FA El dibujo 0, en X 1160 y linea 112, repetido
+D 0x5300 0x5304 trozo_5300 El dibujo 7, en X 1440 y linea 104
+D 0x5304 0x530A trozo_5304 El dibujo 6, en X 1440 y linea 8, repetido
+D 0x530A 0x530E trozo_530A El dibujo 11, en X 1072 y linea 40
+D 0x530E 0x5312 trozo_530E El dibujo 11, en X 1424 y linea 40
+D 0x5312 0x5316 trozo_5312 El dibujo 1, en X 1520 y linea 128
+D 0x5316 0x531A trozo_5316 El dibujo 0, en X 1520 y linea 112
+D 0x531A 0x5320 trozo_531A El dibujo 6, en X 40 y linea 8, repetido
+D 0x5320 0x5324 trozo_5320 El dibujo 7, en X 40 y linea 104
+D 0x5324 0x5328 trozo_5324 El dibujo 11, en X 24 y linea 40
+D 0x5328 0x532E trozo_5328 El dibujo 32, en X 24 y linea 56, repetido
+D 0x532E 0x5332 trozo_532E El dibujo 34, en X 48 y linea 48
+D 0x5332 0x5336 trozo_5332 El dibujo 26, en X 48 y linea 80
+D 0x5336 0x533A trozo_5336 El dibujo 26, en X 48 y linea 16
+D 0x533A 0x533E trozo_533A El dibujo 23, en X 160 y linea 48
+D 0x533E 0x5342 trozo_533E El dibujo 34, en X 480 y linea 48
+D 0x5342 0x5346 trozo_5342 El dibujo 27, en X 480 y linea 16
+D 0x5346 0x534A trozo_5346 El dibujo 26, en X 512 y linea 16
+D 0x534A 0x534E trozo_534A El dibujo 36, en X 512 y linea 48
+D 0x534E 0x5352 trozo_534E El dibujo 37, en X 512 y linea 80
+D 0x5352 0x5356 trozo_5352 El dibujo 36, en X 448 y linea 48
+D 0x5356 0x535A trozo_5356 El dibujo 37, en X 448 y linea 80
+D 0x535A 0x535E trozo_535A El dibujo 31, en X 944 y linea 32
+D 0x535E 0x5362 trozo_535E El dibujo 34, en X 1016 y linea 16
+D 0x5362 0x5366 trozo_5362 El dibujo 27, en X 1016 y linea 80
+D 0x5366 0x536A trozo_5366 El dibujo 26, en X 1016 y linea 48
+D 0x536A 0x536E trozo_536A El dibujo 33, en X 1480 y linea 48
+D 0x536E 0x5372 trozo_536E El dibujo 33, en X 1544 y linea 48
+D 0x5372 0x5376 trozo_5372 El dibujo 37, en X 1336 y linea 80
+D 0x5376 0x537A trozo_5376 El dibujo 36, en X 1192 y linea 48
+D 0x537A 0x537E trozo_537A El dibujo 36, en X 1336 y linea 48
+D 0x537E 0x5382 trozo_537E El dibujo 8, en X 1240 y linea 32
+D 0x5382 0x5386 trozo_5382 El dibujo 34, en X 1096 y linea 16
+D 0x5386 0x538A trozo_5386 El dibujo 34, en X 1160 y linea 48
+D 0x538A 0x538E trozo_538A El dibujo 34, en X 1096 y linea 80
+D 0x538E 0x5392 trozo_538E El dibujo 26, en X 1096 y linea 48
+D 0x5392 0x5396 trozo_5392 El dibujo 26, en X 1160 y linea 16
+D 0x5396 0x539A trozo_5396 El dibujo 27, en X 1128 y linea 16
+D 0x539A 0x53A0 trozo_539A El dibujo 27, en X 1128 y linea 80, repetido
+D 0x53A0 0x53A4 trozo_53A0 El dibujo 27, en X 1192 y linea 16
+D 0x53A4 0x53A8 trozo_53A4 El dibujo 12, en X 1296 y linea 64
+D 0x53A8 0x53AC trozo_53A8 El dibujo 34, en X 1368 y linea 48
+D 0x53AC 0x53B0 trozo_53AC El dibujo 34, en X 1336 y linea 16
+D 0x53B0 0x53B4 trozo_53B0 El dibujo 27, en X 1368 y linea 16
+D 0x53B4 0x53B8 trozo_53B4 El dibujo 27, en X 1368 y linea 80
+D 0x53B8 0x53BC trozo_53B8 El dibujo 23, en X 1128 y linea 48
+D 0x53BC 0x53C0 trozo_53BC El dibujo 39, en X 328 y linea 112
+D 0x53C0 0x53C4 trozo_53C0 El dibujo 40, en X 248 y linea 128
+D 0x53C4 0x53C8 trozo_53C4 El dibujo 21, en X 904 y linea 128
+D 0x53C8 0x53CE trozo_53C8 El dibujo 40, en X 840 y linea 112, repetido
+D 0x53CE 0x53D2 trozo_53CE El dibujo 40, en X 824 y linea 128
+D 0x53D2 0x53D8 trozo_53D2 El dibujo 39, en X 904 y linea 96, repetido
+D 0x53D8 0x53DC trozo_53D8 El dibujo 39, en X 920 y linea 96
+D 0x53DC 0x53E0 trozo_53DC El dibujo 35, en X 448 y linea 112
+D 0x53E0 0x53E4 trozo_53E0 El dibujo 35, en X 512 y linea 112
+D 0x53E4 0x53E8 trozo_53E4 El dibujo 35, en X 1192 y linea 112
+D 0x53E8 0x53EC trozo_53E8 El dibujo 35, en X 1336 y linea 112
+D 0x53EC 0x53F0 trozo_53EC El dibujo 22, en X 1240 y linea 64
+D 0x53F0 0x53F4 trozo_53F0 El dibujo 10, en X 1296 y linea 80
+D 0x53F4 0x53F8 trozo_53F4 El dibujo 15, en X 1240 y linea 80
+D 0x53F8 0x53FC trozo_53F8 El dibujo 17, en X 1272 y linea 128
+D 0x53FC 0x5400 trozo_53FC El dibujo 17, en X 696 y linea 112
+D 0x5400 0x5404 trozo_5400 El dibujo 21, en X 344 y linea 112
+D 0x5404 0x5408 trozo_5404 El dibujo 21, en X 328 y linea 128
+D 0x5408 0x540E trozo_5408 El dibujo 39, en X 264 y linea 112, repetido
+D 0x540E 0x5412 trozo_540E El dibujo 20, en X 248 y linea 112
+D 0x5412 0x5416 trozo_5412 El dibujo 20, en X 232 y linea 128
+D 0x5416 0x541A trozo_5416 El dibujo 20, en X 824 y linea 112
+D 0x541A 0x541E trozo_541A El dibujo 20, en X 840 y linea 96
+D 0x541E 0x5422 trozo_541E El dibujo 20, en X 808 y linea 128
+D 0x5422 0x5426 trozo_5422 El dibujo 21, en X 920 y linea 112
+D 0x5426 0x542A trozo_5426 El dibujo 21, en X 936 y linea 96
+D 0x542A 0x542E trozo_542A El dibujo 17, en X 936 y linea 128
+D 0x542E 0x5432 trozo_542E El dibujo 18, en X 1568 y linea 112
+D 0x5432 0x5436 trozo_5432 El dibujo 14, en X 1568 y linea 128
+D 0x5436 0x543A trozo_5436 El dibujo 14, en X 1592 y linea 112
+D 0x543A 0x543E trozo_543A El dibujo 14, en X 1616 y linea 96
+D 0x543E 0x5442 trozo_543E El dibujo 14, en X 1640 y linea 80
+D 0x5442 0x5446 trozo_5442 El dibujo 14, en X 1664 y linea 64
+D 0x5446 0x544A trozo_5446 El dibujo 14, en X 1688 y linea 48
+D 0x544A 0x544E trozo_544A El dibujo 14, en X 1712 y linea 32
+D 0x544E 0x5452 trozo_544E El dibujo 16, en X 1688 y linea 32
+D 0x5452 0x5456 trozo_5452 El dibujo 16, en X 1664 y linea 48
+D 0x5456 0x545A trozo_5456 El dibujo 16, en X 1640 y linea 64
+D 0x545A 0x545E trozo_545A El dibujo 16, en X 1616 y linea 80
+D 0x545E 0x5462 trozo_545E El dibujo 16, en X 1592 y linea 96
+D 0x5462 0x5468 trozo_5462 El dibujo 19, en X 1264 y linea 64, repetido
+D 0x5468 0x546E trozo_5468 El dibujo 32, en X 0 y linea 16, repetido
+D 0x546E 0x5474 trozo_546E El dibujo 32, en X 80 y linea 16, repetido
+D 0x5474 0x547A trozo_5474 El dibujo 32, en X 1048 y linea 16, repetido
+D 0x547A 0x5480 trozo_547A El dibujo 32, en X 1400 y linea 16, repetido
+D 0x5480 0x5484 trozo_5480 El dibujo 9, en X 1416 y linea 32
+D 0x5484 0x548A trozo_5484 El dibujo 6, en X 1416 y linea 64, repetido
+D 0x548A 0x548E trozo_548A El dibujo 4, en X 1416 y linea 128
+D 0x548E 0x5492 trozo_548E El dibujo 13, en X 1424 y linea 32
+D 0x5492 0x5496 trozo_5492 El dibujo 9, en X 1064 y linea 32
+D 0x5496 0x549A trozo_5496 El dibujo 13, en X 1072 y linea 32
+D 0x549A 0x54A0 trozo_549A El dibujo 6, en X 1064 y linea 64, repetido
+D 0x54A0 0x54A4 trozo_54A0 El dibujo 4, en X 1064 y linea 128
+D 0x54A4 0x54A8 trozo_54A4 El dibujo 4, en X 16 y linea 128
+D 0x54A8 0x54AC trozo_54A8 El dibujo 4, en X 96 y linea 128
+D 0x54AC 0x54B2 trozo_54AC El dibujo 6, en X 16 y linea 64, repetido
+D 0x54B2 0x54B8 trozo_54B2 El dibujo 6, en X 96 y linea 64, repetido
+D 0x54B8 0x54BC trozo_54B8 El dibujo 9, en X 96 y linea 32
+D 0x54BC 0x54C0 trozo_54BC El dibujo 9, en X 16 y linea 32
+D 0x54C0 0x54C4 trozo_54C0 El dibujo 13, en X 104 y linea 32
+D 0x54C4 0x54C8 trozo_54C4 El dibujo 13, en X 24 y linea 32
+D 0x54C8 0x54CC trozo_54C8 El dibujo 27, en X 1320 y linea 80
+D 0x54CC 0x54D0 trozo_54CC El dibujo 27, en X 32 y linea 16
+D 0x54D0 0x54D4 trozo_54D0 El dibujo 26, en X 32 y linea 48
+D 0x54D4 0x54D8 trozo_54D4 El dibujo 34, en X 32 y linea 80
+D 0x54D8 0x54DE trozo_54D8 El dibujo 0, en X 24 y linea 112, repetido
+D 0x54DE 0x54E2 trozo_54DE El dibujo 34, en X 1384 y linea 16
+D 0x54E2 0x54E6 trozo_54E2 El dibujo 27, en X 1384 y linea 80
+D 0x54E6 0x54EA trozo_54E6 El dibujo 26, en X 1384 y linea 48
+D 0x54EA 0x54F0 trozo_54EA El dibujo 0, en X 1720 y linea 112, repetido
+D 0x54F0 0x54F4 trozo_54F0 El dibujo 0, en X 840 y linea 96
+D 0x54F4 0x54FA trozo_54F4 El dibujo 0, en X 120 y linea 112, repetido
+D 0x54FA 0x5500 trozo_54FA El dibujo 0, en X 1432 y linea 112, repetido
+D 0x5500 0x5506 trozo_5500 El dibujo 0, en X 1032 y linea 112, repetido
+D 0x5506 0x550C trozo_5506 El dibujo 0, en X 216 y linea 112, repetido
+D 0x550C 0x5512 trozo_550C El dibujo 27, en X 192 y linea 80, repetido
+D 0x5512 0x5516 trozo_5512 El dibujo 34, en X 608 y linea 80
+D 0x5516 0x551A trozo_5516 El dibujo 27, en X 448 y linea 80
+D 0x551A 0x5520 trozo_551A El dibujo 27, en X 416 y linea 48, repetido
+D 0x5520 0x5526 trozo_5520 El dibujo 27, en X 1024 y linea 16, repetido
+D 0x5526 0x552C trozo_5526 El dibujo 26, en X 384 y linea 16, repetido
+D 0x552C 0x5530 trozo_552C El dibujo 26, en X 288 y linea 80
+D 0x5530 0x5534 trozo_5530 El dibujo 27, en X 256 y linea 80
+D 0x5534 0x553A trozo_5534 El dibujo 27, en X 544 y linea 16, repetido
+D 0x553A 0x553E trozo_553A El dibujo 26, en X 288 y linea 16
+D 0x553E 0x5542 trozo_553E El dibujo 27, en X 128 y linea 16
+D 0x5542 0x5546 trozo_5542 El dibujo 27, en X 320 y linea 16
+D 0x5546 0x554C trozo_5546 El dibujo 27, en X 192 y linea 48, repetido
+D 0x554C 0x5552 trozo_554C El dibujo 26, en X 192 y linea 16, repetido
+D 0x5552 0x5556 trozo_5552 El dibujo 24, en X 208 y linea 48
+D 0x5556 0x555A trozo_5556 El dibujo 25, en X 200 y linea 32
+D 0x555A 0x555E trozo_555A El dibujo 26, en X 672 y linea 16
+D 0x555E 0x5562 trozo_555E El dibujo 27, en X 384 y linea 48
+D 0x5562 0x5566 trozo_5562 El dibujo 24, en X 400 y linea 48
+D 0x5566 0x556A trozo_5566 El dibujo 25, en X 392 y linea 32
+D 0x556A 0x556E trozo_556A El dibujo 27, en X 352 y linea 80
+D 0x556E 0x5572 trozo_556E El dibujo 26, en X 384 y linea 80
+D 0x5572 0x5578 trozo_5572 El dibujo 27, en X 704 y linea 16, repetido
+D 0x5578 0x557C trozo_5578 El dibujo 27, en X 576 y linea 48
+D 0x557C 0x5580 trozo_557C El dibujo 26, en X 576 y linea 16
+D 0x5580 0x5584 trozo_5580 El dibujo 24, en X 592 y linea 48
+D 0x5584 0x5588 trozo_5584 El dibujo 25, en X 584 y linea 32
+D 0x5588 0x558C trozo_5588 El dibujo 27, en X 544 y linea 80
+D 0x558C 0x5590 trozo_558C El dibujo 26, en X 544 y linea 48
+D 0x5590 0x5594 trozo_5590 El dibujo 26, en X 576 y linea 80
+D 0x5594 0x5598 trozo_5594 El dibujo 27, en X 640 y linea 16
+D 0x5598 0x559E trozo_5598 El dibujo 27, en X 640 y linea 80, repetido
+D 0x559E 0x55A4 trozo_559E El dibujo 26, en X 608 y linea 16, repetido
+D 0x55A4 0x55AA trozo_55A4 El dibujo 27, en X 896 y linea 16, repetido
+D 0x55AA 0x55B0 trozo_55AA El dibujo 29, en X 888 y linea 16, repetido
+D 0x55B0 0x55B4 trozo_55B0 El dibujo 26, en X 928 y linea 16
+D 0x55B4 0x55B8 trozo_55B4 El dibujo 26, en X 928 y linea 80
+D 0x55B8 0x55BC trozo_55B8 El dibujo 30, en X 880 y linea 96
+D 0x55BC 0x55C2 trozo_55BC El dibujo 28, en X 792 y linea 32, repetido
+D 0x55C2 0x55C6 trozo_55C2 El dibujo 31, en X 848 y linea 32
+D 0x55C6 0x55CC trozo_55C6 El dibujo 32, en X 1072 y linea 56, repetido
+D 0x55CC 0x55D2 trozo_55CC El dibujo 32, en X 1432 y linea 56, repetido
+D 0x55D2 0x55D6 trozo_55D2 El dibujo 26, en X 320 y linea 80
+D 0x55D6 0x55DA trozo_55D6 El dibujo 26, en X 360 y linea 48
+D 0x55DA 0x55DE trozo_55DA El dibujo 34, en X 312 y linea 48
+D 0x55DE 0x55E2 trozo_55DE El dibujo 34, en X 352 y linea 16
+D 0x55E2 0x55E6 trozo_55E2 El dibujo 34, en X 256 y linea 16
+D 0x55E6 0x55EA trozo_55E6 El dibujo 34, en X 160 y linea 16
+D 0x55EA 0x55EE trozo_55EA El dibujo 34, en X 128 y linea 48
+D 0x55EE 0x55F4 trozo_55EE El dibujo 27, en X 96 y linea 80, repetido
+D 0x55F4 0x55F8 trozo_55F4 El dibujo 26, en X 992 y linea 16
+D 0x55F8 0x55FC trozo_55F8 El dibujo 26, en X 992 y linea 80
+D 0x55FC 0x5600 trozo_55FC El dibujo 34, en X 992 y linea 48
+D 0x5600 0x5604 trozo_5600 El dibujo 34, en X 960 y linea 16
+D 0x5604 0x5608 trozo_5604 El dibujo 34, en X 928 y linea 48
+D 0x5608 0x560C trozo_5608 El dibujo 34, en X 896 y linea 80
+D 0x560C 0x5610 trozo_560C El dibujo 33, en X 960 y linea 48
+D 0x5610 0x5614 trozo_5610 El dibujo 34, en X 448 y linea 16
+D 0x5614 0x5618 trozo_5614 El dibujo 34, en X 416 y linea 80
+D 0x5618 0x561C trozo_5618 El dibujo 34, en X 704 y linea 80
+D 0x561C 0x5620 trozo_561C El dibujo 34, en X 736 y linea 48
+D 0x5620 0x5624 trozo_5620 El dibujo 27, en X 704 y linea 48
+D 0x5624 0x5628 trozo_5624 El dibujo 26, en X 736 y linea 80
+D 0x5628 0x562E trozo_5628 El dibujo 32, en X 24 y linea 56, repetido
+D 0x562E 0x5632 trozo_562E El dibujo 0, en X 168 y linea 128
+D 0x5632 0x5638 trozo_5632 El dibujo 0, en X 600 y linea 112, repetido
+D 0x5638 0x563C trozo_5638 El dibujo 0, en X 1128 y linea 112
+D 0x563C 0x5640 trozo_563C El dibujo 23, en X 344 y linea 48
+D 0x5640 0x5644 trozo_5640 El dibujo 7, en X 40 y linea 104
+D 0x5644 0x5648 trozo_5644 El dibujo 1, en X 168 y linea 112
+D 0x5648 0x564E trozo_5648 El dibujo 6, en X 40 y linea 8, repetido
+D 0x564E 0x5652 trozo_564E El dibujo 8, en X 232 y linea 48
+D 0x5652 0x5656 trozo_5652 El dibujo 5, en X 232 y linea 80
+D 0x5656 0x565A trozo_5656 El dibujo 11, en X 24 y linea 40
+D 0x565A 0x565E trozo_565A El dibujo 1, en X 360 y linea 128
+D 0x565E 0x5662 trozo_565E El dibujo 0, en X 360 y linea 112
+D 0x5662 0x5668 trozo_5662 El dibujo 0, en X 408 y linea 112, repetido
+D 0x5668 0x566C trozo_5668 El dibujo 8, en X 472 y linea 32
+D 0x566C 0x5670 trozo_566C El dibujo 12, en X 528 y linea 64
+D 0x5670 0x5674 trozo_5670 El dibujo 10, en X 528 y linea 80
+D 0x5674 0x5678 trozo_5674 El dibujo 1, en X 552 y linea 112
+D 0x5678 0x567C trozo_5678 El dibujo 0, en X 552 y linea 128
+D 0x567C 0x5680 trozo_567C El dibujo 8, en X 624 y linea 48
+D 0x5680 0x5684 trozo_5680 El dibujo 5, en X 624 y linea 80
+D 0x5684 0x5688 trozo_5684 El dibujo 1, en X 792 y linea 96
+D 0x5688 0x568C trozo_5688 El dibujo 3, en X 776 y linea 96
+D 0x568C 0x5692 trozo_568C El dibujo 2, en X 768 y linea 16, repetido
+D 0x5692 0x5698 trozo_5692 El dibujo 6, en X 1088 y linea 8, repetido
+D 0x5698 0x569C trozo_5698 El dibujo 7, en X 1088 y linea 104
+D 0x569C 0x56A0 trozo_569C El dibujo 1, en X 1128 y linea 128
+D 0x56A0 0x56A6 trozo_56A0 El dibujo 0, en X 1176 y linea 112, repetido
+D 0x56A6 0x56AA trozo_56A6 El dibujo 7, en X 1448 y linea 104
+D 0x56AA 0x56B0 trozo_56AA El dibujo 6, en X 1448 y linea 8, repetido
+D 0x56B0 0x56B4 trozo_56B0 El dibujo 11, en X 1072 y linea 40
+D 0x56B4 0x56B8 trozo_56B4 El dibujo 11, en X 1432 y linea 40
+D 0x56B8 0x56BC trozo_56B8 El dibujo 1, en X 1528 y linea 128
+D 0x56BC 0x56C0 trozo_56BC El dibujo 0, en X 1528 y linea 112
+D 0x56C0 0x56C4 trozo_56C0 El dibujo 3, en X 1464 y linea 96
+D 0x56C4 0x56CA trozo_56C4 El dibujo 2, en X 1456 y linea 16, repetido
+D 0x56CA 0x56D0 trozo_56CA El dibujo 28, en X 1480 y linea 32, repetido
+D 0x56D0 0x56D6 trozo_56D0 El dibujo 0, en X 1576 y linea 112, repetido
+D 0x56D6 0x56DA trozo_56D6 El dibujo 1, en X 1672 y linea 112
+D 0x56DA 0x56DE trozo_56DA El dibujo 0, en X 1672 y linea 128
+D 0x56DE 0x56E4 trozo_56DE El dibujo 0, en X 1480 y linea 96, repetido
+D 0x56E4 0x56E8 trozo_56E4 El dibujo 1, en X 1576 y linea 96
+D 0x56E8 0x56EE trozo_56E8 El dibujo 0, en X 1624 y linea 96, repetido
+D 0x56EE 0x56F2 trozo_56EE El dibujo 31, en X 1528 y linea 32
+D 0x56F2 0x56F6 trozo_56F2 El dibujo 31, en X 1624 y linea 32
+D 0x56F6 0x56FA trozo_56F6 El dibujo 31, en X 1720 y linea 32
+D 0x56FA 0x56FE trozo_56FA El dibujo 26, en X 1096 y linea 16
+D 0x56FE 0x5702 trozo_56FE El dibujo 26, en X 1192 y linea 48
+D 0x5702 0x5708 trozo_5702 El dibujo 26, en X 1224 y linea 16, repetido
+D 0x5708 0x570C trozo_5708 El dibujo 26, en X 1288 y linea 80
+D 0x570C 0x5710 trozo_570C El dibujo 26, en X 1352 y linea 16
+D 0x5710 0x5716 trozo_5710 El dibujo 27, en X 1096 y linea 80, repetido
+D 0x5716 0x571A trozo_5716 El dibujo 27, en X 1160 y linea 16
+D 0x571A 0x571E trozo_571A El dibujo 27, en X 1224 y linea 80
+D 0x571E 0x5724 trozo_571E El dibujo 27, en X 1288 y linea 16, repetido
+D 0x5724 0x5728 trozo_5724 El dibujo 34, en X 1096 y linea 48
+D 0x5728 0x572C trozo_5728 El dibujo 34, en X 1128 y linea 16
+D 0x572C 0x5730 trozo_572C El dibujo 34, en X 1192 y linea 16
+D 0x5730 0x5734 trozo_5730 El dibujo 34, en X 1192 y linea 80
+D 0x5734 0x5738 trozo_5734 El dibujo 34, en X 1288 y linea 48
+D 0x5738 0x573C trozo_5738 El dibujo 36, en X 1160 y linea 48
+D 0x573C 0x5740 trozo_573C El dibujo 36, en X 1256 y linea 48
+D 0x5740 0x5744 trozo_5740 El dibujo 36, en X 1352 y linea 48
+D 0x5744 0x5748 trozo_5744 El dibujo 37, en X 1160 y linea 80
+D 0x5748 0x574C trozo_5748 El dibujo 37, en X 1352 y linea 80
+D 0x574C 0x5750 trozo_574C El dibujo 37, en X 1256 y linea 80
+D 0x5750 0x5754 trozo_5750 El dibujo 23, en X 1128 y linea 48
+D 0x5754 0x5758 trozo_5754 El dibujo 23, en X 1224 y linea 48
+D 0x5758 0x575C trozo_5758 El dibujo 23, en X 1320 y linea 48
+D 0x575C 0x5760 trozo_575C El dibujo 27, en X 960 y linea 80
+D 0x5760 0x5764 trozo_5760 El dibujo 23, en X 160 y linea 48
+D 0x5764 0x5768 trozo_5764 El dibujo 0, en X 72 y linea 112
+D 0x5768 0x576C trozo_5768 El dibujo 1, en X 72 y linea 128
+D 0x576C 0x5770 trozo_576C El dibujo 27, en X 64 y linea 48
+D 0x5770 0x5774 trozo_5770 El dibujo 34, en X 96 y linea 16
+D 0x5774 0x5778 trozo_5774 El dibujo 26, en X 64 y linea 16
+D 0x5778 0x577C trozo_5778 El dibujo 26, en X 96 y linea 48
+D 0x577C 0x5780 trozo_577C El dibujo 26, en X 64 y linea 80
+D 0x5780 0x5784 trozo_5780 El dibujo 22, en X 472 y linea 64
+D 0x5784 0x5788 trozo_5784 El dibujo 15, en X 472 y linea 80
+D 0x5788 0x578C trozo_5788 El dibujo 17, en X 232 y linea 128
+D 0x578C 0x5790 trozo_578C El dibujo 17, en X 472 y linea 128
+D 0x5790 0x5794 trozo_5790 El dibujo 17, en X 616 y linea 128
+D 0x5794 0x5798 trozo_5794 El dibujo 17, en X 1496 y linea 112
+D 0x5798 0x579C trozo_5798 El dibujo 17, en X 1192 y linea 128
+D 0x579C 0x57A0 trozo_579C El dibujo 17, en X 1288 y linea 128
+D 0x57A0 0x57A4 trozo_57A0 El dibujo 21, en X 1032 y linea 112
+D 0x57A4 0x57A8 trozo_57A4 El dibujo 21, en X 1016 y linea 128
+D 0x57A8 0x57AC trozo_57A8 El dibujo 20, en X 936 y linea 112
+D 0x57AC 0x57B0 trozo_57AC El dibujo 20, en X 920 y linea 128
+D 0x57B0 0x57B4 trozo_57B0 El dibujo 21, en X 872 y linea 112
+D 0x57B4 0x57B8 trozo_57B4 El dibujo 21, en X 856 y linea 128
+D 0x57B8 0x57BC trozo_57B8 El dibujo 0, en X 888 y linea 112
+D 0x57BC 0x57C0 trozo_57BC El dibujo 0, en X 872 y linea 128
+D 0x57C0 0x57C4 trozo_57C0 El dibujo 40, en X 936 y linea 128
+D 0x57C4 0x57CA trozo_57C4 El dibujo 39, en X 952 y linea 112, repetido
+D 0x57CA 0x57CE trozo_57CA El dibujo 39, en X 1016 y linea 112
+D 0x57CE 0x57D2 trozo_57CE El dibujo 0, en X 744 y linea 112
+D 0x57D2 0x57D6 trozo_57D2 El dibujo 20, en X 760 y linea 112
+D 0x57D6 0x57DA trozo_57D6 El dibujo 20, en X 744 y linea 128
+D 0x57DA 0x57DE trozo_57DA El dibujo 40, en X 760 y linea 128
+D 0x57DE 0x57E4 trozo_57DE El dibujo 39, en X 776 y linea 112, repetido
+D 0x57E4 0x57EA trozo_57E4 El dibujo 19, en X 496 y linea 64, repetido
+D 0x57EA 0x57EE trozo_57EA El dibujo 35, en X 1160 y linea 112
+D 0x57EE 0x57F2 trozo_57EE El dibujo 35, en X 1256 y linea 112
+D 0x57F2 0x57F6 trozo_57F2 El dibujo 35, en X 1352 y linea 112
+D 0x57F6 0x57FA trozo_57F6 El dibujo 39, en X 856 y linea 112
+D 0x57FA 0x5800 trozo_57FA El dibujo 32, en X 1768 y linea 16, repetido
+D 0x5800 0x5806 trozo_5800 El dibujo 32, en X 1408 y linea 16, repetido
+D 0x5806 0x580A trozo_5806 El dibujo 9, en X 1424 y linea 32
+D 0x580A 0x5810 trozo_580A El dibujo 6, en X 1424 y linea 64, repetido
+D 0x5810 0x5814 trozo_5810 El dibujo 4, en X 1424 y linea 128
+D 0x5814 0x5818 trozo_5814 El dibujo 13, en X 1432 y linea 32
+D 0x5818 0x581E trozo_5818 El dibujo 32, en X 1048 y linea 16, repetido
+D 0x581E 0x5822 trozo_581E El dibujo 9, en X 1064 y linea 32
+D 0x5822 0x5828 trozo_5822 El dibujo 6, en X 1064 y linea 64, repetido
+D 0x5828 0x582C trozo_5828 El dibujo 4, en X 1064 y linea 128
+D 0x582C 0x5830 trozo_582C El dibujo 13, en X 1072 y linea 32
+D 0x5830 0x5836 trozo_5830 El dibujo 32, en X 0 y linea 16, repetido
+D 0x5836 0x583A trozo_5836 El dibujo 9, en X 16 y linea 32
+D 0x583A 0x5840 trozo_583A El dibujo 6, en X 16 y linea 64, repetido
+D 0x5840 0x5844 trozo_5840 El dibujo 4, en X 16 y linea 128
+D 0x5844 0x5848 trozo_5844 El dibujo 13, en X 24 y linea 32
+D 0x5848 0x58BF lista_5848 Lo que hay en una pantalla de la capa 1
+D 0x58BF 0x5932 lista_58BF Lo que hay en una pantalla de la capa 1
+D 0x5932 0x597B lista_5932 Lo que hay en una pantalla de la capa 1
+D 0x597B 0x59E4 lista_597B Lo que hay en una pantalla de la capa 1
+D 0x59E4 0x5A3F lista_59E4 Lo que hay en una pantalla de la capa 1
+D 0x5A3F 0x5AAE lista_5A3F Lo que hay en una pantalla de la capa 1
+D 0x5AAE 0x5ABA capa_1_1 Que lista toca en cada pantalla
+D 0x5ABA 0x5AC5 lista_5ABA Lo que hay en una pantalla de la capa 2
+D 0x5AC5 0x5AD0 lista_5AC5 Lo que hay en una pantalla de la capa 2
+D 0x5AD0 0x5AE5 lista_5AD0 Lo que hay en una pantalla de la capa 2
+D 0x5AE5 0x5AF0 lista_5AE5 Lo que hay en una pantalla de la capa 2
+D 0x5AF0 0x5AFC capa_1_2 Que lista toca en cada pantalla
+D 0x5AFC 0x5B77 lista_5AFC Lo que hay en una pantalla de la capa 1
+D 0x5B77 0x5BFC lista_5B77 Lo que hay en una pantalla de la capa 1
+D 0x5BFC 0x5C81 lista_5BFC Lo que hay en una pantalla de la capa 1
+D 0x5C81 0x5CF4 lista_5C81 Lo que hay en una pantalla de la capa 1
+D 0x5CF4 0x5D61 lista_5CF4 Lo que hay en una pantalla de la capa 1
+D 0x5D61 0x5DD2 lista_5D61 Lo que hay en una pantalla de la capa 1
+D 0x5DD2 0x5DDE capa_2_1 Que lista toca en cada pantalla
+D 0x5DDE 0x5DF3 lista_5DDE Lo que hay en una pantalla de la capa 2
+D 0x5DF3 0x5DFE lista_5DF3 Lo que hay en una pantalla de la capa 2
+D 0x5DFE 0x5E13 lista_5DFE Lo que hay en una pantalla de la capa 2
+D 0x5E13 0x5E1E lista_5E13 Lo que hay en una pantalla de la capa 2
+D 0x5E1E 0x5E2A capa_2_2 Que lista toca en cada pantalla
+D 0x5E2A 0x5E79 lista_5E2A Lo que hay en una pantalla de la capa 1
+D 0x5E79 0x5EF2 lista_5E79 Lo que hay en una pantalla de la capa 1
+D 0x5EF2 0x5F6F lista_5EF2 Lo que hay en una pantalla de la capa 1
+D 0x5F6F 0x5FF2 lista_5F6F Lo que hay en una pantalla de la capa 1
+D 0x5FF2 0x6071 lista_5FF2 Lo que hay en una pantalla de la capa 1
+D 0x6071 0x60E4 lista_6071 Lo que hay en una pantalla de la capa 1
+D 0x60E4 0x6101 lista_60E4 Lo que hay en una pantalla de la capa 1
+D 0x6101 0x610F capa_3_1 Que lista toca en cada pantalla
+D 0x610F 0x611A lista_610F Lo que hay en una pantalla de la capa 2
+D 0x611A 0x6125 lista_611A Lo que hay en una pantalla de la capa 2
+D 0x6125 0x613A lista_6125 Lo que hay en una pantalla de la capa 2
+D 0x613A 0x6147 lista_613A Lo que hay en una pantalla de la capa 2
+D 0x6147 0x614A lista_6147 Lo que hay en una pantalla de la capa 2
+D 0x614A 0x6158 capa_3_2 Que lista toca en cada pantalla
+D 0x6158 0x615E trozo_6158 El dibujo 54, en X 0 y linea 24, repetido
+D 0x615E 0x6162 trozo_615E El dibujo 41, en X 128 y linea 128
+D 0x6162 0x6166 trozo_6162 El dibujo 42, en X 136 y linea 112
+D 0x6166 0x616A trozo_6166 El dibujo 43, en X 128 y linea 120
+D 0x616A 0x616E trozo_616A El dibujo 44, en X 168 y linea 120
+D 0x616E 0x6174 trozo_616E El dibujo 45, en X 136 y linea 64, repetido
+D 0x6174 0x6178 trozo_6174 El dibujo 48, en X 136 y linea 56
+D 0x6178 0x617C trozo_6178 El dibujo 47, en X 120 y linea 40
+D 0x617C 0x6180 trozo_617C El dibujo 46, en X 96 y linea 32
+D 0x6180 0x6184 trozo_6180 El dibujo 49, en X 120 y linea 32
+D 0x6184 0x6188 trozo_6184 El dibujo 50, en X 136 y linea 40
+D 0x6188 0x618C trozo_6188 El dibujo 51, en X 168 y linea 40
+D 0x618C 0x6190 trozo_618C El dibujo 52, en X 184 y linea 32
+D 0x6190 0x6194 trozo_6190 El dibujo 53, en X 192 y linea 24
+D 0x6194 0x619A trozo_6194 El dibujo 54, en X 256 y linea 24, repetido
+D 0x619A 0x619E trozo_619A El dibujo 55, en X 48 y linea 24
+D 0x619E 0x61A2 trozo_619E El dibujo 56, en X 112 y linea 24
+D 0x61A2 0x61A6 trozo_61A2 El dibujo 56, en X 176 y linea 24
+D 0x61A6 0x61AA trozo_61A6 El dibujo 57, en X 128 y linea 24
+D 0x61AA 0x61B0 trozo_61AA El dibujo 58, en X 0 y linea 0, repetido
+D 0x61B0 0x61B4 trozo_61B0 El dibujo 60, en X 280 y linea 32
+D 0x61B4 0x61B8 trozo_61B4 El dibujo 59, en X 280 y linea 40
+D 0x61B8 0x61BC trozo_61B8 El dibujo 59, en X 256 y linea 40
+D 0x61BC 0x61C0 trozo_61BC El dibujo 59, en X 304 y linea 40
+D 0x61C0 0x61C4 trozo_61C0 El dibujo 61, en X 264 y linea 56
+D 0x61C4 0x61C8 trozo_61C4 El dibujo 61, en X 288 y linea 56
+D 0x61C8 0x61CC trozo_61C8 El dibujo 55, en X 304 y linea 24
+D 0x61CC 0x61D0 trozo_61CC El dibujo 56, en X 368 y linea 24
+D 0x61D0 0x61D4 trozo_61D0 El dibujo 57, en X 384 y linea 24
+D 0x61D4 0x61D8 trozo_61D4 El dibujo 56, en X 432 y linea 24
+D 0x61D8 0x61DC trozo_61D8 El dibujo 49, en X 376 y linea 32
+D 0x61DC 0x61E0 trozo_61DC El dibujo 46, en X 352 y linea 32
+D 0x61E0 0x61E4 trozo_61E0 El dibujo 47, en X 376 y linea 40
+D 0x61E4 0x61E8 trozo_61E4 El dibujo 50, en X 392 y linea 40
+D 0x61E8 0x61EC trozo_61E8 El dibujo 51, en X 424 y linea 40
+D 0x61EC 0x61F0 trozo_61EC El dibujo 52, en X 440 y linea 32
+D 0x61F0 0x61F4 trozo_61F0 El dibujo 48, en X 392 y linea 56
+D 0x61F4 0x61FA trozo_61F4 El dibujo 45, en X 392 y linea 64, repetido
+D 0x61FA 0x61FE trozo_61FA El dibujo 42, en X 392 y linea 112
+D 0x61FE 0x6202 trozo_61FE El dibujo 41, en X 384 y linea 128
+D 0x6202 0x6206 trozo_6202 El dibujo 43, en X 384 y linea 120
+D 0x6206 0x620A trozo_6206 El dibujo 44, en X 424 y linea 120
+D 0x620A 0x620E trozo_620A El dibujo 53, en X 448 y linea 24
+D 0x620E 0x6214 trozo_620E El dibujo 54, en X 512 y linea 24, repetido
+D 0x6214 0x6218 trozo_6214 El dibujo 41, en X 640 y linea 128
+D 0x6218 0x621C trozo_6218 El dibujo 42, en X 648 y linea 112
+D 0x621C 0x6220 trozo_621C El dibujo 43, en X 640 y linea 120
+D 0x6220 0x6224 trozo_6220 El dibujo 44, en X 680 y linea 120
+D 0x6224 0x622A trozo_6224 El dibujo 45, en X 648 y linea 64, repetido
+D 0x622A 0x622E trozo_622A El dibujo 48, en X 648 y linea 56
+D 0x622E 0x6232 trozo_622E El dibujo 47, en X 632 y linea 40
+D 0x6232 0x6236 trozo_6232 El dibujo 46, en X 608 y linea 32
+D 0x6236 0x623A trozo_6236 El dibujo 49, en X 632 y linea 32
+D 0x623A 0x623E trozo_623A El dibujo 50, en X 648 y linea 40
+D 0x623E 0x6242 trozo_623E El dibujo 51, en X 680 y linea 40
+D 0x6242 0x6246 trozo_6242 El dibujo 52, en X 696 y linea 32
+D 0x6246 0x624A trozo_6246 El dibujo 53, en X 704 y linea 24
+D 0x624A 0x624E trozo_sin_uso_624A Un trozo del decorado que no esta en ninguna lista
+D 0x624E 0x6252 trozo_624E El dibujo 55, en X 560 y linea 24
+D 0x6252 0x6256 trozo_6252 El dibujo 56, en X 624 y linea 24
+D 0x6256 0x625A trozo_6256 El dibujo 56, en X 688 y linea 24
+D 0x625A 0x625E trozo_625A El dibujo 57, en X 640 y linea 24
+D 0x625E 0x6264 trozo_625E El dibujo 58, en X 512 y linea 0, repetido
+D 0x6264 0x6268 trozo_sin_uso_6264 Un trozo del decorado que no esta en ninguna lista
+D 0x6268 0x62BF lista_6268 Lo que hay en una pantalla de la capa 3
+D 0x62BF 0x6318 lista_62BF Lo que hay en una pantalla de la capa 3
+D 0x6318 0x6334 capa_1_3 Que lista toca en cada pantalla
+D 0x6498 0x649C cada_cuantas_pantallas De cada capa, los bits de la pantalla que cuentan
+D 0x6A7D 0x6A91 cosas Tipo y postura de lo que se suelta: objeto, frascos, armas y reloj
+D 0x7119 0x7126 revientan Tipo y rutina: lo que pasa a cada uno con el reloj de arena
+D 0x7598 0x75E8 cifras Los dibujos del 0 al 9, ocho lineas cada uno
+D 0x75E8 0x7608 letras Cuatro dibujos: la S y la C de los puntos, y los dos del HI del record
+D 0x7608 0x760A obstaculos_7608 Que lista toca, cada 1024 puntos del nivel
+D 0x760A 0x7625 lista_760A Los obstaculos de ese trozo: 13
+D 0x7625 0x762E obstaculo_7625 X 0 a 40, Y 0 a 144, y por que lados no estorba
+D 0x762E 0x7637 obstaculo_762E X 144 a 176, Y 32 a 48, y por que lados no estorba
+D 0x7637 0x7640 obstaculo_7637 X 1096 a 1128, Y 32 a 48, y por que lados no estorba
+D 0x7640 0x7649 obstaculo_7640 X 1464 a 1496, Y 32 a 48, y por que lados no estorba
+D 0x7649 0x7652 obstaculo_7649 X 0 a 1616, Y 128 a 144, y por que lados no estorba
+D 0x7652 0x765B obstaculo_7652 X 1616 a 1640, Y 120 a 144, y por que lados no estorba
+D 0x765B 0x7664 obstaculo_765B X 1640 a 1664, Y 104 a 128, y por que lados no estorba
+D 0x7664 0x766D obstaculo_7664 X 1664 a 1688, Y 88 a 112, y por que lados no estorba
+D 0x766D 0x7676 obstaculo_766D X 1688 a 1712, Y 72 a 96, y por que lados no estorba
+D 0x7676 0x767F obstaculo_7676 X 1712 a 1736, Y 56 a 80, y por que lados no estorba
+D 0x767F 0x7688 obstaculo_767F X 1736 a 1760, Y 40 a 64, y por que lados no estorba
+D 0x7688 0x7691 obstaculo_7688 X 1760 a 1784, Y 24 a 48, y por que lados no estorba
+D 0x7691 0x769A obstaculo_7691 X 1784 a 1824, Y 0 a 144, y por que lados no estorba
+D 0x769A 0x769C obstaculos_769A Que lista toca, cada 1024 puntos del nivel
+D 0x769C 0x76BB lista_769C Los obstaculos de ese trozo: 15
+D 0x76BB 0x76C4 obstaculo_76BB X 96 a 128, Y 32 a 48, y por que lados no estorba
+D 0x76C4 0x76CD obstaculo_76C4 X 0 a 16, Y 0 a 144, y por que lados no estorba
+D 0x76CD 0x76D6 obstaculo_76CD X 0 a 248, Y 128 a 144, y por que lados no estorba
+D 0x76D6 0x76DF obstaculo_76D6 X 344 a 824, Y 128 a 144, y por que lados no estorba
+D 0x76DF 0x76E8 obstaculo_76DF X 920 a 1784, Y 128 a 144, y por que lados no estorba
+D 0x76E8 0x76F1 obstaculo_76E8 X 1064 a 1096, Y 32 a 48, y por que lados no estorba
+D 0x76F1 0x76FA obstaculo_76F1 X 1416 a 1448, Y 32 a 48, y por que lados no estorba
+D 0x76FA 0x7703 obstaculo_76FA X 1568 a 1592, Y 120 a 144, y por que lados no estorba
+D 0x7703 0x770C obstaculo_7703 X 1592 a 1616, Y 104 a 128, y por que lados no estorba
+D 0x770C 0x7715 obstaculo_770C X 1616 a 1640, Y 88 a 112, y por que lados no estorba
+D 0x7715 0x771E obstaculo_7715 X 1640 a 1664, Y 72 a 96, y por que lados no estorba
+D 0x771E 0x7727 obstaculo_771E X 1664 a 1688, Y 56 a 80, y por que lados no estorba
+D 0x7727 0x7730 obstaculo_7727 X 1688 a 1712, Y 40 a 64, y por que lados no estorba
+D 0x7730 0x7739 obstaculo_7730 X 1712 a 1736, Y 24 a 48, y por que lados no estorba
+D 0x7739 0x7742 obstaculo_7739 X 1736 a 1776, Y 0 a 144, y por que lados no estorba
+D 0x7742 0x7744 obstaculos_7742 Que lista toca, cada 1024 puntos del nivel
+D 0x7744 0x7755 lista_7744 Los obstaculos de ese trozo: 8
+D 0x7755 0x775E obstaculo_7755 X 0 a 16, Y 0 a 144, y por que lados no estorba
+D 0x775E 0x7767 obstaculo_775E X 1064 a 1096, Y 32 a 48, y por que lados no estorba
+D 0x7767 0x7770 obstaculo_7767 X 16 a 48, Y 32 a 48, y por que lados no estorba
+D 0x7770 0x7779 obstaculo_7770 X 0 a 760, Y 128 a 144, y por que lados no estorba
+D 0x7779 0x7782 obstaculo_7779 X 872 a 936, Y 128 a 144, y por que lados no estorba
+D 0x7782 0x778B obstaculo_7782 X 1032 a 1808, Y 128 a 144, y por que lados no estorba
+D 0x778B 0x7794 obstaculo_778B X 1784 a 1824, Y 0 a 144, y por que lados no estorba
+D 0x7794 0x779D obstaculo_7794 X 1424 a 1456, Y 32 a 48, y por que lados no estorba
+D 0x779D 0x779F salidas_779D Que lista toca, cada 1024 puntos del nivel
+D 0x779F 0x77A2 lista_779F Los que no estorban de ese trozo: 1
+D 0x77A2 0x77A4 salidas_77A2 Que lista toca, cada 1024 puntos del nivel
+D 0x77A4 0x77AB lista_77A4 Los que no estorban de ese trozo: 3
+D 0x77AB 0x77AD salidas_77AB Que lista toca, cada 1024 puntos del nivel
+D 0x77AD 0x77B2 lista_77AD Los que no estorban de ese trozo: 2
+D 0x77B2 0x77BE zona_77B2 X 1744 a 1768, Y 0 a 65535, y a que nivel lleva
+D 0x77BE 0x77CA zona_77BE X 1696 a 1720, Y 0 a 65535, y a que nivel lleva
+D 0x77CA 0x77D6 zona_77CA X 304 a 320, Y 128 a 144, y a que nivel lleva
+D 0x77D6 0x77E2 zona_77D6 X 880 a 896, Y 128 a 144, y a que nivel lleva
+D 0x77E2 0x77EE zona_77E2 X 824 a 840, Y 128 a 144, y a que nivel lleva
+D 0x77EE 0x77FA zona_77EE X 992 a 1008, Y 128 a 144, y a que nivel lleva
+D 0x77FA 0x77FB marcas_de_la_ventana Marcas de la ventana
+D 0x77FB 0x77FC columna_donde_se_quiere_al_heroe Columna donde se quiere al heroe
+D 0x77FC 0x77FD columna_donde_se_quiere_al_heroe_yendo Columna donde se quiere al heroe, yendo a la izquierda
+D 0x77FD 0x77FE fila_donde_se_quiere_al_heroe Fila donde se quiere al heroe
+D 0x77FE 0x77FF fila_donde_se_quiere_al_heroe_yendo_ha Fila donde se quiere al heroe, yendo hacia arriba
+D 0x77FF 0x7801 x_de_la_ventana X de la ventana
+D 0x7801 0x7803 y_de_la_ventana Y de la ventana
+D 0x7803 0x7809 a_quien_sigue_la_ventana A quien sigue la ventana
+D 0x7809 0x780B tope_de_la_ventana_por_la_izquierda Tope de la ventana por la izquierda
+D 0x780B 0x780D tope_de_la_ventana_por_arriba Tope de la ventana por arriba
+D 0x780D 0x780F tope_de_la_ventana_por_la_derecha Tope de la ventana por la derecha
+D 0x780F 0x7815 tope_de_la_ventana_por_abajo Tope de la ventana por abajo
+D 0x7815 0x7817 las_cuatro_capas_del_decorado Las cuatro capas del decorado
+D 0x7817 0x7819 las_zonas_de_color Las zonas de color
+D 0x7819 0x781B los_obstaculos_de_cada_pantalla Los obstaculos de cada pantalla
+D 0x781B 0x781F lo_que_no_son_obstaculos_de_cada_panta Lo que no son obstaculos, de cada pantalla
+D 0x781F 0x7821 la_lista_de_fichas_que_se_esta_poniend La lista de fichas que se esta poniendo
+D 0x7821 0x7823 la_lista_de_las_que_esperan La lista de las que esperan
+D 0x7823 0x7825 columna_de_la_ventana_en_la_pantalla Columna de la ventana en la pantalla
+D 0x7825 0x7827 linea_de_la_ventana_en_la_pantalla Linea de la ventana en la pantalla
+D 0x7827 0x7829 ancho_de_la_ventana_en_puntos Ancho de la ventana, en puntos
+D 0x7829 0x782B alto_de_la_ventana_en_puntos Alto de la ventana, en puntos
+D 0x7F9D 0x7FDD pintores Las 32 rutinas de pintar: con mascara o sin ella, del reves, y en media columna
+D 0x8379 0x83FA bits_del_reves Cada numero, con sus bits al reves; los dos nibbles por separado
+D 0x83FA 0x847A nibble_a_puntos Cada byte de mascara y tinta, pasado a lo que se pinta
+D 0x847A 0x847C h_timi_la_direccion H.TIMI, la direccion
+D 0x851E 0x8526 direcciones Los bits de cada direccion de la palanca
+D 0x869B 0x869D donde_va_el_marcador_los_puntos Donde va el marcador, los puntos
+D 0x869D 0x869F donde_va_el_marcador_los_colores Donde va el marcador, los colores
+D 0x87BF 0x87C1 agua El dibujo del decorado al que se daria la vuelta
+D 0x886B 0x8871 sitio_de_cada_objeto La X de los seis huecos del marcador
+D 0x88CC 0x88D2 cifras_del_nivel Los dibujos del 1, el 2 y el 3
+D 0x88E4 0x88EC un_punto_menos Cada mascara borra un punto de los ocho
+D 0x88EC 0x88FA pendientes_de_los_rayos Siete: lo que avanza cada rayo
+D 0x89A1 0x89A4 letrero_puntos Las dos letras de delante de los puntos
+D 0x89A4 0x89AB las_cifras_de_los_puntos Las cifras de los puntos
+D 0x89AB 0x89AE letrero_record Las dos letras de delante del record
+D 0x89AE 0x89B5 las_cifras_del_record Las cifras del record
+D 0x89B5 0x89BE colores_del_letrero Nueve, uno por caracter
+D 0x89DB 0x8A9E musica_voz_1 La musica, canal A
+D 0x8A9E 0x8AD9 musica_voz_2 La musica, canal C
+D 0x8AD9 0x8B29 musica_voz_3 La musica, canal B
+D 0x8B29 0x8B47 ordenes_de_musica Las quince rutinas
+D 0x8B47 0x8B48 envolvente_vacia 0x80: no hace nada
+D 0x8F29 0x8F34 sonido_humo Al deshacerse alguien
+D 0x8F34 0x8F38 partitura_vacia Apaga el volumen y acaba
+D 0x8F38 0x8F49 sonido_paso Un paso del heroe
+D 0x8F49 0x8F77 sonido_arma Al lanzar el arma
+D 0x8F77 0x8F83 sonido_golpe Al dar, o al recibir
+D 0x8F83 0x8F8F sonido_coger_1 Al coger algo
+D 0x8F8F 0x8FA1 sonido_coger_2 Al coger algo, la otra voz
+D 0x8FA1 0x8FB1 peligro_voz_1 Cuando sale alguien, canal A
+D 0x8FB1 0x8FC1 peligro_voz_2 Cuando sale alguien, canal B
+D 0x8FC1 0x8FD1 peligro_voz_3 Cuando sale alguien, canal C
+D 0x8FD1 0x900D sonido_explosion El reloj de arena: limpia la pantalla
+D 0x900D 0x900E las_teclas_de_ahora Las teclas de ahora
+D 0x900E 0x900F las_teclas_de_antes Las teclas de antes
+D 0x900F 0x9010 se_deja_a_medias_la_vuelta_por_las_fic Se deja a medias la vuelta por las fichas
+D 0x9010 0x9012 la_semilla_del_azar La semilla del azar
+D 0x9012 0x9014 su_x_antes_de_moverse Su X, antes de moverse
+D 0x9014 0x9016 su_y_antes_de_moverse Su Y, antes de moverse
+D 0x9016 0x9017 alto_del_que_se_mira Alto del que se mira
+D 0x9017 0x9018 ancho_del_que_se_mira Ancho del que se mira
+D 0x9018 0x9019 que_se_busca_obstaculos_o_lo_otro Que se busca: obstaculos o lo otro
+D 0x9019 0x901B el_suelo_con_que_ha_topado El suelo con que ha topado
+D 0x901B 0x901D la_pared_con_que_ha_topado La pared con que ha topado
+D 0x901D 0x902F cuadros_que_han_pasado Cuadros que han pasado
+D 0x902F 0x9030 x_de_la_esquina_de_la_ventana_en_punto X de la esquina de la ventana, en puntos
+D 0x9030 0x9031 x_de_la_esquina_byte_alto_la_pantalla X de la esquina, byte alto: la pantalla
+D 0x9031 0x9033 y_de_la_esquina_de_la_ventana_en_punto Y de la esquina de la ventana, en puntos
+D 0x9033 0x9035 columnas_que_se_recortan_del_trozo Columnas que se recortan del trozo
+D 0x9035 0x9037 lineas_que_se_recortan_del_trozo Lineas que se recortan del trozo
+D 0x9037 0x9038 ancho_del_dibujo_en_puntos Ancho del dibujo, en puntos
+D 0x9038 0x9039 ancho_que_falta_por_llenar Ancho que falta por llenar
+D 0x9039 0x903B alto_del_dibujo Alto del dibujo
+D 0x903B 0x903C columna_donde_se_pinta Columna donde se pinta
+D 0x903C 0x903D linea_donde_se_pinta_byte_alto Linea donde se pinta, byte alto
+D 0x903D 0x903F linea_donde_se_pinta Linea donde se pinta
+D 0x903F 0x9041 ancho_que_se_ve Ancho que se ve
+D 0x9041 0x9043 alto_que_se_ve Alto que se ve
+D 0x9043 0x9045 la_x_de_lo_que_se_pinta La X de lo que se pinta
+D 0x9045 0x9047 la_y_de_lo_que_se_pinta La Y de lo que se pinta
+D 0x9047 0x9049 la_x_de_la_figura_entera La X de la figura entera
+D 0x9049 0x904B la_y_de_la_figura_entera La Y de la figura entera
+D 0x904B 0x904D puntos_que_se_quedan_fuera_por_la_izqu Puntos que se quedan fuera por la izquierda
+D 0x904D 0x904F lineas_que_se_quedan_fuera_por_arriba Lineas que se quedan fuera por arriba
+D 0x904F 0x9051 lo_que_se_salta_de_los_colores Lo que se salta de los colores
+D 0x9051 0x9053 el_dibujo_que_se_repite El dibujo que se repite
+D 0x9053 0x9055 los_colores_que_tocan Los colores que tocan
+D 0x9055 0x9057 donde_van_los_colores_en_el_cuadro Donde van los colores en el cuadro
+D 0x9057 0x9058 alto_del_dibujo_que_se_repite Alto del dibujo que se repite
+D 0x9058 0x9059 ancho_del_dibujo_que_se_repite Ancho del dibujo que se repite
+D 0x9059 0x905B la_lista_de_piezas La lista de piezas
+D 0x905B 0x905C ancho_del_dibujo_en_medias_columnas Ancho del dibujo, en medias columnas
+D 0x905C 0x905D un_byte_que_se_borra_y_no_mira_nadie Un byte que se borra y no mira nadie
+D 0x905D 0x905E si_va_sin_mascara Si va sin mascara
+D 0x905E 0x905F si_va_del_reves Si va del reves
+D 0x905F 0x9060 si_cae_en_media_columna Si cae en media columna
+D 0x9060 0x9061 si_es_un_dibujo_de_fondo Si es un dibujo de fondo
+D 0x9061 0x9062 si_empieza_en_media_columna Si empieza en media columna
+D 0x9062 0x9064 el_color_o_donde_estan El color, o donde estan
+D 0x9064 0x9065 si_lleva_sus_colores Si lleva sus colores
+D 0x9065 0x9068 la_pantalla_donde_empieza_la_que_se_re La pantalla donde empieza la que se repite
+D 0x9068 0x9069 el_canal_a_de_la_musica El canal A de la musica
+D 0x9069 0x9082 el_canal_a_desde_el_segundo_byte El canal A, desde el segundo byte
+D 0x9082 0x909C el_canal_b_de_la_musica El canal B de la musica
+D 0x909C 0x90B6 el_canal_c_de_la_musica El canal C de la musica
+D 0x90B6 0x90B7 periodo_del_ruido_si_ha_cambiado Periodo del ruido, si ha cambiado
+D 0x90B7 0x90B8 la_mezcla_del_psg La mezcla del PSG
+D 0x90B8 0x90B9 que_canal_se_esta_llevando Que canal se esta llevando
+D 0x90B9 0x90CD la_pila_del_canal_a La pila del canal A
+D 0x90CD 0x90E1 la_pila_del_canal_b La pila del canal B
+D 0x90E1 0x91AA la_pila_del_canal_c La pila del canal C
+D 0x91AA 0x91C1 los_colores_del_cuadro Los colores del cuadro
+D 0x91C1 0x93EA los_colores_del_cuadro_donde_va_el_rec Los colores del cuadro, donde va el record
+D 0x93EA 0x9402 los_colores_del_cuadro_la_ultima_fila Los colores del cuadro, la ultima fila
+D 0x9402 0x941A la_marca_de_antes_de_las_fichas La marca de antes de las fichas
+D 0x941A 0x941C la_ficha_del_heroe La ficha del heroe
+D 0x941C 0x941F el_estado_del_heroe El estado del heroe
+D 0x941F 0x9421 el_tipo_de_la_primera_ficha_0_si_es_el El tipo de la primera ficha: 0 si es el heroe
+D 0x9421 0x9423 la_y_del_heroe La Y del heroe
+D 0x9423 0x9427 la_x_del_heroe La X del heroe
+D 0x9427 0x9432 el_arma_que_acaba_de_salir El arma que acaba de salir
+D 0x9432 0x9552 las_fichas_de_los_demas Las fichas de los demas
+D 0x9552 0x95B2 las_fichas_de_las_armas_que_vuelan Las fichas de las armas que vuelan
+D 0x95B2 0x95B3 la_marca_de_despues_de_las_fichas La marca de despues de las fichas
+D 0x95B3 0x95B4 cuantos_hay_en_la_lista_de_pintar Cuantos hay en la lista de pintar
+D 0x95B4 0x95E7 la_lista_de_pintar_por_la_y_de_los_pie La lista de pintar, por la Y de los pies
+D 0x95E7 0x95E8 la_portada_0_o_el_juego_1 La portada (0) o el juego (1)
+D 0x95E8 0x95E9 la_zona_del_nivel La zona del nivel
+D 0x95E9 0x95EA zona_de_los_que_se_quedan La zona de los que se quedan
+D 0x95EA 0x95EB si_nadie_toca_al_heroe_no_lo_enciende Si nadie toca al heroe: no lo enciende ninguna rutina
+D 0x95EB 0x95EC cuadros_de_este_segundo Cuadros de este segundo
+D 0x95EC 0x95ED segundos_que_faltan Segundos que faltan
+D 0x95ED 0x95EE lo_que_avanza_al_saltar_0_parado_3_and Lo que avanza al saltar: 0 parado, 3 andando
+D 0x95EE 0x95EF techo_por_pintar Imagenes que faltan para dejar de pintar el techo
+D 0x95EF 0x95F0 el_arma_del_heroe El arma del heroe
+D 0x95F0 0x95F2 tope_por_la_izquierda_ya_no_se_vuelve Tope por la izquierda: ya no se vuelve atras
+D 0x95F2 0x95F3 la_energia La energia
+D 0x95F3 0x95F4 los_objetos_cogidos Los objetos cogidos
+D 0x95F4 0x95F5 cuantos_duendes_van_delante Cuantos duendes van delante
+D 0x95F5 0x95F6 la_zona_de_los_que_se_quedan La zona de los que se quedan
+D 0x95F6 0x95F8 los_puntos Los puntos
+D 0x95F8 0x95FA el_record El record
+D 0x95FA 0x96FA el_final_de_las_variables El final de las variables
+D 0x96FA 0x96FE marcador_medidas Ancho, alto y colores
+D 0x96FE 0x9CFE marcador El dibujo de abajo: 32 por 6 caracteres
+D 0x9CFE 0x9DBE marcador_colores Sus colores
+D 0x9DBE 0xA800 vacio_del_final Sin usar: 0xFF
+C 0x4647 cada tramo son tres bytes
+C 0x64A4 x 2, lo que ocupa cada uno en la tabla
+C 0x6AAE dos bytes por cosa
+C 0x7880 la diferencia es negativa: quien se sigue va por el otro lado
+C 0x78C6 la diferencia es negativa: quien se sigue va por el otro lado
+C 0x78E5 la diferencia es negativa: quien se sigue va por el otro lado
+C 0x792D la diferencia es negativa: quien se sigue va por el otro lado
+C 0x7CF3 cada pieza son cinco bytes
+C 0x7CF4 cada pieza son cinco bytes
+C 0x7D2F la diferencia es positiva: empieza dentro de la ventana
+C 0x7D7A la diferencia es positiva: empieza dentro de la ventana
+C 0x8091 la otra media celda
+C 0x80BD la otra media celda
+C 0x80D2 la otra media celda
+C 0x8851 ocho puntos por caracter
+C 0x8852 ocho puntos por caracter
+C 0x8853 ocho puntos por caracter
+C 0x88D2 x 2, lo que ocupa cada uno en la tabla
+C 0x87C1 no hay agua en el castillo

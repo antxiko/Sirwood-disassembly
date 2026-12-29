@@ -1,0 +1,127 @@
+0119 la rutina de cada vuelta
+4073 marcas de la ventana
+4074 columna donde se quiere al heroe
+4075 columna donde se quiere al heroe, yendo a la izquierda
+4076 fila donde se quiere al heroe
+4077 fila donde se quiere al heroe, yendo hacia arriba
+4078 X de la ventana
+407a Y de la ventana
+407c a quien sigue la ventana
+4082 tope de la ventana por la izquierda
+4084 tope de la ventana por arriba
+4086 tope de la ventana por la derecha
+4088 tope de la ventana por abajo
+408e las cuatro capas del decorado
+4090 las zonas de color
+4092 los obstaculos de cada pantalla
+4094 lo que no son obstaculos, de cada pantalla
+4098 la lista de fichas que se esta poniendo
+409a la lista de las que esperan
+409c columna de la ventana en la pantalla
+409e linea de la ventana en la pantalla
+40a0 ancho de la ventana, en puntos
+40a2 alto de la ventana, en puntos
+487c el ancho, dentro de la instruccion
+487f la rutina de pintar, dentro de la instruccion
+4880 la rutina de pintar, byte alto
+49c4 la pila, guardada en la propia instruccion
+4ad5 a donde se entra en la tira de LDI
+4bbd el final de la tira de LDI
+8143 H.TIMI, la direccion
+8364 donde va el marcador, los puntos
+8366 donde va el marcador, los colores
+8602 las cifras de los puntos
+860c las cifras del record
+8c63 las teclas de ahora
+8c64 las teclas de antes
+8c65 se deja a medias la vuelta por las fichas
+8c66 la semilla del azar
+8c68 su X, antes de moverse
+8c6a su Y, antes de moverse
+8c6c alto del que se mira
+8c6d ancho del que se mira
+8c6e que se busca: obstaculos o lo otro
+8c6f el suelo con que ha topado
+8c71 la pared con que ha topado
+8c73 cuadros que han pasado
+8c85 X de la esquina de la ventana, en puntos
+8c86 X de la esquina, byte alto: la pantalla
+8c87 Y de la esquina de la ventana, en puntos
+8c89 columnas que se recortan del trozo
+8c8b lineas que se recortan del trozo
+8c8d ancho del dibujo, en puntos
+8c8e ancho que falta por llenar
+8c8f alto del dibujo
+8c91 columna donde se pinta
+8c93 linea donde se pinta
+8c95 ancho que se ve
+8c97 alto que se ve
+8c99 la X de lo que se pinta
+8c9b la Y de lo que se pinta
+8c9d la X de la figura entera
+8c9f la Y de la figura entera
+8ca1 puntos que se quedan fuera por la izquierda
+8ca3 lineas que se quedan fuera por arriba
+8ca5 lo que se salta de los colores
+8ca7 el dibujo que se repite
+8ca9 los colores que tocan
+8cab donde van los colores en el cuadro
+8cad alto del dibujo que se repite
+8cae ancho del dibujo que se repite
+8caf la lista de piezas
+8cb1 ancho del dibujo, en medias columnas
+8cb2 un byte que se borra y no mira nadie
+8cb3 si va sin mascara
+8cb4 si va del reves
+8cb5 si cae en media columna
+8cb6 si es un dibujo de fondo
+8cb7 si empieza en media columna
+8cb8 el color, o donde estan
+8cba si lleva sus colores
+8cbb la pantalla donde empieza la que se repite
+8cbe el canal A de la musica
+8cbf el canal A, desde el segundo byte
+8cd8 el canal B de la musica
+8cf2 el canal C de la musica
+8d0c periodo del ruido, si ha cambiado
+8d0d la mezcla del PSG
+8d0e que canal se esta llevando
+8d0f la pila del canal A
+8d23 la pila del canal B
+8d37 la pila del canal C
+8da6 los colores del cuadro
+8dbd los colores del cuadro, donde va el record
+8ea6 los colores del cuadro, linea a linea
+8fe6 los colores del cuadro, la ultima fila
+8ffe la marca de antes de las fichas
+9016 la ficha del heroe
+9018 el estado del heroe
+901d la Y del heroe
+901f la X del heroe
+9023 el arma que acaba de salir
+902e las fichas de los demas
+914e las fichas de las armas que vuelan
+91ae la marca de despues de las fichas
+91af cuantos hay en la lista de pintar
+91b0 la lista de pintar, por la Y de los pies
+91e6 la portada (0) o el juego (1)
+91e7 la zona del nivel
+91e8 la zona de los que se quedan
+91e9 si nadie toca al heroe: no lo enciende ninguna rutina
+91ea cuadros de este segundo
+91eb segundos que faltan
+91ec lo que avanza al saltar: 0 parado, 3 andando
+91ed el dato de la zona, que no mira nadie
+91ee el arma del heroe
+91ef tope por la izquierda: ya no se vuelve atras
+91f1 la energia
+91f2 los objetos cogidos
+91f3 los puntos
+91f5 el record
+91f7 el final de las variables
+a800 el cuadro donde se monta la imagen
+f3e0 RG1SAV: el registro 1 del VDP
+f3eb BDRCLR: el color del borde
+fcc0 EXPTBL: la ranura de la BIOS
+fd9f H.TIMI: el gancho de la interrupcion
+fda0 H.TIMI, la direccion
